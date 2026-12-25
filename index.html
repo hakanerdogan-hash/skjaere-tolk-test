@@ -2,6 +2,7 @@
 <html lang="nb">
 <head>
 <meta charset="utf-8">
+<link rel="icon" href="data:,">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#07090d">
@@ -148,6 +149,15 @@
   .welfare { margin-top: 12px; background: #2e2612; border: 1px solid #6b5520; color: #ffe7a8; border-radius: 14px; padding: 10px 12px; font-size: 13px; line-height: 1.4; }
   .credit { margin-top: 12px; color: var(--muted); font-size: 12px; line-height: 1.45; }
   .credit a { color: #9fb6dd; }
+  .grp { color: var(--accent); font-size: 13px; font-weight: 750; letter-spacing: 0.06em; text-transform: uppercase; margin: 12px 0 6px; }
+  .grp.crow { color: var(--accent2); }
+  .filters { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; margin: 4px 0 6px; }
+  .filters button { min-height: 44px; font-size: 14px; padding: 6px 8px; }
+  .filters button[aria-pressed="true"] { background: #1d3b38; border-color: var(--accent); color: var(--accent); }
+  .dictplay { margin-top: 8px; min-height: 44px; font-size: 14px; padding: 6px 12px; }
+  .dict .sp { display: inline-block; font-size: 12px; color: var(--muted); margin-bottom: 2px; }
+  .dict .react { color: #bfeede; }
+  .talkbtn.crow { border-color: #3b4d78; }
 </style>
 </head>
 <body>
@@ -217,14 +227,26 @@
 
   <section class="card" style="margin-top:12px">
     <h2>Test med eksempellyd</h2>
-    <p class="note" style="margin-top:0">Spiller en syntetisk lyd gjennom samme analyse. Ingen mikrofon nødvendig.</p>
-    <div class="tests" style="margin-top:10px">
-      <button type="button" data-test="alarm">Varselrop</button>
+    <p class="note" style="margin-top:0">Test uten mikrofon: spill en syntetisk skjære- eller kråkelyd gjennom samme analyse.</p>
+    <div class="grp">Skjære · 5 lyder</div>
+    <div class="tests">
+      <button type="button" data-test="alarm">Varselskratting</button>
+      <button type="button" data-test="chatter">Sosialt pludring</button>
+      <button type="button" data-test="begging">Mat- / tiggerkall</button>
+      <button type="button" data-test="territory">Territoriekall</button>
+      <button type="button" data-test="flight">Rovfugl- / fluktvarsel</button>
       <button type="button" data-test="contact">Kontaktrop</button>
-      <button type="button" data-test="territory">Territoriekrangel</button>
-      <button type="button" data-test="chatter">Rolig småprat</button>
-      <button type="button" data-test="begging">Unge som tigger</button>
-      <button type="button" data-test="crow">Kråke</button>
+    </div>
+    <div class="grp crow">Kråke · 5 lyder</div>
+    <div class="tests">
+      <button type="button" data-test="crow">Kontakt-«kraa»</button>
+      <button type="button" data-test="crow3">3-kraa varsel</button>
+      <button type="button" data-test="crowmob">Mobbing / rovfuglvarsel</button>
+      <button type="button" data-test="crowfood">Matsamling</button>
+      <button type="button" data-test="crowsoft">Mykt sosialt kurr</button>
+    </div>
+    <div class="grp" style="color:var(--muted)">Ikke fugl</div>
+    <div class="tests">
       <button type="button" data-test="noise">Trafikk</button>
       <button type="button" data-test="tv">TV / tale</button>
     </div>
@@ -250,46 +272,44 @@
       <div class="bars" id="typeBars"></div>
     </div>
     <div id="panelDict" class="dict" hidden>
-      <article>
-        <h3>1. Varselrop / hurtig skratring</h3>
-        <p>«tjæ-tjæ-tjæ-tjæ!» Bredbåndet, raske pulser. Fare i nærheten: katt, rovfugl eller fremmede under treet.</p>
-      </article>
-      <article>
-        <h3>2. Kontaktrop / flokkrop</h3>
-        <p>2–3 kortere skratrepulser. Roper på maken eller flokken: «Her er jeg!»</p>
-      </article>
-      <article>
-        <h3>3. Territoriekrangel</h3>
-        <p>Kraftige, lange og ujevne serier. Krangel om treet eller mat — fuglen forsvarer reviret.</p>
-      </article>
-      <article>
-        <h3>4. Rolig småprat («skravling»)</h3>
-        <p>Svakere, mer variert og korte fraser. Trygg og avslappet sosial småprat i treet.</p>
-      </article>
-      <article>
-        <h3>5. Unge som tigger</h3>
-        <p>Tonale «tsjirp» med tydelig harmonisk struktur. Skjæreunge som ber om mat.</p>
-      </article>
-      <article>
-        <h3>6. Kråke i nærheten</h3>
-        <p>«kra-kra», dypere og mer tonal enn skjæra. Revir- eller kontaktrop fra kråke, ikke skjære.</p>
-      </article>
-      <p class="honest">Ærlig merknad: Appen tolker ekte lydmønstre (frekvens, pulstakt og varighet), ikke ordrett menneskespråk.</p>
+      <div class="filters" role="group" aria-label="Filtrer ordboken">
+        <button type="button" data-dictfilter="alle" aria-pressed="true">Alle</button>
+        <button type="button" data-dictfilter="skjaere" aria-pressed="false">Skjære</button>
+        <button type="button" data-dictfilter="krake" aria-pressed="false">Kråke</button>
+      </div>
+      <div id="dictList"></div>
+      <p class="honest">Ærlig merknad: Appen tolker ekte lydmønstre (frekvens, pulstakt og varighet), ikke ordrett menneskespråk. Betydningene er typiske tolkninger, ikke sikre oversettelser.</p>
     </div>
     <div id="panelSnakk" hidden>
       <h2>Snakk tilbake</h2>
-      <p class="note" style="margin-top:0">Spill av ekte, korte skjære- og kråkelyder til fuglene i treet. Lydene er ekte opptak fra Xeno-canto.</p>
+      <p class="note" style="margin-top:0">Spill av korte, fuglevennlige skjære- og kråkelyder til fuglene i treet. Kataloglydene lages i telefonen med Web Audio; de fire ekte opptakene fra Xeno-canto ligger under.</p>
       <div class="volrow">
         <label for="talkVol" class="label">Volum</label>
         <input type="range" id="talkVol" min="0" max="100" step="1" value="65" aria-label="Volum for avspilling">
         <span class="label" id="talkVolText">65 %</span>
       </div>
       <p class="note" id="talkStatus" aria-live="polite">Klar til å spille av.</p>
+      <div class="filters" role="group" aria-label="Velg fugl">
+        <button type="button" data-talkfilter="alle" aria-pressed="true">Alle</button>
+        <button type="button" data-talkfilter="skjaere" aria-pressed="false">Skjære</button>
+        <button type="button" data-talkfilter="krake" aria-pressed="false">Kråke</button>
+      </div>
+      <div data-talkgroup="skjaere">
+        <div class="grp">Skjære · snakk tilbake</div>
+        <div id="talkSkjaere"></div>
+      </div>
+      <div data-talkgroup="krake">
+        <div class="grp crow">Kråke · snakk tilbake</div>
+        <div id="talkKrake"></div>
+      </div>
+      <details class="realclips" data-talkgroup="ekte" style="margin-top:14px">
+        <summary class="label" style="min-height:44px;display:flex;align-items:center;cursor:pointer">Ekte opptak fra Xeno-canto (4)</summary>
       <button type="button" class="talkbtn" data-talk="hei"><span class="len">1,5 sek</span><b>▶ Hei! Her er jeg</b><small>Skjære kontaktrop med 3 korte pulser. Fuglene oppfatter det vanligvis som «her er jeg» fra en annen skjære.</small></button>
       <button type="button" class="talkbtn" data-talk="prat"><span class="len">1,4 sek</span><b>▶ Det er trygt / småprat</b><small>Kort, lavt skjære-kontaktrop spilt på mykere nivå. Eget opptak av rolig småprat mangler i lydbanken, så dette er en erstatning. Oppfattes trolig som en rolig skjære i nærheten.</small></button>
       <button type="button" class="talkbtn" data-talk="krake"><span class="len">2,2 sek</span><b>▶ Kråke-hilsen</b><small>Ekte norsk kråke (Corvus cornix), «kra-kra». Oppfattes som en kråke som melder seg i området.</small></button>
       <button type="button" class="talkbtn talkbtn warn" data-talk="varsel"><span class="len">2,3 sek</span><b>▶ Varselrop (bruk forsiktig)</b><small>Ekte skjære varselskratring. Oppfattes som «fare!» og kan stresse fuglene eller trekke til seg flere.</small></button>
-      <p class="welfare">Dyrevelferd: Bruk lavt volum og korte pauser — spesielt på varselrop, som kan stresse fuglene eller få hele flokken til å komme skrikende.</p>
+      </details>
+      <p class="welfare">Dyrevelferd: Bruk lavt volum og korte pauser. Ikke bruk skarpe varsellyder mot hekkende fugler eller nær reir — varsellyder kan stresse fuglene eller få hele flokken til å komme skrikende. De fuglevennlige lydene er myke kontakt- og sosialkall.</p>
       <p class="note">Mens en lyd spilles av, og 0,8 sek etterpå, pauser appen mikrofonen, så den ikke logger sin egen lyd som en ny fugl.</p>
       <div class="credit">
         Lydkilder (Xeno-canto, lisens CC BY-NC-SA, kun til privat bruk):<br>
@@ -357,6 +377,91 @@
       tip: "Vent til støyen legger seg, eller velg «Rolig» følsomhet ved mye bystøy."
     }
   };
+
+
+  // ---- Lydkatalog v2 (25.12.2026): 5 skjære + 5 kråke ----
+  var CATALOG = [
+    { id: "s_alarm", sp: "skjaere", demo: "alarm", talk: true, warn: true, title: "Skjære – Varselskratting",
+      sound: "Rask, tørr «tsjak-tsjak-tsjak»-serie.",
+      meaning: "Noe er galt i nærheten: katt, rovfugl, hund eller fremmede under treet.",
+      doing: "Skjæra sitter ofte høyt, vipper med stjerten og varsler maken og flokken.",
+      react: "Stå stille og se deg rolig rundt. Gå ikke nærmere reir eller fugler som varsler." },
+    { id: "s_social", sp: "skjaere", demo: "chatter", talk: true, warn: false, title: "Skjære – Sosialt pludring / kontaktkall",
+      sound: "Mykere, variert skravling eller 2–3 korte kontaktpulser mellom par og flokk.",
+      meaning: "«Her er jeg» — fuglene holder kontakt og er rolige.",
+      doing: "Skjærene sitter sammen, pusser fjær eller holder øye med hverandre.",
+      react: "Nyt lyden på avstand. Dette er den vennligste lyden å svare med." },
+    { id: "s_food", sp: "skjaere", demo: "begging", talk: true, warn: false, title: "Skjære – Mat- / tiggerkall",
+      sound: "Lyst, gjentatt «tsjirp» med tydelig tone.",
+      meaning: "En ungfugl ber om mat, eller en fugl har funnet noe å spise.",
+      doing: "Ungfuglen følger de voksne, gapper og tigger.",
+      react: "Ikke forstyrr matingen. Se på avstand, og ikke legg ut mat rett ved reiret." },
+    { id: "s_territory", sp: "skjaere", demo: "territory", talk: true, warn: true, title: "Skjære – Territoriekall",
+      sound: "Høy, skarp og ujevn markering fra tretopp eller gjerde.",
+      meaning: "«Dette er mitt tre» — reviret forsvares mot andre skjærer eller kråker.",
+      doing: "Fuglen markerer seg høyt, og det kan bli jaging mellom to skjærer.",
+      react: "Hold avstand, særlig i hekketiden. Ikke bland deg inn i krangelen." },
+    { id: "s_flight", sp: "skjaere", demo: "flight", talk: false, warn: true, title: "Skjære – Rovfugl- / fluktvarsel",
+      sound: "Intens, langvarig alarmserie som fortsetter lenger enn vanlig varsling.",
+      meaning: "Stor fare, ofte rovfugl — fuglene er klare til å flykte eller samle seg.",
+      doing: "Skjærene skriker lenge, flytter seg eller flyr opp samlet.",
+      react: "Se rolig opp etter rovfugl. Gå sakte unna og la fuglene få fred." },
+    { id: "c_contact", sp: "krake", demo: "crow", talk: true, warn: false, title: "Kråke – Kontakt-«kraa»",
+      sound: "Enkelt eller dobbelt, rolig «kraa».",
+      meaning: "Kråka sjekker hvor maken eller flokken er.",
+      doing: "Kråka sitter eller flyr og melder seg for de andre.",
+      react: "Svar gjerne med et rolig, mykt «kraa» på lavt volum, eller bare lytt." },
+    { id: "c_three", sp: "krake", demo: "crow3", talk: false, warn: true, title: "Kråke – 3-kraa varsel",
+      sound: "Tre tydelige, rytmiske «kraa-kraa-kraa».",
+      meaning: "Fare i nærheten — kråka varsler flokken.",
+      doing: "Kråka følger med på noe som uroer den, for eksempel hund, katt eller menneske.",
+      react: "Se etter hva som uroer dem, og hold rolig avstand." },
+    { id: "c_mob", sp: "krake", demo: "crowmob", talk: false, warn: true, title: "Kråke – Mobbing / rovfuglvarsel",
+      sound: "Hes, rask og vedvarende «kraa»-serie.",
+      meaning: "Kråkene samler seg for å jage bort rovfugl, katt eller annen fare.",
+      doing: "Flere kråker kommer til og roper sammen mot inntrengeren.",
+      react: "Ikke gå inn i flokken. Se på avstand til de roer seg." },
+    { id: "c_food", sp: "krake", demo: "crowfood", talk: true, warn: false, title: "Kråke – Matsamling",
+      sound: "Raske, livlige og litt kortere kall.",
+      meaning: "Mat er funnet, og andre kråker blir kalt til.",
+      doing: "Kråkene samler seg på bakken eller ved maten.",
+      react: "La dem spise i fred. Ikke jag dem bort." },
+    { id: "c_soft", sp: "krake", demo: "crowsoft", talk: true, warn: false, title: "Kråke – Mykt sosialt kurr / klikk",
+      sound: "Lavmælt, rolig kurring eller klikking.",
+      meaning: "Nærkontakt mellom kråker som kjenner hverandre, ofte par.",
+      doing: "Kråkene sitter tett og steller hverandre.",
+      react: "Vær stille og ikke forstyrr. Et mykt svar på lavt volum er nok." }
+  ];
+  function catalogById(id) {
+    for (var i = 0; i < CATALOG.length; i++) if (CATALOG[i].id === id) return CATALOG[i];
+    return null;
+  }
+  function speciesName(sp) { return sp === "krake" ? "Kråke (Corvus cornix)" : "Skjære (Pica pica)"; }
+
+  function refineCatalog(result) {
+    if (!result || !result.feat) return result;
+    var f = result.feat;
+    var id = null;
+    if (result.key === "alarm") id = (f.n >= 13 || f.duration >= 1500) ? "s_flight" : "s_alarm";
+    else if (result.key === "contact" || result.key === "chatter") id = "s_social";
+    else if (result.key === "begging") id = "s_food";
+    else if (result.key === "territory") id = "s_territory";
+    else if (result.key === "crow") {
+      if (f.n >= 6 && f.rate >= 2.4) id = "c_mob";
+      else if (f.n >= 4) id = (f.syl < 270 && f.rate >= 2.4) ? "c_food" : "c_mob";
+      else if (f.n === 3) id = "c_three";
+      else if (f.db < -19) id = "c_soft";
+      else id = "c_contact";
+    }
+    var c = id ? catalogById(id) : null;
+    if (!c) { result.catalog = null; return result; }
+    result.catalog = c.id;
+    result.name = c.title;
+    result.species = speciesName(c.sp);
+    result.explain = c.meaning + " " + c.doing;
+    result.tip = c.react;
+    return result;
+  }
 
   var SENS = {
     rolig: { margin: 14, label: "Rolig" },
@@ -938,7 +1043,7 @@
 
     conf = Math.max(50, Math.min(94, Math.round(conf)));
     var info = TYPES[key];
-    return {
+    return refineCatalog({
       key: key,
       name: info.name,
       species: info.species,
@@ -946,7 +1051,7 @@
       tip: info.tip,
       confidence: conf,
       feat: feat
-    };
+    });
   }
 
   function showResult(result) {
@@ -1215,6 +1320,17 @@
             0.35 * Math.sin(2 * Math.PI * f0 * 2 * t) +
             0.12 * Math.sin(2 * Math.PI * f0 * 3 * t);
         s *= 0.75 + 0.25 * Math.sin(2 * Math.PI * 38 * t);
+      } else if (kind === "crowharsh") {
+        var fh = 1180 - 140 * (t / dur);
+        s = Math.sin(2 * Math.PI * fh * t) +
+            0.45 * Math.sin(2 * Math.PI * fh * 2 * t) +
+            0.25 * Math.sin(2 * Math.PI * fh * 3 * t);
+        s *= 0.6 + 0.4 * Math.sin(2 * Math.PI * 55 * t);
+        s += (Math.random() * 2 - 1) * 0.12;
+      } else if (kind === "crowsoft") {
+        var fs = 1050 - 80 * (t / dur);
+        s = Math.sin(2 * Math.PI * fs * t) + 0.2 * Math.sin(2 * Math.PI * fs * 2 * t);
+        s *= 0.85 + 0.15 * Math.sin(2 * Math.PI * 22 * t);
       } else if (kind === "begging") {
         var fb = 2700 + 350 * (t / dur);
         s = Math.sin(2 * Math.PI * fb * t) +
@@ -1271,6 +1387,36 @@
       return makeBuffer(1.9, function (data, sr) {
         addPulse(data, sr, 0.25, 0.32, 0.55, "begging");
         addPulse(data, sr, 0.78, 0.34, 0.52, "begging");
+      });
+    }
+    if (kind === "flight") {
+      return makeBuffer(3.4, function (data, sr) {
+        var t = 0.25;
+        for (var i = 0; i < 20; i++) {
+          addPulse(data, sr, t, 0.048, 0.9, "alarm");
+          t += 0.115;
+        }
+      });
+    }
+    if (kind === "crow3") {
+      return makeBuffer(2.4, function (data, sr) {
+        for (var i = 0; i < 3; i++) addPulse(data, sr, 0.22 + i * 0.56, 0.38, 0.7, "crow");
+      });
+    }
+    if (kind === "crowmob") {
+      return makeBuffer(3.6, function (data, sr) {
+        for (var i = 0; i < 7; i++) addPulse(data, sr, 0.22 + i * 0.42, 0.27, 0.72, "crowharsh");
+      });
+    }
+    if (kind === "crowfood") {
+      return makeBuffer(2.6, function (data, sr) {
+        for (var i = 0; i < 5; i++) addPulse(data, sr, 0.22 + i * 0.36, 0.22, 0.66, "crow");
+      });
+    }
+    if (kind === "crowsoft") {
+      return makeBuffer(2.0, function (data, sr) {
+        addPulse(data, sr, 0.22, 0.34, 0.12, "crowsoft");
+        addPulse(data, sr, 0.74, 0.32, 0.11, "crowsoft");
       });
     }
     if (kind === "crow") {
@@ -1888,6 +2034,109 @@ const remap = [-1, 6063, 1702, 1709, 1707, 1713, 1701, 1703, 1708, 1711, 5314, 2
   });
 
 
+
+  // ---- Katalog: ordbok, snakk tilbake og Web Audio-avspilling ----
+  function catalogText(c) {
+    return "<span class='sp'>" + escapeHtml(speciesName(c.sp)) + "</span>" +
+      "<p><b>Lyder som:</b> " + escapeHtml(c.sound) + "</p>" +
+      "<p><b>Betydning:</b> " + escapeHtml(c.meaning) + "</p>" +
+      "<p><b>Fuglen gjør trolig:</b> " + escapeHtml(c.doing) + "</p>" +
+      "<p class='react'><b>Rolig reaksjon:</b> " + escapeHtml(c.react) + "</p>";
+  }
+  function renderDict(filter) {
+    filter = filter || "alle";
+    var box = $("dictList");
+    if (!box) return;
+    var n = 0;
+    box.innerHTML = CATALOG.filter(function (c) { return filter === "alle" || c.sp === filter; }).map(function (c) {
+      n++;
+      return "<article data-dictitem='" + c.id + "' data-sp='" + c.sp + "'><h3>" + n + ". " + escapeHtml(c.title) + "</h3>" +
+        catalogText(c) +
+        "<button type='button' class='dictplay' data-dictplay='" + c.id + "'>▶ Hør eksempel</button></article>";
+    }).join("");
+  }
+  function talkButton(c) {
+    var note = c.warn
+      ? "Varsellyd i mykere Web Audio-versjon — bruk forsiktig, aldri mot hekkende fugler eller nær reir."
+      : "Myk, fuglevennlig versjon laget med Web Audio.";
+    return "<button type='button' class='talkbtn" + (c.sp === "krake" ? " crow" : "") + (c.warn ? " warn" : "") + "' data-syn='" + c.id + "'>" +
+      "<b>▶ " + escapeHtml(c.title) + (c.warn ? " (forsiktig)" : "") + "</b><small>" + escapeHtml(c.sound) + " " + escapeHtml(note) + "</small></button>";
+  }
+  function renderTalkButtons() {
+    var a = $("talkSkjaere"), b = $("talkKrake");
+    if (a) a.innerHTML = CATALOG.filter(function (c) { return c.sp === "skjaere"; }).map(talkButton).join("");
+    if (b) b.innerHTML = CATALOG.filter(function (c) { return c.sp === "krake"; }).map(talkButton).join("");
+  }
+  function applyTalkFilter(filter) {
+    document.querySelectorAll("[data-talkgroup]").forEach(function (el) {
+      var g = el.getAttribute("data-talkgroup");
+      el.hidden = !(filter === "alle" || g === filter || (g === "ekte" && filter === "alle"));
+    });
+    document.querySelectorAll("[data-talkfilter]").forEach(function (b) {
+      b.setAttribute("aria-pressed", b.getAttribute("data-talkfilter") === filter ? "true" : "false");
+    });
+  }
+
+  function synthTalk(c) {
+    // Fuglevennlig: samme mønster som eksempellyden, men mykere og kortere for varsellyder.
+    var buf = synth(c.demo);
+    var d = buf.getChannelData(0);
+    var soft = c.talk ? 0.55 : 0.4;
+    var sr = buf.sampleRate;
+    var fade = Math.floor(sr * 0.03);
+    for (var i = 0; i < d.length; i++) {
+      var e = soft;
+      if (i < fade) e *= i / fade;
+      if (i > d.length - fade) e *= (d.length - i) / fade;
+      d[i] *= e;
+    }
+    return buf;
+  }
+
+  var synthNode = null;
+  var synthGain = null;
+  function stopSynth() {
+    if (synthNode) { try { synthNode.onended = null; synthNode.stop(); } catch (e) {} synthNode = null; }
+  }
+  async function playSynthCatalog(id, btn) {
+    var c = catalogById(id);
+    if (!c) return;
+    clearError();
+    await ensureContext();
+    stopSynth();
+    if (state.talkAudio) { try { state.talkAudio.pause(); } catch (e) {} }
+    var buf = synthTalk(c);
+    var src = state.ctx.createBufferSource();
+    src.buffer = buf;
+    var g = state.ctx.createGain();
+    g.gain.value = Math.max(0, Math.min(1, Number($("talkVol").value) / 100));
+    src.connect(g);
+    g.connect(state.ctx.destination);
+    synthNode = src;
+    synthGain = g;
+    state.talkSynthId = id;
+    state.isPlayingBack = true;
+    state.playbackHoldUntil = 0;
+    clearTimeout(talkHoldTimer);
+    state.pulses = []; state.inPulse = false; state.phraseOpen = false;
+    setPill();
+    setTalkStatus("Spiller av — mikrofon pauset", true);
+    document.querySelectorAll("[data-talk], [data-syn], [data-dictplay]").forEach(function (b) { b.classList.remove("playing"); });
+    if (btn) btn.classList.add("playing");
+    var ended = false;
+    var finish = function () {
+      if (ended) return;
+      ended = true;
+      if (synthNode !== src) return; // en nyere avspilling har tatt over
+      synthNode = null;
+      endTalkPlayback("Ferdig. Mikrofonen lytter igjen.");
+      document.querySelectorAll("[data-syn], [data-dictplay]").forEach(function (b) { b.classList.remove("playing"); });
+    };
+    src.onended = finish;
+    src.start();
+    setTimeout(finish, Math.ceil(buf.duration * 1000) + 400);
+  }
+
   // ---- Snakk tilbake ----
   var TALK = JSON.parse($("talkAudioData").textContent);
   function micPausedByPlayback() {
@@ -1916,6 +2165,7 @@ const remap = [-1, 6063, 1702, 1709, 1707, 1713, 1701, 1703, 1708, 1711, 5314, 2
   function playTalk(key, btn) {
     var uri = TALK[key];
     if (!uri) return;
+    stopSynth();
     if (state.talkAudio) { try { state.talkAudio.pause(); } catch (e) {} }
     var a = new Audio(uri);
     state.talkAudio = a;
@@ -1943,6 +2193,7 @@ const remap = [-1, 6063, 1702, 1709, 1707, 1713, 1701, 1703, 1708, 1711, 5314, 2
   $("talkVol").addEventListener("input", function () {
     $("talkVolText").textContent = $("talkVol").value + " %";
     if (state.talkAudio) state.talkAudio.volume = Number($("talkVol").value) / 100;
+    if (synthGain) synthGain.gain.value = Math.max(0, Math.min(1, Number($("talkVol").value) / 100));
   });
   function selectTab(which) {
     var map = { log: ["tabLog", "panelLog"], dict: ["tabDict", "panelDict"], diary: ["tabDiary", "panelDiary"], talk: ["tabTalk", "panelSnakk"] };
@@ -1957,6 +2208,31 @@ const remap = [-1, 6063, 1702, 1709, 1707, 1713, 1701, 1703, 1708, 1711, 5314, 2
   ["tabLog", "tabDict", "tabDiary"].forEach(function (id, i) {
     $(id).addEventListener("click", function () { selectTab(["log", "dict", "diary"][i]); });
   });
+
+
+  renderDict("alle");
+  renderTalkButtons();
+  document.querySelectorAll("[data-dictfilter]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var f = btn.getAttribute("data-dictfilter");
+      document.querySelectorAll("[data-dictfilter]").forEach(function (b) { b.setAttribute("aria-pressed", b === btn ? "true" : "false"); });
+      renderDict(f);
+    });
+  });
+  document.querySelectorAll("[data-talkfilter]").forEach(function (btn) {
+    btn.addEventListener("click", function () { applyTalkFilter(btn.getAttribute("data-talkfilter")); });
+  });
+  $("panelDict").addEventListener("click", function (e) {
+    var b = e.target.closest ? e.target.closest("[data-dictplay]") : null;
+    if (b) playSynthCatalog(b.getAttribute("data-dictplay"), b);
+  });
+  $("panelSnakk").addEventListener("click", function (e) {
+    var b = e.target.closest ? e.target.closest("[data-syn]") : null;
+    if (b) playSynthCatalog(b.getAttribute("data-syn"), b);
+  });
+  window.__skjaere.catalog = CATALOG;
+  window.__skjaere.playSynthCatalog = playSynthCatalog;
+  window.__skjaere.refineCatalog = refineCatalog;
 
   // initial spectrogram background
   sctx.fillStyle = "#05070b";
