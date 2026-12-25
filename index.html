@@ -221,6 +221,63 @@
   .modalbox p { line-height: 1.45; font-size: 15px; }
   .modalbox button { width: 100%; min-height: 60px; margin-top: 8px; font-size: 17px; }
   .modalbox button.go { background: #3a3014; border-color: #ffd56a; color: #ffe7a8; }
+
+  /* ---- v4 ---- */
+  .v4nav { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; margin: -2px 0 10px; }
+  .v4nav button { min-height: 56px; font-size: 15px; padding: 6px 4px; }
+  .v4nav button[aria-selected="true"] { background: #1d3b38; border-color: var(--accent); color: var(--accent); }
+  .v4card { background: var(--card2); border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; margin-top: 10px; font-size: 14px; line-height: 1.45; }
+  .v4card h3 { margin: 0 0 6px; font-size: 15px; }
+  .v4bird { border-left: 4px solid var(--accent2); }
+  .v4bird b.pct { color: var(--accent); }
+  .v4row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+  .v4row button, .v4full { min-height: 56px; font-size: 16px; }
+  .v4full { width: 100%; margin-top: 8px; }
+  .v4toggle { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 10px; }
+  .v4toggle button { min-width: 120px; min-height: 56px; font-size: 16px; }
+  .v4toggle button[aria-pressed="true"] { background: #1d3b38; border-color: var(--accent); color: var(--accent); }
+  .v4season { background: #14202b; border: 1px solid #2f4a63; border-radius: 16px; padding: 10px 12px; margin-bottom: 10px; }
+  .v4season .stitle { font-weight: 750; font-size: 15px; }
+  .v4season p { margin: 4px 0 0; font-size: 14px; line-height: 1.4; color: #d6e2f0; }
+  .v4seasonsel { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 8px; }
+  .v4seasonsel button { min-height: 52px; font-size: 14px; padding: 6px; }
+  .v4seasonsel button[aria-pressed="true"] { background: #1d3b38; border-color: var(--accent); color: var(--accent); }
+  .v4hekke { background: #4a1d1d; border: 2px solid #ff8a8a; color: #ffe1e1; border-radius: 16px; padding: 12px; margin-bottom: 10px; font-size: 15px; line-height: 1.45; font-weight: 600; }
+  .v4hekke[hidden] { display: none; }
+  .v4hekke b { display: block; font-size: 17px; margin-bottom: 4px; color: #ffb3b3; }
+  .v4flock { margin-top: 12px; }
+  .v4flock ol { margin: 6px 0; padding-left: 22px; }
+  .v4flock li { margin-bottom: 6px; }
+  .v4seq { font-size: 15px; line-height: 1.5; }
+  .v4chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+  .v4chips span { background: #22304a; border-radius: 999px; padding: 4px 10px; font-size: 13px; }
+  .v4birditem { background: var(--card2); border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; margin-top: 8px; }
+  .v4birditem .prof { color: #b9c6da; font-size: 13px; margin-top: 4px; }
+  .v4place { background: var(--card2); border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; margin-top: 8px; }
+  .v4place table, .v4cmp table { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 6px; }
+  .v4place td, .v4place th, .v4cmp td, .v4cmp th { text-align: left; padding: 5px 4px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .v4cmp { overflow-x: hidden; }
+  .v4bars { margin-top: 6px; }
+  .v4bar { display: grid; grid-template-columns: 96px 1fr 70px; gap: 6px; align-items: center; font-size: 13px; margin-top: 4px; }
+  .v4bar i { display: block; height: 12px; border-radius: 99px; background: linear-gradient(90deg, #3ee0c5, #7aa2ff); }
+  .v4svg { width: 100%; height: auto; display: block; margin-top: 8px; background: #0d1117; border: 1px solid var(--line); border-radius: 14px; }
+  .v4tl { list-style: none; margin: 8px 0 0; padding: 0 0 0 14px; border-left: 3px solid #2f4a63; }
+  .v4tl li { position: relative; padding: 6px 0 8px 12px; font-size: 14px; line-height: 1.4; }
+  .v4tl li::before { content: ""; position: absolute; left: -21px; top: 12px; width: 11px; height: 11px; border-radius: 50%; background: var(--accent); }
+  .v4tl li.gave::before { background: #ffd56a; }
+  .v4tl li.mat::before { background: #5ee0a0; }
+  .v4tl li.besok::before { background: #7aa2ff; }
+  .v4tl li.reaksjon::before { background: #ff9f7a; }
+  .v4tl small { color: var(--muted); display: block; }
+  .v4types { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .v4types button { min-height: 60px; font-size: 16px; }
+  .v4types button[aria-pressed="true"] { background: #1d3b38; border-color: var(--accent); color: var(--accent); }
+  .v4pat { display: grid; gap: 6px; margin-top: 6px; }
+  .v4pat div { background: #0d1117; border: 1px solid var(--line); border-radius: 12px; padding: 8px 10px; font-size: 14px; }
+  .v4consent { background: #14202b; border: 1px solid #2f4a63; border-radius: 14px; padding: 10px 12px; margin-top: 10px; }
+  .v4note { color: var(--muted); font-size: 13px; margin: 6px 0 0; }
+  .v4logbird { color: #cfe0ff; font-size: 13px; margin-top: 4px; }
+  .v4small { font-size: 13px; color: #b9c6da; }
 </style>
 </head>
 <body>
@@ -228,12 +285,31 @@
   <header>
     <div>
       <h1>Skjæretolken</h1>
-      <p class="sub">Skjære og kråke · sanntid <span class="v3badge" id="versionBadge">v3</span></p>
+      <p class="sub">Skjære og kråke · sanntid <span class="v3badge" id="versionBadge">v4</span></p>
     </div>
     <div id="statusPill" class="pill">Klar</div>
   </header>
 
   <div id="err" class="err" role="alert"></div>
+
+  <section class="v4season" id="v4SeasonCard">
+    <div class="stitle" id="v4SeasonTitle">Sesong</div>
+    <p id="v4SeasonNote"></p>
+    <p class="v4note" id="v4SeasonAuto"></p>
+    <div class="label" style="margin-top:8px">Forhåndsvis sesong</div>
+    <div class="v4seasonsel" role="group" aria-label="Forhåndsvis sesong">
+      <button type="button" data-v4season="auto" aria-pressed="true">Automatisk</button>
+      <button type="button" data-v4season="vinter" aria-pressed="false">Vinter</button>
+      <button type="button" data-v4season="hekketid" aria-pressed="false">Vår / Hekketid</button>
+      <button type="button" data-v4season="sommer" aria-pressed="false">Sommer / Unger</button>
+      <button type="button" data-v4season="host" aria-pressed="false">Høst</button>
+    </div>
+  </section>
+
+  <div class="v4hekke" id="v4HekkeBanner" role="alert" hidden>
+    <b>Hekketid: ikke spill av rop ved reir!</b>
+    Kråker og skjærer hekker nå (mars–juni). Ikke spill av rop nær reir, og hold god avstand. Fuglene er fredet i hekketiden.
+  </div>
 
   <details class="ethics" id="ethicsCard" open>
     <summary>Etikk: vis hensyn til fuglene</summary>
@@ -241,6 +317,7 @@
       <li>Ikke spill fare- eller varselrop uten grunn – det skaper unødig stress for fuglene.</li>
       <li>Ikke bruk appen nær reir i hekketiden (vår og forsommer).</li>
       <li>Kråker og skjærer er vernet i Norge, og er særlig fredet i hekketiden (naturmangfoldloven og viltloven).</li>
+      <li>Ikke lokk fugler til farlige steder som vei, trafikk, steder med katter eller vinduer de kan fly inn i.</li>
     </ol>
   </details>
 
@@ -258,6 +335,8 @@
     </div>
     <div class="confbar" aria-hidden="true"><i id="confFill"></i></div>
     <div id="v3Result" class="v3box" hidden></div>
+    <div id="v4SeasonResult" class="v4card" hidden></div>
+    <div id="v4BirdResult" class="v4card v4bird" hidden></div>
   </section>
 
   <section class="card">
@@ -298,6 +377,19 @@
     <p class="note" id="clipNote">Korte lydklipp (siste 10) lagres bare i minnet, så du kan høre dem når du tar opp mobilen.</p>
   </section>
 
+<section class="card v4flock" id="v4FlockCard" style="margin-top:12px">
+    <h2>Flokk-modus</h2>
+    <button type="button" id="v4FlockToggle" class="v4full" aria-pressed="false">Flokk-modus: av</button>
+    <p class="note" id="v4FlockStatus">Slå på flokk-modus når flere fugler roper samtidig eller etter hverandre.</p>
+    <div id="v4FlockDemos" hidden>
+      <div class="label">Flokk-eksempler</div>
+      <button type="button" class="v4full" data-v4flock="mat">Flokk ved mat (skjære + kråke)</button>
+      <button type="button" class="v4full" data-v4flock="varsel">Felles varsling (overlappende rop)</button>
+      <button type="button" class="v4full" data-v4flock="rolig">Rolig flokkontakt</button>
+    </div>
+    <div id="v4FlockResult" class="v4card" hidden aria-live="polite"></div>
+  </section>
+
   <section class="card" style="margin-top:12px">
     <h2>Test med eksempellyd</h2>
     <p class="note" style="margin-top:0">Test uten mikrofon: spill en syntetisk skjære- eller kråkelyd gjennom samme analyse.</p>
@@ -331,6 +423,15 @@
       <button type="button" id="tabDict" role="tab" aria-selected="false">Ordbok</button>
       <button type="button" id="tabDiary" role="tab" aria-selected="false">Dagbok</button>
       <button type="button" id="tabTalk" role="tab" aria-selected="false">Snakk</button>
+    </div>
+    <div class="v4nav" role="tablist" id="v4Nav" aria-label="Flere visninger">
+      <button type="button" id="v4TabBirds" role="tab" aria-selected="false">Fugler</button>
+      <button type="button" id="v4TabDialect" role="tab" aria-selected="false">Dialekt</button>
+      <button type="button" id="v4TabGifts" role="tab" aria-selected="false">Gaver</button>
+    </div>
+    <div class="v4consent" id="v4ConsentCard">
+      <div class="v4toggle"><span><b>Samtykke til å lagre sted</b><br><span class="v4note">Valgfritt. Sted lagres bare på denne telefonen og brukes til dialekt-kartet.</span></span><button type="button" id="v4ConsentBtn" aria-pressed="false">Av</button></div>
+      <p class="v4note" id="v4ConsentStatus">Samtykke er av: ingen sted lagres på nye opptak.</p>
     </div>
     <p class="note" id="calStatus" data-calui>Tilpasset ditt vindu (0 tilbakemeldinger)</p>
     <button type="button" id="resetCal" class="ghost" data-calui>Nullstill kalibreringen</button>
@@ -375,6 +476,8 @@
           <li>Ikke spill fare- eller varselrop uten grunn – det skaper unødig stress for fuglene.</li>
           <li>Ikke bruk appen nær reir i hekketiden (vår og forsommer).</li>
           <li>Kråker og skjærer er vernet i Norge, og er særlig fredet i hekketiden (naturmangfoldloven og viltloven).</li>
+      <li>Ikke lokk fugler til farlige steder som vei, trafikk, steder med katter eller vinduer de kan fly inn i.</li>
+          <li>Lagre sted bare hvis du vil: samtykke til sted er av til du slår det på.</li>
         </ol>
         <p style="margin:6px 0 0;font-size:13px">Hold god avstand, bruk lavt volum og korte lyder. Tolkningene er sannsynlige betydninger, ikke sikre oversettelser.</p>
       </div>
@@ -427,6 +530,7 @@
       <button type="button" class="talkbtn" data-talk="krake"><span class="len">2,2 sek</span><b>▶ Kråke-hilsen</b><small>Ekte norsk kråke (Corvus cornix), «kra-kra». Oppfattes som en kråke som melder seg i området.</small></button>
       <button type="button" class="talkbtn talkbtn warn" data-talk="varsel"><span class="len">2,3 sek</span><b>▶ Varselrop (bruk forsiktig)</b><small>Ekte skjære varselskratring. Oppfattes som «fare!» og kan stresse fuglene eller trekke til seg flere.</small></button>
       </details>
+      <p class="welfare" id="v4TalkHekke" hidden><b>Hekketid nå:</b> Ikke spill av rop nær reir. Hold god avstand, bruk lavt volum og korte lyder.</p>
       <p class="welfare">Dyrevelferd: Bruk lavt volum og korte pauser. Ikke bruk skarpe varsellyder mot hekkende fugler eller nær reir — varsellyder kan stresse fuglene eller få hele flokken til å komme skrikende. De fuglevennlige lydene er myke kontakt- og sosialkall.</p>
       <p class="note">Mens en lyd spilles av, og 0,8 sek etterpå, pauser appen mikrofonen, så den ikke logger sin egen lyd som en ny fugl.</p>
       <div class="credit">
@@ -438,6 +542,58 @@
       </div>
       </div>
     </div>
+    <div id="v4PanelBirds" hidden>
+      <h2>Enkeltfugler</h2>
+      <p class="note" style="margin-top:0">Gi faste fugler navn. Appen lærer stemmen deres (frekvens, båndbredde, roplengde, rytme og art) når du trener den med opptak fra resultatkortet eller loggen.</p>
+      <label class="v3field"><span>Navn på fuglen</span><input type="text" id="v4BirdName" placeholder="F.eks. Kråke-Kongen eller Balkong-Skjæra"></label>
+      <label class="v3field"><span>Art</span><select id="v4BirdSpecies"><option value="skjaere">Skjære</option><option value="krake">Kråke</option></select></label>
+      <button type="button" class="v4full" id="v4BirdCreate">Lag navngitt fugl</button>
+      <p class="savednote" id="v4BirdStatus"></p>
+      <div id="v4BirdList"></div>
+    </div>
+    <div id="v4PanelDialect" hidden>
+      <h2>Dialekt-kart</h2>
+      <p class="note" style="margin-top:0">Sammenligner rop fra ulike steder: gjennomsnittlig frekvens, lengde og pulsmønster. Alt skjer lokalt på telefonen, uten karttjenester.</p>
+      <div class="v4consent">
+        <div class="v4toggle"><span><b>Samtykke til å lagre sted</b></span><button type="button" id="v4ConsentBtn2" aria-pressed="false">Av</button></div>
+        <label class="v3field"><span>Stedsnavn</span><input type="text" id="v4PlaceName" placeholder="F.eks. Ulven eller Tøyenparken" list="v4PlaceList"></label>
+        <datalist id="v4PlaceList"><option value="Ulven"></option><option value="Tøyenparken"></option><option value="Sofienbergparken"></option></datalist>
+        <div class="v4row"><button type="button" id="v4SetPlace">Bruk dette stedet</button><button type="button" id="v4GeoBtn">Hent posisjon</button></div>
+        <p class="v4note" id="v4PlaceCurrent"></p>
+        <p class="savednote" id="v4PlaceStatus"></p>
+      </div>
+      <button type="button" class="v4full" id="v4DialectDemo">Last inn eksempeldata for dialekt</button>
+      <div id="v4SvgWrap"><svg id="v4DialectSvg" class="v4svg" viewBox="0 0 360 60" role="img" aria-label="Frekvens per sted"></svg></div>
+      <div id="v4DialectGroups"></div>
+      <h3 style="margin-top:14px">Sammenlign to steder</h3>
+      <div class="v4row">
+        <label class="v3field"><span>Sted A</span><select id="v4CmpA"></select></label>
+        <label class="v3field"><span>Sted B</span><select id="v4CmpB"></select></label>
+      </div>
+      <div id="v4CmpOut"></div>
+    </div>
+    <div id="v4PanelGifts" hidden>
+      <h2>Gave-logg</h2>
+      <p class="note" style="margin-top:0">Registrer gaver fra fuglene, mat du legger ut, besøk og reaksjoner.</p>
+      <div class="label">Type</div>
+      <div class="v4types" role="group" aria-label="Type hendelse">
+        <button type="button" data-v4gifttype="gave" aria-pressed="true">Gave fra fuglene</button>
+        <button type="button" data-v4gifttype="mat" aria-pressed="false">Mat lagt ut</button>
+        <button type="button" data-v4gifttype="besok" aria-pressed="false">Besøk</button>
+        <button type="button" data-v4gifttype="reaksjon" aria-pressed="false">Reaksjon</button>
+      </div>
+      <label class="v3field"><span>Beskrivelse</span><input type="text" id="v4GiftText" placeholder="F.eks. blank knapp, usaltede peanøtter, kom til balkongen"></label>
+      <label class="v3field"><span>Fugl (valgfritt)</span><select id="v4GiftBird"><option value="">Ingen bestemt fugl</option></select></label>
+      <label class="v3field"><span>Sted (valgfritt)</span><input type="text" id="v4GiftPlace" placeholder="F.eks. Balkongen"></label>
+      <label class="v3field"><span>Tidspunkt (valgfritt, ellers nå)</span><input type="datetime-local" id="v4GiftTime"></label>
+      <button type="button" class="v4full" id="v4GiftAdd">Lagre i gave-loggen</button>
+      <p class="savednote" id="v4GiftStatus"></p>
+      <h3 style="margin-top:14px">Mønstre over tid</h3>
+      <div class="v4pat" id="v4GiftPatterns"></div>
+      <h3 style="margin-top:14px">Tidslinje</h3>
+      <ul class="v4tl" id="v4GiftTimeline"></ul>
+      <div class="v4row"><button type="button" id="v4GiftJson">Eksporter gaver JSON</button><button type="button" id="v4GiftCsv">Eksporter gaver CSV</button></div>
+    </div>
   </section>
 </div>
 <div id="dim" role="button" tabindex="0">Dimmet vakt · trykk for å se skjermen</div>
@@ -445,7 +601,7 @@
   <div class="modalbox">
     <h2 id="ethicsModalTitle">Fare- eller varselrop</h2>
     <p id="ethicsModalText"></p>
-    <p>Ikke spill fare- eller varselrop uten grunn – det skaper unødig stress for fuglene. Ikke bruk appen nær reir i hekketiden. Kråker og skjærer er vernet i Norge.</p>
+    <p>Ikke spill fare- eller varselrop uten grunn – det skaper unødig stress for fuglene. Ikke bruk appen nær reir i hekketiden. Kråker og skjærer er vernet og fredet i Norge. Ikke lokk fugler til farlige steder som vei, trafikk, katter eller vinduer.</p>
     <button type="button" id="ethicsCancel">Avbryt – ikke spill av</button>
     <button type="button" class="go" id="ethicsGo">Spill av likevel</button>
   </div>
@@ -3045,6 +3201,958 @@ const remap = [-1, 6063, 1702, 1709, 1707, 1713, 1701, 1703, 1708, 1711, 5314, 2
     currentEntry: function () { return currentEntryId; },
     ethics: function () { return { asked: ethicsAsked, cancelled: ethicsCancelled }; },
     playback: function () { return { id: state.lastPlaybackId || null, source: state.lastPlaybackSource || "innebygd" }; }
+  };
+
+
+  // ================= v4 (25.12.2026) =================
+  var BIRDS_KEY = "skjaere_tolk_birds_v4";
+  var GIFTS_KEY = "skjaere_tolk_gifts_v4";
+  var V4_KEY = "skjaere_tolk_v4";
+  var V4PROF = ["peakHz", "bw", "syl", "duration", "rate"];
+
+  function v4load(key, fallback) {
+    try { var d = JSON.parse(localStorage.getItem(key) || "null"); if (d && typeof d === "object") return d; } catch (e) {}
+    return fallback;
+  }
+  function v4save(key, d) { try { localStorage.setItem(key, JSON.stringify(d)); } catch (e) {} }
+  function loadV4() {
+    var d = v4load(V4_KEY, {});
+    d.consent = d.consent === true;
+    d.place = typeof d.place === "string" ? d.place : "";
+    d.places = Array.isArray(d.places) ? d.places : [];
+    d.seasonPreview = d.seasonPreview || "auto";
+    d.dialectDemo = d.dialectDemo === true;
+    return d;
+  }
+  function saveV4(d) { v4save(V4_KEY, d); }
+  function loadBirds() { var d = v4load(BIRDS_KEY, { birds: [] }); if (!Array.isArray(d.birds)) d.birds = []; return d; }
+  function saveBirds(d) { v4save(BIRDS_KEY, d); }
+  function loadGifts() { var d = v4load(GIFTS_KEY, { items: [] }); if (!Array.isArray(d.items)) d.items = []; return d; }
+  function saveGifts(d) { v4save(GIFTS_KEY, d); }
+  function v4id(p) { return p + Date.now().toString(36) + Math.random().toString(36).slice(2, 6); }
+  function nb1(x, dec) { return Number(x).toFixed(dec == null ? 1 : dec).replace(".", ","); }
+  function cap94(x) { return Math.max(5, Math.min(94, Math.round(x))); }
+
+  // ---------- Sesong ----------
+  var SEASONS = {
+    vinter: { label: "Vinter", months: "desember–februar", note: "Om vinteren leter kråker og skjærer mest etter mat. Mat-rop og kontakt mellom fuglene i flokken veier tyngre i tolkningen." },
+    hekketid: { label: "Vår / Hekketid", months: "mars–juni", note: "I hekketiden forsvarer fuglene reir og revir. Revir- og varselrop veier tyngre, og unge tiggerkall kan høres mot slutten av våren." },
+    sommer: { label: "Sommer / Unger", months: "juli–august", note: "Om sommeren er ungene ute av reiret. Tiggekall og kontakt mellom foreldre og unger veier tyngre i tolkningen." },
+    host: { label: "Høst", months: "september–november", note: "Om høsten samles fuglene i flokker og leter etter mat før vinteren. Kontakt- og matrop veier litt tyngre." }
+  };
+  var SEASON_W = {
+    vinter: { mat: 1.3, kontakt: 1.15, rolig: 1, krangel: 0.9, fare: 1 },
+    hekketid: { krangel: 1.35, fare: 1.2, kontakt: 1, mat: 1, rolig: 0.9 },
+    sommer: { mat: 1.35, kontakt: 1.15, rolig: 1, krangel: 0.9, fare: 1 },
+    host: { kontakt: 1.15, mat: 1.1, rolig: 1.05, krangel: 1, fare: 1 }
+  };
+  function seasonAuto(date) {
+    var m = (date || new Date()).getMonth();
+    if (m === 11 || m <= 1) return "vinter";
+    if (m <= 5) return "hekketid";
+    if (m <= 7) return "sommer";
+    return "host";
+  }
+  function seasonNow() {
+    var p = loadV4().seasonPreview;
+    return SEASONS[p] ? p : seasonAuto();
+  }
+  function isHekketid() { return seasonNow() === "hekketid"; }
+  function seasonAdjust(sit, conf) {
+    var w = (SEASON_W[seasonNow()] || {})[sit] || 1;
+    var base = clampConf(conf);
+    var adj = Math.round(base * w);
+    adj = Math.max(15, Math.min(94, adj));
+    if (w > 1 && adj <= base && base < 94) adj = base + 1;
+    if (w < 1 && adj >= base && base > 15) adj = base - 1;
+    return { pct: adj, w: w };
+  }
+  function renderSeason() {
+    var s = seasonNow(), auto = seasonAuto(), prev = loadV4().seasonPreview;
+    var el = $("v4SeasonTitle");
+    if (el) el.textContent = "Sesong: " + SEASONS[s].label + " (" + SEASONS[s].months + ")" + (SEASONS[prev] ? " · forhåndsvisning" : " · etter datoen i dag");
+    var n = $("v4SeasonNote"); if (n) n.textContent = SEASONS[s].note;
+    var a = $("v4SeasonAuto"); if (a) a.textContent = "Automatisk sesong etter dato: " + SEASONS[auto].label + ".";
+    document.querySelectorAll("[data-v4season]").forEach(function (b) {
+      var v = b.getAttribute("data-v4season");
+      b.setAttribute("aria-pressed", (v === "auto" ? !SEASONS[prev] : prev === v) ? "true" : "false");
+    });
+    var hb = $("v4HekkeBanner"); if (hb) hb.hidden = !isHekketid();
+    var ht = $("v4TalkHekke"); if (ht) ht.hidden = !isHekketid();
+    refreshSeasonOnResult();
+  }
+  function refreshSeasonOnResult() {
+    var box = $("v4SeasonResult");
+    if (!box) return;
+    var r = state.lastClass;
+    if (!r || !r.catalog || $("v3Result").hidden) { box.hidden = true; return; }
+    var c = catalogById(r.catalog);
+    if (!c) { box.hidden = true; return; }
+    var s = seasonNow();
+    var adj = seasonAdjust(c.sit, r.confidence);
+    var extra = "";
+    if (s === "hekketid" && (c.sit === "krangel" || c.sit === "fare")) extra = " I hekketiden betyr dette ofte forsvar av reir eller revir – hold god avstand.";
+    if (s === "sommer" && c.sit === "mat") extra = " Om sommeren er dette ofte en unge som tigger mat av foreldrene.";
+    if (s === "vinter" && c.sit === "mat") extra = " Om vinteren er matrop ofte knyttet til leting etter mat i flokk.";
+    if (s === "host" && c.sit === "kontakt") extra = " Om høsten samles flokkene, så kontaktrop går ofte mellom flere fugler.";
+    box.hidden = false;
+    box.innerHTML = "<b>Sesong: " + escapeHtml(SEASONS[s].label) + "</b> · " + escapeHtml(sitLabel(c.sit)) +
+      " vektet " + nb1(adj.w, 2) + " → sesongjustert sikkerhet <b>" + adj.pct + " %</b><br><span class='v4small'>" + escapeHtml(SEASONS[s].note + extra) + "</span>";
+  }
+
+  // ---------- Enkeltfugler ----------
+  function profileFromFeat(f, sp) {
+    f = f || {};
+    var syl = Number(f.syl) || 0;
+    var bw = Number(f.peakSpread) || 0;
+    if (!bw) bw = Math.max(150, syl * 2.2);
+    return { peakHz: Number(f.peakHz) || 0, bw: bw, syl: syl, duration: Number(f.duration) || 0, rate: Number(f.rate) || 0, n: Number(f.n) || 0, sp: sp || "" };
+  }
+  function birdDist(p, q) {
+    var dp = (p.peakHz - q.peakHz) / 160;
+    var dbw = (p.bw - q.bw) / 260;
+    var ds = (p.syl - q.syl) / 90;
+    var dd = (p.duration - q.duration) / 650;
+    var dr = (p.rate - q.rate) / 1.8;
+    var d = Math.sqrt(dp * dp + dbw * dbw * 0.5 + ds * ds * 0.6 + dd * dd * 0.5 + dr * dr * 0.6);
+    if (p.sp && q.sp && p.sp !== q.sp) d += 3;
+    return d;
+  }
+  function matchBird(feat, sp) {
+    var birds = loadBirds().birds.filter(function (b) { return b.profile && b.profile.count > 0; });
+    if (!birds.length || !feat) return null;
+    var p = profileFromFeat(feat, sp);
+    var rows = birds.map(function (b) { return { b: b, d: birdDist(p, b.profile) }; }).sort(function (a, b) { return a.d - b.d; });
+    var best = rows[0];
+    var conf = 94 * Math.exp(-best.d / 1.6);
+    if (rows[1]) {
+      var gap = rows[1].d - best.d;
+      conf *= 0.7 + 0.3 * Math.min(1, gap / 1.2);
+    } else {
+      conf *= 0.92;
+    }
+    conf = Math.min(94, Math.round(conf));
+    return { id: best.b.id, name: best.b.name, conf: conf, dist: best.d, second: rows[1] ? rows[1].b.name : null, samples: best.b.profile.count };
+  }
+  function trainBird(birdId, feat, sp, entryId) {
+    var d = loadBirds();
+    var b = null;
+    d.birds.forEach(function (x) { if (x.id === birdId) b = x; });
+    if (!b || !feat) return null;
+    var p = profileFromFeat(feat, sp);
+    var pr = b.profile && b.profile.count ? b.profile : { count: 0 };
+    var k = pr.count || 0;
+    V4PROF.forEach(function (key) { pr[key] = ((Number(pr[key]) || 0) * k + p[key]) / (k + 1); });
+    pr.count = k + 1;
+    pr.sp = sp || pr.sp || "";
+    b.profile = pr;
+    b.species = b.species || sp || "";
+    b.samples = (b.samples || []).concat([{ t: Date.now(), entry: entryId || null, peakHz: Math.round(p.peakHz), duration: Math.round(p.duration), rate: p.rate }]).slice(-50);
+    saveBirds(d);
+    if (entryId) {
+      var e = findEntry(entryId);
+      if (e) { e.it.v4 = e.it.v4 || {}; e.it.v4.birdId = b.id; e.it.v4.birdName = b.name; e.it.v4.birdConf = 94; e.it.v4.trained = true; saveLog(e.items); }
+    }
+    return b;
+  }
+  function spOfEntry(it) {
+    var c = it && it.catalog ? catalogById(it.catalog) : null;
+    if (c) return c.sp;
+    return it && /Kråke/.test(it.species || "") ? "krake" : "skjaere";
+  }
+  function birdOptions(selected) {
+    var birds = loadBirds().birds;
+    return "<option value=''>Velg navngitt fugl …</option>" + birds.map(function (b) {
+      return "<option value='" + escapeHtml(b.id) + "'" + (b.id === selected ? " selected" : "") + ">" + escapeHtml(b.name) + "</option>";
+    }).join("");
+  }
+  function birdLineHtml(m, it) {
+    if (it && it.v4 && it.v4.trained && it.v4.birdName) return "Brukt til å trene <b>" + escapeHtml(it.v4.birdName) + "</b>.";
+    if (!m) return "Ingen navngitte fugler med stemmeprofil ennå. Lag en fugl under «Fugler» og tren den med opptak.";
+    if (m.conf < 35) return "Sannsynlig fugl: <b>" + escapeHtml(m.name) + "</b> · bare <b class='pct'>" + m.conf + " %</b> sikkerhet – stemmen ligner lite på de lagrede fuglene.";
+    return "Sannsynlig fugl: <b>" + escapeHtml(m.name) + "</b> · <b class='pct'>" + m.conf + " %</b> sikkerhet" +
+      (m.second ? " <span class='v4small'>(nest nærmest: " + escapeHtml(m.second) + ")</span>" : "");
+  }
+  function trainHtml(prefix, it) {
+    var birds = loadBirds().birds;
+    if (!birds.length) return "<p class='v4note'>Lag en navngitt fugl under «Fugler» for å trene den med dette opptaket.</p>";
+    return "<label class='v3field'><span>Hvilken fugl var dette? Tren stemmeprofilen</span><select data-v4birdsel='" + escapeHtml(prefix) + "'>" + birdOptions(it && it.v4 && it.v4.birdId) + "</select></label>" +
+      "<button type='button' class='v4full' data-v4train='" + escapeHtml(prefix) + "'>Tren valgt fugl med dette opptaket</button>" +
+      "<p class='savednote' data-v4trainnote='" + escapeHtml(prefix) + "'></p>";
+  }
+  var v4LastMatch = null;
+  function renderBirdOnResult() {
+    var box = $("v4BirdResult");
+    if (!box) return;
+    var id = window.__skjaere.v3.currentEntry();
+    var r = state.lastClass;
+    if (!id || !r || !r.catalog || $("v3Result").hidden) { box.hidden = true; v4LastMatch = null; return; }
+    var e = findEntry(id);
+    var it = e ? e.it : null;
+    var feat = (it && it.feat) || r.feat;
+    var sp = r.catalog && catalogById(r.catalog) ? catalogById(r.catalog).sp : "skjaere";
+    var m = matchBird(feat, sp);
+    v4LastMatch = m;
+    if (it && m && !(it.v4 && it.v4.trained)) {
+      it.v4 = it.v4 || {};
+      it.v4.birdId = m.id; it.v4.birdName = m.name; it.v4.birdConf = m.conf;
+      saveLog(e.items);
+    }
+    box.hidden = false;
+    box.innerHTML = "<h3>Enkeltfugl</h3><p id='v4BirdLine' style='margin:0'>" + birdLineHtml(m, it) + "</p>" + trainHtml("cur", it);
+    renderLog();
+  }
+  function enhanceLogV4() {
+    var items = loadLog();
+    var nodes = $("logList").querySelectorAll(".logitem");
+    if (!items.length || nodes.length !== items.length) return;
+    v4Enhancing = true;
+    var birds = loadBirds().birds;
+    items.forEach(function (it, idx) {
+      var el = nodes[idx];
+      if (!el || !it) return;
+      var old = el.querySelector(".v4logextra");
+      if (old) old.remove();
+      if (!it.feat || !it.catalog) return;
+      var m = null;
+      if (it.v4 && it.v4.trained) m = null;
+      else if (birds.some(function (b) { return b.profile && b.profile.count; })) m = matchBird(it.feat, spOfEntry(it));
+      else if (it.v4 && it.v4.birdName) m = { name: it.v4.birdName, conf: Math.min(94, it.v4.birdConf || 0) };
+      var div = document.createElement("div");
+      div.className = "v4logextra";
+      var placeTxt = it.place ? " · Sted: " + escapeHtml(it.place) : "";
+      div.innerHTML = "<div class='v4logbird'>Enkeltfugl: " + birdLineHtml(m, it) + placeTxt + "</div>" +
+        (birds.length ? "<details><summary class='v4small' style='min-height:44px;display:flex;align-items:center;cursor:pointer'>Tren en navngitt fugl med dette opptaket</summary>" + trainHtml(it.id || "", it) + "</details>" : "");
+      el.appendChild(div);
+    });
+    setTimeout(function () { v4Enhancing = false; }, 0);
+  }
+  var v4Enhancing = false;
+  new MutationObserver(function () { if (v4Enhancing) return; enhanceLogV4(); }).observe($("logList"), { childList: true });
+
+  function renderBirdsPanel() {
+    var d = loadBirds();
+    var box = $("v4BirdList");
+    if (!box) return;
+    if (!d.birds.length) { box.innerHTML = "<p class='note'>Ingen navngitte fugler ennå. Gi en fast fugl et navn, for eksempel «Kråke-Kongen» eller «Balkong-Skjæra».</p>"; return; }
+    box.innerHTML = d.birds.map(function (b) {
+      var p = b.profile;
+      var prof = p && p.count ? "Stemmeprofil fra " + p.count + (p.count === 1 ? " opptak" : " opptak") + ": frekvens " + Math.round(p.peakHz) + " Hz · båndbredde " + Math.round(p.bw) + " Hz · roplengde " + Math.round(p.syl) + " ms · rytme " + nb1(p.rate) + " pulser/sek · lengde " + Math.round(p.duration) + " ms"
+        : "Ingen stemmeprofil ennå. Tren fuglen med et opptak fra resultatkortet eller loggen.";
+      return "<div class='v4birditem' data-v4bird='" + escapeHtml(b.id) + "'><b>" + escapeHtml(b.name) + "</b> <span class='v4small'>· " + escapeHtml(b.species === "krake" ? "Kråke" : "Skjære") + "</span>" +
+        "<div class='prof'>" + escapeHtml(prof) + "</div>" +
+        "<label class='v3field'><span>Nytt navn</span><input type='text' data-v4rename='" + escapeHtml(b.id) + "' value='" + escapeHtml(b.name) + "'></label>" +
+        "<div class='v4row'><button type='button' data-v4renamebtn='" + escapeHtml(b.id) + "'>Gi nytt navn</button>" +
+        "<button type='button' data-v4delbird='" + escapeHtml(b.id) + "'>Slett fugl</button></div></div>";
+    }).join("");
+  }
+
+  // ---------- Dialekt-kart ----------
+  var DIALECT_DEMO = [
+    { place: "Ulven", sp: "skjaere", peakHz: 2210, duration: 620, rate: 5.4, n: 4 },
+    { place: "Ulven", sp: "skjaere", peakHz: 2260, duration: 590, rate: 5.6, n: 4 },
+    { place: "Ulven", sp: "skjaere", peakHz: 2180, duration: 640, rate: 5.2, n: 3 },
+    { place: "Ulven", sp: "krake", peakHz: 1060, duration: 940, rate: 1.8, n: 2 },
+    { place: "Ulven", sp: "krake", peakHz: 1090, duration: 910, rate: 1.9, n: 2 },
+    { place: "Tøyenparken", sp: "skjaere", peakHz: 2470, duration: 540, rate: 6.1, n: 4 },
+    { place: "Tøyenparken", sp: "skjaere", peakHz: 2510, duration: 560, rate: 6.0, n: 5 },
+    { place: "Tøyenparken", sp: "skjaere", peakHz: 2440, duration: 520, rate: 6.3, n: 4 },
+    { place: "Tøyenparken", sp: "krake", peakHz: 1140, duration: 1010, rate: 1.7, n: 2 },
+    { place: "Tøyenparken", sp: "krake", peakHz: 1165, duration: 990, rate: 1.6, n: 3 },
+    { place: "Sofienbergparken", sp: "skjaere", peakHz: 2330, duration: 700, rate: 4.8, n: 4 },
+    { place: "Sofienbergparken", sp: "krake", peakHz: 1010, duration: 880, rate: 2.0, n: 2 }
+  ];
+  function dialectSamples() {
+    var out = [];
+    loadLog().forEach(function (it) {
+      if (!it || !it.place || !it.feat) return;
+      out.push({ place: it.place, sp: spOfEntry(it), peakHz: Number(it.feat.peakHz) || 0, duration: Number(it.feat.duration) || 0, rate: Number(it.feat.rate) || 0, n: Number(it.feat.n) || 0, demo: false });
+    });
+    if (loadV4().dialectDemo) DIALECT_DEMO.forEach(function (s) { out.push({ place: s.place, sp: s.sp, peakHz: s.peakHz, duration: s.duration, rate: s.rate, n: s.n, demo: true }); });
+    return out;
+  }
+  function dialectGroups() {
+    var g = {};
+    dialectSamples().forEach(function (s) {
+      var k = s.place + "|" + s.sp;
+      if (!g[k]) g[k] = { place: s.place, sp: s.sp, list: [], demo: false };
+      g[k].list.push(s);
+      if (s.demo) g[k].demo = true;
+    });
+    return Object.keys(g).map(function (k) {
+      var x = g[k], n = x.list.length;
+      var avg = function (key) { return x.list.reduce(function (a, s) { return a + s[key]; }, 0) / n; };
+      return { place: x.place, sp: x.sp, n: n, demo: x.demo, hz: avg("peakHz"), dur: avg("duration"), rate: avg("rate"), pulses: avg("n") };
+    }).sort(function (a, b) { return a.place.localeCompare(b.place, "nb") || a.sp.localeCompare(b.sp); });
+  }
+  function dialectPlaces() {
+    var seen = {};
+    dialectGroups().forEach(function (g) { seen[g.place] = true; });
+    return Object.keys(seen).sort(function (a, b) { return a.localeCompare(b, "nb"); });
+  }
+  function patternWord(rate) { return rate >= 6 ? "raskt" : rate >= 3.5 ? "middels" : "rolig"; }
+  function renderConsent() {
+    var d = loadV4();
+    ["v4ConsentBtn", "v4ConsentBtn2"].forEach(function (id) {
+      var b = $(id); if (!b) return;
+      b.setAttribute("aria-pressed", d.consent ? "true" : "false");
+      b.textContent = d.consent ? "På" : "Av";
+    });
+    var s = $("v4ConsentStatus");
+    if (s) s.textContent = d.consent ? "Samtykke er gitt: sted lagres på nye opptak når du har valgt et sted." : "Samtykke er av: ingen sted lagres på nye opptak.";
+    var pc = $("v4PlaceCurrent");
+    if (pc) pc.textContent = d.consent ? (d.place ? "Sted for nye opptak: " + d.place : "Ingen sted valgt ennå.") : "Slå på samtykke for å lagre sted.";
+    var inp = $("v4PlaceName"); if (inp && document.activeElement !== inp) inp.value = d.place || "";
+    var geo = $("v4GeoBtn"); if (geo) geo.disabled = !d.consent;
+    var setp = $("v4SetPlace"); if (setp) setp.disabled = !d.consent;
+  }
+  function renderDialect() {
+    renderConsent();
+    var groups = dialectGroups();
+    var places = dialectPlaces();
+    var box = $("v4DialectGroups");
+    var demo = loadV4().dialectDemo;
+    $("v4DialectDemo").textContent = demo ? "Fjern eksempeldata for dialekt" : "Last inn eksempeldata for dialekt";
+    if (!groups.length) {
+      box.innerHTML = "<p class='note'>Ingen opptak med sted ennå. Slå på samtykke, velg sted og gjør noen opptak – eller last inn eksempeldata.</p>";
+    } else {
+      var maxHz = Math.max.apply(null, groups.map(function (g) { return g.hz; })) || 1;
+      box.innerHTML = places.map(function (pl) {
+        var gs = groups.filter(function (g) { return g.place === pl; });
+        return "<div class='v4place' data-v4place='" + escapeHtml(pl) + "'><b>" + escapeHtml(pl) + "</b>" + (gs.some(function (g) { return g.demo; }) ? " <span class='v4small'>(inneholder eksempeldata)</span>" : "") +
+          "<table><tr><th>Art</th><th>Opptak</th><th>Frekvens</th><th>Lengde</th><th>Mønster</th></tr>" +
+          gs.map(function (g) {
+            return "<tr><td>" + (g.sp === "krake" ? "Kråke" : "Skjære") + "</td><td>" + g.n + "</td><td>" + Math.round(g.hz) + " Hz</td><td>" + Math.round(g.dur) + " ms</td><td>" + nb1(g.rate) + "/sek · " + nb1(g.pulses) + " pulser</td></tr>";
+          }).join("") + "</table><div class='v4bars'>" + gs.map(function (g) {
+            return "<div class='v4bar'><span>" + (g.sp === "krake" ? "Kråke" : "Skjære") + "</span><i style='width:" + Math.max(4, Math.round(100 * g.hz / maxHz)) + "%'></i><span>" + Math.round(g.hz) + " Hz</span></div>";
+          }).join("") + "</div></div>";
+      }).join("");
+      // enkel SVG-oversikt (helt lokal, ingen karttjeneste)
+      var svg = $("v4DialectSvg");
+      var h = 30 + places.length * 34;
+      var rows = places.map(function (pl, i) {
+        var gs = groups.filter(function (g) { return g.place === pl; });
+        var y = 26 + i * 34;
+        return "<text x='6' y='" + (y + 12) + "' fill='#f3f6fb' font-size='12'>" + escapeHtml(pl.slice(0, 16)) + "</text>" + gs.map(function (g, j) {
+          var w = Math.round(200 * g.hz / maxHz);
+          var yy = y + j * 13;
+          return "<rect x='120' y='" + yy + "' width='" + w + "' height='10' rx='5' fill='" + (g.sp === "krake" ? "#7aa2ff" : "#3ee0c5") + "'></rect>" +
+            "<text x='" + (124 + w) + "' y='" + (yy + 9) + "' fill='#c9d4e4' font-size='10'>" + Math.round(g.hz) + "</text>";
+        }).join("");
+      }).join("");
+      svg.setAttribute("viewBox", "0 0 360 " + h);
+      svg.innerHTML = "<text x='6' y='14' fill='#9aa6b8' font-size='11'>Gjennomsnittlig frekvens per sted (grønn = skjære, blå = kråke)</text>" + rows;
+      svg.parentNode.hidden = false;
+    }
+    if (!groups.length) $("v4DialectSvg").parentNode.hidden = true;
+    ["v4CmpA", "v4CmpB"].forEach(function (id, i) {
+      var sel = $(id);
+      var cur = sel.value;
+      sel.innerHTML = places.map(function (p) { return "<option value='" + escapeHtml(p) + "'>" + escapeHtml(p) + "</option>"; }).join("");
+      if (places.indexOf(cur) >= 0) sel.value = cur;
+      else if (places.length) sel.selectedIndex = Math.min(i, places.length - 1);
+    });
+    renderCompare();
+  }
+  function renderCompare() {
+    var a = $("v4CmpA").value, b = $("v4CmpB").value;
+    var out = $("v4CmpOut");
+    var groups = dialectGroups();
+    if (!a || !b) { out.innerHTML = "<p class='note'>Minst to steder trengs for å sammenligne.</p>"; return; }
+    if (a === b) { out.innerHTML = "<p class='note'>Velg to ulike steder for å sammenligne.</p>"; return; }
+    var html = "";
+    ["skjaere", "krake"].forEach(function (sp) {
+      var ga = groups.filter(function (g) { return g.place === a && g.sp === sp; })[0];
+      var gb = groups.filter(function (g) { return g.place === b && g.sp === sp; })[0];
+      if (!ga || !gb) return;
+      var dHz = Math.round(gb.hz - ga.hz), dDur = Math.round(gb.dur - ga.dur), dRate = gb.rate - ga.rate;
+      var sign = function (x, dec) { return (x > 0 ? "+" : "") + (dec ? nb1(x, dec) : String(x)); };
+      html += "<div class='v4place v4cmp' data-v4cmp='" + sp + "'><b>" + (sp === "krake" ? "Kråke" : "Skjære") + "</b><table><tr><th></th><th>" + escapeHtml(a) + "</th><th>" + escapeHtml(b) + "</th><th>Forskjell</th></tr>" +
+        "<tr><td>Frekvens</td><td>" + Math.round(ga.hz) + " Hz</td><td>" + Math.round(gb.hz) + " Hz</td><td>" + sign(dHz) + " Hz</td></tr>" +
+        "<tr><td>Lengde</td><td>" + Math.round(ga.dur) + " ms</td><td>" + Math.round(gb.dur) + " ms</td><td>" + sign(dDur) + " ms</td></tr>" +
+        "<tr><td>Mønster</td><td>" + nb1(ga.rate) + "/sek (" + patternWord(ga.rate) + ")</td><td>" + nb1(gb.rate) + "/sek (" + patternWord(gb.rate) + ")</td><td>" + sign(dRate, 1) + "/sek</td></tr>" +
+        "<tr><td>Pulser</td><td>" + nb1(ga.pulses) + "</td><td>" + nb1(gb.pulses) + "</td><td>" + sign(Math.round((gb.pulses - ga.pulses) * 10) / 10, 1) + "</td></tr></table>" +
+        "<p class='v4small' style='margin:6px 0 0'>" + (Math.abs(dHz) < 40 ? "Frekvensen er omtrent lik på de to stedene." : escapeHtml(b) + " har " + (dHz > 0 ? "lysere" : "dypere") + " rop enn " + escapeHtml(a) + " (" + Math.abs(dHz) + " Hz forskjell).") +
+        " " + (Math.abs(dRate) < 0.3 ? "Pulsmønsteret er omtrent likt." : "Pulsmønsteret er " + (dRate > 0 ? "raskere" : "roligere") + " i " + escapeHtml(b) + ".") + "</p></div>";
+    });
+    out.innerHTML = html || "<p class='note'>Ingen felles art på begge stedene ennå.</p>";
+  }
+  function attachPlaceToNewest(entryId) {
+    var d = loadV4();
+    if (!d.consent || !d.place || !entryId) return;
+    var e = findEntry(entryId);
+    if (!e) return;
+    if (!e.it.place) { e.it.place = d.place; e.it.v4 = e.it.v4 || {}; e.it.v4.placeConsent = true; saveLog(e.items); renderLog(); }
+  }
+
+  // ---------- Flokk-modus ----------
+  var flockOn = false;
+  var flockBuf = null;
+  var flockLast = null;
+  var V4_TAP = 16384;
+  function v4EnsureTap() {
+    if (!state.ctx) return;
+    if (!flockBuf || flockBuf.length !== V4_TAP) { flockBuf = new Float32Array(V4_TAP); state.v4tapWrite = 0; state.v4tapFilled = 0; }
+    if (state.v4tap) return;
+    var proc = state.ctx.createScriptProcessor(4096, 1, 1);
+    var sink = state.ctx.createGain();
+    sink.gain.value = 0;
+    proc.onaudioprocess = function (ev) {
+      var inp = ev.inputBuffer.getChannelData(0);
+      for (var i = 0; i < inp.length; i++) {
+        flockBuf[state.v4tapWrite] = inp[i];
+        state.v4tapWrite = (state.v4tapWrite + 1) % V4_TAP;
+        if (state.v4tapFilled < V4_TAP) state.v4tapFilled++;
+      }
+    };
+    state.highpass.connect(proc);
+    proc.connect(sink);
+    sink.connect(state.ctx.destination);
+    state.v4tap = proc;
+  }
+  function v4Snapshot() {
+    if (!flockBuf || !state.v4tapFilled) return null;
+    var n = state.v4tapFilled;
+    var out = new Float32Array(n);
+    var start = (state.v4tapWrite - n + V4_TAP) % V4_TAP;
+    for (var i = 0; i < n; i++) out[i] = flockBuf[(start + i) % V4_TAP];
+    return out;
+  }
+  function goertzel(x, from, len, freq, sr) {
+    var k = 2 * Math.cos(2 * Math.PI * freq / sr);
+    var s0 = 0, s1 = 0, s2 = 0;
+    for (var i = 0; i < len; i++) {
+      var w = 0.5 - 0.5 * Math.cos(2 * Math.PI * i / (len - 1));
+      s0 = x[from + i] * w + k * s1 - s2;
+      s2 = s1; s1 = s0;
+    }
+    return Math.sqrt(Math.max(0, s1 * s1 + s2 * s2 - k * s1 * s2)) / len;
+  }
+  var LOW_F = [], HIGH_F = [];
+  for (var fq = 850; fq <= 1450; fq += 50) LOW_F.push(fq);
+  for (var fq2 = 1600; fq2 <= 6500; fq2 += 100) HIGH_F.push(fq2);
+  function bandAnalyze(samples, sr) {
+    var N = 1024, hop = Math.round(sr * 0.01);
+    var frames = [];
+    for (var p = 0; p + N <= samples.length; p += hop) {
+      var lo = 0, loF = 0, hi = 0, hiF = 0, all = 0;
+      LOW_F.forEach(function (f) { var m = goertzel(samples, p, N, f, sr); if (m > lo) { lo = m; loF = f; } });
+      HIGH_F.forEach(function (f) { var m = goertzel(samples, p, N, f, sr); if (m > hi) { hi = m; hiF = f; } });
+      var e = 0; for (var i = 0; i < N; i += 4) e += samples[p + i] * samples[p + i];
+      frames.push({ t: (p + N / 2) / sr * 1000, lo: lo, loF: loF, hi: hi, hiF: hiF, rms: Math.sqrt(e / (N / 4)) });
+    }
+    return frames;
+  }
+  function bandSegments(frames, band) {
+    var key = band === "low" ? "lo" : "hi", other = band === "low" ? "hi" : "lo";
+    var max = 0;
+    frames.forEach(function (f) { if (f[key] > max) max = f[key]; });
+    if (max < 0.002) return [];
+    var sorted = frames.map(function (f) { return f[key]; }).sort(function (a, b) { return a - b; });
+    var floor = sorted[Math.floor(sorted.length * 0.2)] || 0;
+    var thr = Math.max(max * 0.18, floor * 4, 0.0015);
+    var active = frames.map(function (f) { return f[key] > thr && f[key] > f[other] * 0.45; });
+    // pulser
+    var pulses = [], inP = false, st = 0;
+    for (var i = 0; i <= frames.length; i++) {
+      var a = i < frames.length && active[i];
+      if (a && !inP) { inP = true; st = i; }
+      if (!a && inP) {
+        inP = false;
+        if (i - st >= 2) pulses.push({ s: st, e: i - 1 });
+      }
+    }
+    // slå sammen pulser med kort hull (< 25 ms)
+    var merged = [];
+    pulses.forEach(function (p) {
+      var last = merged[merged.length - 1];
+      if (last && frames[p.s].t - frames[last.e].t < 25) last.e = p.e; else merged.push({ s: p.s, e: p.e });
+    });
+    // grupper pulser til rop (hull < 650 ms)
+    var calls = [];
+    merged.forEach(function (p) {
+      var last = calls[calls.length - 1];
+      if (last && frames[p.s].t - frames[last.e].t < 650) { last.e = p.e; last.pulses.push(p); }
+      else calls.push({ s: p.s, e: p.e, pulses: [p] });
+    });
+    return calls.map(function (c) {
+      var hz = [], db = -120;
+      c.pulses.forEach(function (p) {
+        for (var j = p.s; j <= p.e; j++) { hz.push(band === "low" ? frames[j].loF : frames[j].hiF); db = Math.max(db, 20 * Math.log10(frames[j].rms + 1e-9)); }
+      });
+      hz.sort(function (a, b) { return a - b; });
+      var syls = c.pulses.map(function (p) { return frames[p.e].t - frames[p.s].t + 10; }).sort(function (a, b) { return a - b; });
+      var start = frames[c.s].t - 5, end = frames[c.e].t + 5;
+      var n = c.pulses.length;
+      var rate = n <= 1 ? 1000 / Math.max(1, end - start) : (n - 1) * 1000 / Math.max(1, frames[c.pulses[n - 1].s].t - frames[c.pulses[0].s].t);
+      return { band: band, start: start, end: end, n: n, peakHz: hz[Math.floor(hz.length / 2)] || 0, syl: syls[Math.floor(syls.length / 2)] || 0, duration: end - start, rate: rate, db: db,
+        spread: hz.length ? hz[hz.length - 1] - hz[0] : 0 };
+    });
+  }
+  function classifySegment(seg) {
+    var id;
+    if (seg.band === "low") {
+      if (seg.n >= 6) id = "c_mob";
+      else if (seg.n >= 4) id = "c_food";
+      else if (seg.n === 3) id = "c_three";
+      else if (seg.db < -30) id = "c_soft";
+      else id = "c_contact";
+    } else {
+      if (seg.n >= 13) id = "s_flight";
+      else if (seg.n >= 6 && seg.rate >= 6) id = "s_alarm";
+      else if (seg.peakHz >= 3400 && seg.n >= 4) id = "s_territory";
+      else if (seg.syl >= 220) id = "s_food";
+      else if (seg.n >= 5 && seg.rate >= 4.5) id = "s_alarm";
+      else id = "s_social";
+    }
+    return id;
+  }
+  function flockSituation(voices) {
+    var sits = voices.map(function (v) { var c = catalogById(v.call); return c ? c.sit : "kontakt"; });
+    var count = function (s) { return sits.filter(function (x) { return x === s; }).length; };
+    var scores = {
+      "Felles varsling / mobbing": count("fare") * 2 + (voices.some(function (v) { return v.call === "c_mob"; }) ? 1.5 : 0),
+      "Matsamling": count("mat") * 2 + (count("mat") && voices.length > 1 ? 0.6 : 0),
+      "Revirkrangel": count("krangel") * 2 + (voices.some(function (v) { return v.call === "c_mob"; }) ? 0.5 : 0),
+      "Rolig flokkontakt": count("kontakt") * 1.4 + count("rolig") * 1.4
+    };
+    if (count("fare") && voices.some(function (v) { return v.call === "c_mob"; })) scores["Felles varsling / mobbing"] += 1;
+    var best = null;
+    Object.keys(scores).forEach(function (k) { if (!best || scores[k] > scores[best]) best = k; });
+    var tot = 0; Object.keys(scores).forEach(function (k) { tot += scores[k]; });
+    var conf = tot ? Math.round(45 + 45 * scores[best] / tot) : 50;
+    if (voices.length < 2) conf -= 10;
+    return { name: best, conf: Math.max(20, Math.min(92, conf)) };
+  }
+  function analyzeFlock(samples, sr) {
+    if (!samples || samples.length < 2048) return null;
+    var frames = bandAnalyze(samples, sr);
+    var segs = bandSegments(frames, "low").concat(bandSegments(frames, "high"));
+    segs = segs.filter(function (s) { return s.duration >= 30; });
+    segs.sort(function (a, b) { return a.start - b.start; });
+    if (!segs.length) return { voices: [], situation: null };
+    // stemmer: grupper segmenter etter bånd og frekvens
+    var tracks = [];
+    segs.forEach(function (s) {
+      s.call = classifySegment(s);
+      var c = catalogById(s.call);
+      s.sp = c ? c.sp : (s.band === "low" ? "krake" : "skjaere");
+      var best = null;
+      tracks.forEach(function (t) {
+        if (t.band !== s.band) return;
+        var d = Math.abs(t.hz - s.peakHz);
+        if (d < (s.band === "low" ? 120 : 380) && (!best || d < best.d)) best = { t: t, d: d };
+      });
+      if (best) { best.t.segs.push(s); best.t.hz = (best.t.hz * (best.t.segs.length - 1) + s.peakHz) / best.t.segs.length; s.track = best.t; }
+      else { var t = { band: s.band, hz: s.peakHz, segs: [s], sp: s.sp }; tracks.push(t); s.track = t; }
+    });
+    tracks.sort(function (a, b) { return a.segs[0].start - b.segs[0].start; });
+    var letters = "ABCDEFGH";
+    tracks.forEach(function (t, i) {
+      t.label = "Fugl " + letters[i];
+      var m = matchBird({ peakHz: t.hz, syl: t.segs[0].syl, duration: t.segs[0].duration, rate: t.segs[0].rate, peakSpread: t.segs[0].spread }, t.sp);
+      t.bird = m && m.conf >= 45 ? m : null;
+    });
+    var voices = segs.map(function (s, i) {
+      var c = catalogById(s.call);
+      var prev = i > 0 ? segs[i - 1] : null;
+      return { idx: i + 1, label: s.track.label, bird: s.track.bird, sp: s.sp, call: s.call, callName: c ? c.short : "", sit: c ? sitLabel(c.sit) : "",
+        start: s.start, end: s.end, peakHz: Math.round(s.peakHz), n: s.n, rate: s.rate,
+        answerTo: prev && prev.track !== s.track ? prev.track.label : null,
+        gap: prev ? Math.max(0, (s.start - prev.end) / 1000) : 0,
+        overlap: prev ? s.start < prev.end : false };
+    });
+    return { voices: voices, tracks: tracks.map(function (t) { return { label: t.label, sp: t.sp, hz: Math.round(t.hz), bird: t.bird, calls: t.segs.length }; }), situation: flockSituation(voices) };
+  }
+  function flockVoiceName(v) {
+    return v.label + " (" + (v.sp === "krake" ? "Kråke" : "Skjære") + (v.bird ? " / " + v.bird.name : "") + ")";
+  }
+  function renderFlock(res, source) {
+    var box = $("v4FlockResult");
+    if (!box) return;
+    flockLast = res;
+    box.hidden = false;
+    if (!res || !res.voices.length) {
+      box.innerHTML = "<h3>Flokk-modus</h3><p class='note' style='margin:0'>Fant ingen tydelige fuglerop i flokk-opptaket.</p>";
+      return;
+    }
+    var lines = res.voices.map(function (v) {
+      var role;
+      if (v.idx === 1) role = "ropte";
+      else if (v.answerTo) role = "svarte" + (v.overlap ? " (samtidig, overlappende)" : " etter " + nb1(v.gap) + " s");
+      else role = "ropte igjen";
+      return "<li>" + v.idx + ". " + escapeHtml(flockVoiceName(v)) + " " + role + ": " + escapeHtml(v.sit) + " <span class='v4small'>(" + escapeHtml(v.callName) + " · " + v.peakHz + " Hz · " + v.n + " pulser)</span></li>";
+    });
+    var seq = res.voices.map(function (v) {
+      var role = v.idx === 1 ? "ropte" : (v.answerTo ? "svarte" + (v.overlap ? " samtidig" : " etter " + nb1(v.gap) + " s") : "ropte igjen");
+      return v.idx + ". " + flockVoiceName(v) + " " + role + ": " + v.sit;
+    }).join(" → ");
+    box.innerHTML = "<h3>Flokk-modus · " + escapeHtml(source || "") + "</h3>" +
+      "<p style='margin:0'>Skilte ut <b id='v4FlockTracks'>" + res.tracks.length + "</b> stemmer og <b>" + res.voices.length + "</b> rop.</p>" +
+      "<div class='v4chips'>" + res.tracks.map(function (t) { return "<span>" + escapeHtml(t.label + (t.bird ? " = " + t.bird.name : "") + " · " + (t.sp === "krake" ? "Kråke" : "Skjære") + " · " + t.hz + " Hz") + "</span>"; }).join("") + "</div>" +
+      "<p class='label' style='margin-top:8px'>Rekkefølge: hvem ropte og hvem svarte</p>" +
+      "<ol id='v4FlockSeq'>" + lines.join("") + "</ol>" +
+      "<p class='v4seq v4small' id='v4FlockSeqText'>" + escapeHtml(seq) + "</p>" +
+      "<div class='v4card'><b>Situasjon for hele flokken:</b> <span id='v4FlockSit'>" + escapeHtml(res.situation.name) + "</span> · <b id='v4FlockConf'>" + res.situation.conf + " %</b> sikkerhet" +
+      "<p class='v4note'>Flokktolkning er et forslag basert på hvilke rop som kom og i hvilken rekkefølge.</p></div>";
+  }
+  function v4AddPulse(data, sr, start, dur, amp, kind, shift) {
+    var i0 = Math.floor(start * sr), n = Math.floor(dur * sr);
+    shift = shift || 1;
+    for (var i = 0; i < n; i++) {
+      var idx = i0 + i; if (idx < 0 || idx >= data.length) continue;
+      var t = i / sr, e = env(t, dur, 0.006, 0.012), s = 0;
+      if (kind === "crow") {
+        var f0 = (1250 - 180 * (t / dur)) * shift;
+        s = (Math.sin(2 * Math.PI * f0 * t) + 0.35 * Math.sin(2 * Math.PI * f0 * 2 * t) + 0.12 * Math.sin(2 * Math.PI * f0 * 3 * t)) * (0.75 + 0.25 * Math.sin(2 * Math.PI * 38 * t));
+      } else if (kind === "crowharsh") {
+        var fh = (1180 - 140 * (t / dur)) * shift;
+        s = (Math.sin(2 * Math.PI * fh * t) + 0.45 * Math.sin(2 * Math.PI * fh * 2 * t) + 0.25 * Math.sin(2 * Math.PI * fh * 3 * t)) * (0.6 + 0.4 * Math.sin(2 * Math.PI * 55 * t));
+      } else if (kind === "begging") {
+        var fb = (2700 + 350 * (t / dur)) * shift;
+        s = Math.sin(2 * Math.PI * fb * t) + 0.55 * Math.sin(2 * Math.PI * fb * 2 * t) + 0.28 * Math.sin(2 * Math.PI * fb * 3 * t);
+      } else {
+        var partials = kind === "alarm" ? [1500, 1900, 2300, 2700, 3100, 3500, 4000, 4600, 5300, 6200, 7400] : kind === "territory" ? [2600, 3000, 3400, 3800, 4300, 4900, 5600, 6400, 7200] : [1800, 2000, 2200, 2450, 2700, 3100, 3600];
+        for (var q = 0; q < partials.length; q++) {
+          var w = 1, f = partials[q] * shift;
+          if (kind === "alarm") w = Math.exp(-Math.pow((partials[q] - 3000) / 2200, 2));
+          if (kind === "contact") w = Math.exp(-Math.pow((partials[q] - 2200) / 900, 2));
+          s += w * Math.sin(2 * Math.PI * f * t + q * 1.7);
+        }
+        s *= 0.28;
+      }
+      data[idx] += s * e * amp;
+    }
+  }
+  var FLOCK_DEMOS = {
+    mat: { label: "Flokk ved mat", build: function (d, sr) {
+      // Fugl A (skjære) kontakt, fugl B (kråke) svarer med matsamling, fugl A svarer med tiggekall
+      [0.25, 0.46, 0.67].forEach(function (t) { v4AddPulse(d, sr, t, 0.08, 0.8, "contact"); });
+      for (var i = 0; i < 5; i++) v4AddPulse(d, sr, 1.35 + i * 0.36, 0.22, 0.66, "crow");
+      v4AddPulse(d, sr, 3.75, 0.32, 0.55, "begging");
+      v4AddPulse(d, sr, 4.28, 0.34, 0.52, "begging");
+    }, seconds: 5.0 },
+    varsel: { label: "Felles varsling", build: function (d, sr) {
+      // skjære varsler, kråke svarer samtidig/rett etter med mobbing (overlapp)
+      for (var i = 0; i < 9; i++) v4AddPulse(d, sr, 0.25 + i * 0.115, 0.048, 0.85, "alarm");
+      for (var j = 0; j < 7; j++) v4AddPulse(d, sr, 1.05 + j * 0.42, 0.27, 0.72, "crowharsh");
+    }, seconds: 4.4 },
+    rolig: { label: "Rolig flokkontakt", build: function (d, sr) {
+      [0.25, 0.46, 0.67].forEach(function (t) { v4AddPulse(d, sr, t, 0.08, 0.8, "contact"); });
+      [1.45, 1.66, 1.87].forEach(function (t) { v4AddPulse(d, sr, t, 0.08, 0.75, "contact", 1.16); });
+      v4AddPulse(d, sr, 2.75, 0.38, 0.7, "crow");
+      v4AddPulse(d, sr, 3.31, 0.4, 0.68, "crow");
+    }, seconds: 4.1 }
+  };
+  async function playFlockDemo(kind) {
+    var demo = FLOCK_DEMOS[kind];
+    if (!demo) return;
+    clearError();
+    await ensureContext();
+    v4EnsureTap();
+    setFlock(true);
+    var buf = makeBuffer(demo.seconds, function (d, sr) { demo.build(d, sr); });
+    var src = state.ctx.createBufferSource();
+    src.buffer = buf;
+    src.connect(state.highpass);
+    src.connect(state.analyserPre);
+    attachTap(src);
+    var g = state.ctx.createGain(); g.gain.value = 0.3;
+    src.connect(g); g.connect(state.ctx.destination);
+    state.testPlaying = true; setPill();
+    state.pulses = []; state.inPulse = false; state.phraseOpen = false;
+    $("v4FlockStatus").textContent = "Spiller flokk-eksempel: " + demo.label + " …";
+    src.start();
+    src.onended = function () {
+      setTimeout(function () {
+        if (state.inPulse) closePulse(performance.now());
+        if (state.phraseOpen) finishPhrase();
+        state.testPlaying = false; setPill();
+        var samples = buf.getChannelData(0);
+        var res = analyzeFlock(samples, buf.sampleRate);
+        renderFlock(res, "eksempel «" + demo.label + "»");
+        $("v4FlockStatus").textContent = "Flokk-eksempel ferdig: " + demo.label + ".";
+        state.v4flockDone = (state.v4flockDone || 0) + 1;
+      }, 650);
+    };
+  }
+  function setFlock(on) {
+    flockOn = !!on;
+    var b = $("v4FlockToggle");
+    b.setAttribute("aria-pressed", flockOn ? "true" : "false");
+    b.textContent = flockOn ? "Flokk-modus: på" : "Flokk-modus: av";
+    $("v4FlockDemos").hidden = !flockOn;
+    if (!flockOn) $("v4FlockStatus").textContent = "Slå på flokk-modus når flere fugler roper samtidig eller etter hverandre.";
+    else $("v4FlockStatus").textContent = "Flokk-modus er på. Appen skiller ropene fra hverandre og viser hvem som ropte og hvem som svarte.";
+  }
+  function liveFlockCheck() {
+    if (!flockOn || !state.ctx) return;
+    var snap = v4Snapshot();
+    if (!snap) return;
+    var sr = state.ctx.sampleRate;
+    var keep = Math.min(snap.length, Math.round(sr * 7));
+    var res = analyzeFlock(snap.subarray(snap.length - keep), sr);
+    if (res && res.voices.length) renderFlock(res, "fra mikrofonen");
+  }
+
+  // ---------- Gave-logg ----------
+  var GIFT_TYPES = { gave: "Gave fra fuglene", mat: "Mat lagt ut", besok: "Besøk", reaksjon: "Reaksjon" };
+  var giftType = "gave";
+  function renderGiftBirds() {
+    var sel = $("v4GiftBird");
+    var cur = sel.value;
+    sel.innerHTML = "<option value=''>Ingen bestemt fugl</option>" + loadBirds().birds.map(function (b) { return "<option value='" + escapeHtml(b.id) + "'>" + escapeHtml(b.name) + "</option>"; }).join("");
+    sel.value = cur;
+  }
+  function dayPart(ts) {
+    var h = new Date(ts).getHours();
+    if (h >= 5 && h < 11) return "morgenen";
+    if (h >= 11 && h < 17) return "dagtid";
+    if (h >= 17 && h < 23) return "kvelden";
+    return "natten";
+  }
+  function giftPatterns(items) {
+    var p = { total: items.length, gave: 0, mat: 0, besok: 0, reaksjon: 0 };
+    items.forEach(function (x) { if (p[x.type] != null) p[x.type]++; });
+    // hvilken mat ga flest besøk/gaver: besøk og gaver innen 24 t etter hver mating
+    var foods = {};
+    items.filter(function (x) { return x.type === "mat"; }).forEach(function (m) {
+      var key = (m.text || "ukjent mat").toLowerCase();
+      if (!foods[key]) foods[key] = { name: m.text || "ukjent mat", feeds: 0, after: 0 };
+      foods[key].feeds++;
+      foods[key].after += items.filter(function (x) { return (x.type === "besok" || x.type === "gave") && x.t >= m.t && x.t - m.t <= 86400000; }).length;
+    });
+    var bestFood = null;
+    Object.keys(foods).forEach(function (k) { var f = foods[k]; if (!bestFood || f.after / f.feeds > bestFood.after / bestFood.feeds) bestFood = f; });
+    var parts = {};
+    items.forEach(function (x) { var d = dayPart(x.t); parts[d] = (parts[d] || 0) + 1; });
+    var bestPart = null;
+    Object.keys(parts).forEach(function (k) { if (!bestPart || parts[k] > parts[bestPart]) bestPart = k; });
+    var birds = {};
+    items.forEach(function (x) { if (x.birdName) birds[x.birdName] = (birds[x.birdName] || 0) + 1; });
+    var bestBird = null;
+    Object.keys(birds).forEach(function (k) { if (!bestBird || birds[k] > birds[bestBird]) bestBird = k; });
+    p.bestFood = bestFood ? bestFood.name + " (" + nb1(bestFood.after / bestFood.feeds) + " besøk/gaver per mating)" : null;
+    p.bestPart = bestPart ? bestPart + " (" + parts[bestPart] + ")" : null;
+    p.bestBird = bestBird ? bestBird + " (" + birds[bestBird] + ")" : null;
+    return p;
+  }
+  function renderGifts() {
+    renderGiftBirds();
+    var items = loadGifts().items.slice().sort(function (a, b) { return b.t - a.t; });
+    var tl = $("v4GiftTimeline");
+    tl.innerHTML = items.length ? items.map(function (x) {
+      return "<li class='" + escapeHtml(x.type) + "' data-v4gift='" + escapeHtml(x.id) + "'><b>" + escapeHtml(GIFT_TYPES[x.type] || x.type) + ":</b> " + escapeHtml(x.text || "") +
+        "<small>" + escapeHtml(fmtDateTime(x.t)) + (x.birdName ? " · " + escapeHtml(x.birdName) : "") + (x.place ? " · " + escapeHtml(x.place) : "") + "</small>" +
+        "<button type='button' class='ghost' data-v4giftdel='" + escapeHtml(x.id) + "'>Slett</button></li>";
+    }).join("") : "<li>Ingen hendelser ennå. Legg inn en gave, mat, et besøk eller en reaksjon.</li>";
+    var p = giftPatterns(items);
+    $("v4GiftPatterns").innerHTML =
+      "<div>Totalt: <b>" + p.total + "</b> hendelser · gaver fra fuglene: <b>" + p.gave + "</b> · mat lagt ut: <b>" + p.mat + "</b> · besøk: <b>" + p.besok + "</b> · reaksjoner: <b>" + p.reaksjon + "</b></div>" +
+      "<div>Mat som ga flest besøk/gaver: <b>" + escapeHtml(p.bestFood || "ikke nok data ennå") + "</b></div>" +
+      "<div>Mest aktiv tid på døgnet: <b>" + escapeHtml(p.bestPart || "ikke nok data ennå") + "</b></div>" +
+      "<div>Fugl som går igjen oftest: <b>" + escapeHtml(p.bestBird || "ingen fugl koblet ennå") + "</b></div>";
+  }
+  function giftRows() {
+    return loadGifts().items.slice().sort(function (a, b) { return a.t - b.t; }).map(function (x) {
+      return { tid: fmtDateTime(x.t), type: GIFT_TYPES[x.type] || x.type, beskrivelse: x.text || "", fugl: x.birdName || "", sted: x.place || "" };
+    });
+  }
+  function giftCsv() {
+    var head = ["tid", "type", "beskrivelse", "fugl", "sted"];
+    return "\ufeff" + [head.join(";")].concat(giftRows().map(function (r) { return head.map(function (h) { return csvCell(r[h]); }).join(";"); })).join("\r\n") + "\r\n";
+  }
+  function giftJson() { return JSON.stringify({ app: "Skjæretolken", versjon: "v4", del: "Gave-logg", eksportert: fmtDateTime(Date.now()), antall: loadGifts().items.length, gavelogg: giftRows(), monstre: giftPatterns(loadGifts().items) }, null, 2); }
+
+  // ---------- Faner for v4 ----------
+  var V4TABS = { birds: ["v4TabBirds", "v4PanelBirds"], dialect: ["v4TabDialect", "v4PanelDialect"], gifts: ["v4TabGifts", "v4PanelGifts"] };
+  function v4Select(which) {
+    Object.keys(V4TABS).forEach(function (k) {
+      $(V4TABS[k][0]).setAttribute("aria-selected", k === which ? "true" : "false");
+      $(V4TABS[k][1]).hidden = k !== which;
+    });
+    if (which) {
+      ["panelLog", "panelDict", "panelDiary", "panelSnakk"].forEach(function (p) { $(p).hidden = true; });
+      ["tabLog", "tabDict", "tabDiary", "tabTalk"].forEach(function (t) { $(t).setAttribute("aria-selected", "false"); });
+      document.querySelectorAll("[data-calui]").forEach(function (el) { el.hidden = true; });
+    }
+    if (which === "birds") renderBirdsPanel();
+    if (which === "dialect") renderDialect();
+    if (which === "gifts") renderGifts();
+  }
+  ["tabLog", "tabDict", "tabDiary", "tabTalk"].forEach(function (t) {
+    $(t).addEventListener("click", function () { v4Select(null); });
+  });
+  Object.keys(V4TABS).forEach(function (k) { $(V4TABS[k][0]).addEventListener("click", function () { v4Select(k); }); });
+
+  // ---------- Hendelser ----------
+  document.querySelectorAll("[data-v4season]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var d = loadV4(); d.seasonPreview = b.getAttribute("data-v4season"); saveV4(d); renderSeason();
+    });
+  });
+  $("v4BirdCreate").addEventListener("click", function () {
+    var name = $("v4BirdName").value.trim();
+    if (!name) { $("v4BirdStatus").textContent = "Skriv et navn først, for eksempel «Balkong-Skjæra»."; return; }
+    var d = loadBirds();
+    if (d.birds.some(function (b) { return b.name.toLowerCase() === name.toLowerCase(); })) { $("v4BirdStatus").textContent = "Det finnes allerede en fugl med dette navnet."; return; }
+    d.birds.push({ id: v4id("f"), name: name, species: $("v4BirdSpecies").value === "krake" ? "krake" : "skjaere", profile: null, samples: [], created: Date.now() });
+    saveBirds(d);
+    $("v4BirdName").value = "";
+    $("v4BirdStatus").textContent = "Laget fuglen «" + name + "». Tren den med opptak fra resultatkortet eller loggen.";
+    renderBirdsPanel(); renderGiftBirds(); renderBirdOnResult(); enhanceLogV4();
+  });
+  document.addEventListener("click", function (e) {
+    var t = e.target.closest ? e.target.closest("button") : null;
+    if (!t) return;
+    if (t.hasAttribute("data-v4renamebtn")) {
+      var id = t.getAttribute("data-v4renamebtn");
+      var inp = document.querySelector("[data-v4rename='" + cssEsc(id) + "']");
+      var nn = inp ? inp.value.trim() : "";
+      if (!nn) return;
+      var d = loadBirds();
+      d.birds.forEach(function (b) { if (b.id === id) b.name = nn; });
+      saveBirds(d);
+      var items = loadLog(); var ch = false;
+      items.forEach(function (it) { if (it.v4 && it.v4.birdId === id) { it.v4.birdName = nn; ch = true; } });
+      if (ch) saveLog(items);
+      var g = loadGifts(); g.items.forEach(function (x) { if (x.birdId === id) x.birdName = nn; }); saveGifts(g);
+      renderBirdsPanel(); renderLog();
+      $("v4BirdStatus").textContent = "Navnet er endret til «" + nn + "».";
+    }
+    if (t.hasAttribute("data-v4delbird")) {
+      var id2 = t.getAttribute("data-v4delbird");
+      var d2 = loadBirds();
+      var gone = d2.birds.filter(function (b) { return b.id === id2; })[0];
+      d2.birds = d2.birds.filter(function (b) { return b.id !== id2; });
+      saveBirds(d2);
+      renderBirdsPanel(); renderGiftBirds(); renderBirdOnResult(); enhanceLogV4();
+      $("v4BirdStatus").textContent = gone ? "Slettet fuglen «" + gone.name + "». Loggen er beholdt." : "";
+    }
+    if (t.hasAttribute("data-v4train")) {
+      var p = t.getAttribute("data-v4train");
+      var eid = p === "cur" ? window.__skjaere.v3.currentEntry() : p;
+      var scope = t.parentNode;
+      var sel = scope.querySelector("[data-v4birdsel='" + cssEsc(p) + "']");
+      var note = scope.querySelector("[data-v4trainnote='" + cssEsc(p) + "']");
+      if (!sel || !sel.value) { if (note) note.textContent = "Velg en navngitt fugl først."; return; }
+      var en = eid ? findEntry(eid) : null;
+      var feat = en ? en.it.feat : (state.lastClass && state.lastClass.feat);
+      var sp = en ? spOfEntry(en.it) : "skjaere";
+      var b = trainBird(sel.value, feat, sp, en ? eid : null);
+      renderLog();
+      renderBirdsPanel();
+      var msg = b ? "«" + b.name + "» er trent med dette opptaket. Stemmeprofilen bygger nå på " + b.profile.count + " opptak." : "Fant ikke opptaket.";
+      var nn2 = document.querySelector("[data-v4trainnote='" + cssEsc(p) + "']");
+      if (nn2) nn2.textContent = msg;
+      if (p === "cur") { var line = $("v4BirdLine"); if (line && b) line.innerHTML = "Brukt til å trene <b>" + escapeHtml(b.name) + "</b>."; }
+    }
+    if (t.hasAttribute("data-v4giftdel")) {
+      var gid = t.getAttribute("data-v4giftdel");
+      var gd = loadGifts(); gd.items = gd.items.filter(function (x) { return x.id !== gid; }); saveGifts(gd); renderGifts();
+    }
+  });
+  function setConsent(on) {
+    var d = loadV4(); d.consent = !!on; if (!on) { /* behold tidligere lagrede steder */ }
+    saveV4(d); renderConsent();
+  }
+  $("v4ConsentBtn").addEventListener("click", function () { setConsent(!loadV4().consent); });
+  $("v4ConsentBtn2").addEventListener("click", function () { setConsent(!loadV4().consent); });
+  $("v4SetPlace").addEventListener("click", function () {
+    var d = loadV4();
+    if (!d.consent) { $("v4PlaceStatus").textContent = "Slå på «Samtykke til å lagre sted» først."; return; }
+    var v = $("v4PlaceName").value.trim();
+    if (!v) { $("v4PlaceStatus").textContent = "Skriv et stedsnavn, for eksempel «Ulven»."; return; }
+    d.place = v; if (d.places.indexOf(v) < 0) d.places.push(v); saveV4(d);
+    renderConsent();
+    $("v4PlaceStatus").textContent = "Nye opptak lagres med sted: " + v + ".";
+  });
+  $("v4GeoBtn").addEventListener("click", function () {
+    var d = loadV4();
+    if (!d.consent) { $("v4PlaceStatus").textContent = "Slå på «Samtykke til å lagre sted» først."; return; }
+    if (!navigator.geolocation) { $("v4PlaceStatus").textContent = "Posisjon er ikke tilgjengelig her. Skriv stedsnavnet selv."; return; }
+    $("v4PlaceStatus").textContent = "Henter posisjon …";
+    navigator.geolocation.getCurrentPosition(function (pos) {
+      var dd = loadV4();
+      var lat = pos.coords.latitude, lon = pos.coords.longitude;
+      dd.geo = { lat: Math.round(lat * 1000) / 1000, lon: Math.round(lon * 1000) / 1000 };
+      if (!$("v4PlaceName").value.trim()) dd.place = "Posisjon " + nb1(lat, 3) + ", " + nb1(lon, 3);
+      else dd.place = $("v4PlaceName").value.trim();
+      if (dd.places.indexOf(dd.place) < 0) dd.places.push(dd.place);
+      saveV4(dd); renderConsent();
+      $("v4PlaceStatus").textContent = "Posisjon lagret (avrundet). Sted for nye opptak: " + dd.place + ".";
+    }, function () {
+      $("v4PlaceStatus").textContent = "Fikk ikke posisjon. Skriv stedsnavnet selv, for eksempel «Tøyenparken».";
+    }, { timeout: 8000, maximumAge: 60000 });
+  });
+  $("v4DialectDemo").addEventListener("click", function () { var d = loadV4(); d.dialectDemo = !d.dialectDemo; saveV4(d); renderDialect(); });
+  $("v4CmpA").addEventListener("change", renderCompare);
+  $("v4CmpB").addEventListener("change", renderCompare);
+  $("v4FlockToggle").addEventListener("click", async function () {
+    setFlock(!flockOn);
+    if (flockOn) { try { await ensureContext(); v4EnsureTap(); } catch (e) {} }
+  });
+  document.querySelectorAll("[data-v4flock]").forEach(function (b) { b.addEventListener("click", function () { playFlockDemo(b.getAttribute("data-v4flock")); }); });
+  document.querySelectorAll("[data-v4gifttype]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      giftType = b.getAttribute("data-v4gifttype");
+      document.querySelectorAll("[data-v4gifttype]").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+    });
+  });
+  $("v4GiftAdd").addEventListener("click", function () {
+    var text = $("v4GiftText").value.trim();
+    if (!text) { $("v4GiftStatus").textContent = "Skriv en kort beskrivelse først."; return; }
+    var g = loadGifts();
+    var bid = $("v4GiftBird").value;
+    var bird = loadBirds().birds.filter(function (b) { return b.id === bid; })[0];
+    var when = $("v4GiftTime").value ? new Date($("v4GiftTime").value).getTime() : Date.now();
+    if (isNaN(when)) when = Date.now();
+    g.items.push({ id: v4id("g"), t: when, type: giftType, text: text, birdId: bird ? bird.id : "", birdName: bird ? bird.name : "", place: $("v4GiftPlace").value.trim() });
+    saveGifts(g);
+    $("v4GiftText").value = "";
+    $("v4GiftStatus").textContent = "Lagret: " + GIFT_TYPES[giftType] + ".";
+    renderGifts();
+  });
+  $("v4GiftJson").addEventListener("click", function () { downloadText("skjaeretolken-gavelogg-" + stamp() + ".json", giftJson(), "application/json"); $("v4GiftStatus").textContent = "Gave-loggen er eksportert som JSON."; });
+  $("v4GiftCsv").addEventListener("click", function () { downloadText("skjaeretolken-gavelogg-" + stamp() + ".csv", giftCsv(), "text/csv;charset=utf-8"); $("v4GiftStatus").textContent = "Gave-loggen er eksportert som CSV."; });
+
+  // Koble v4 på resultatet etter v3
+  var prevFinishV4 = finishPhrase;
+  finishPhrase = function () {
+    var before = state.lastClass;
+    var beforeLen = loadLog().length;
+    prevFinishV4();
+    if (state.lastClass && state.lastClass !== before) {
+      var id = window.__skjaere.v3.currentEntry();
+      attachPlaceToNewest(id);
+      renderBirdOnResult();
+      refreshSeasonOnResult();
+      if (flockOn && !state.v4flockDonePending) setTimeout(liveFlockCheck, 50);
+    }
+  };
+  // Når loggen tegnes på nytt av v3, legg på fugl-info
+  var prevRenderLogV4 = renderLog;
+  renderLog = function () { prevRenderLogV4(); enhanceLogV4(); };
+
+  renderSeason();
+  renderConsent();
+  renderBirdsPanel();
+  renderGiftBirds();
+  setFlock(false);
+  renderLog();
+
+  window.__skjaere.v4 = {
+    seasonAuto: seasonAuto,
+    seasonNow: seasonNow,
+    loadBirds: loadBirds,
+    matchBird: matchBird,
+    loadV4: loadV4,
+    dialectGroups: dialectGroups,
+    analyzeFlock: analyzeFlock,
+    gifts: loadGifts,
+    giftPatterns: function () { return giftPatterns(loadGifts().items); },
+    flockLast: function () { return flockLast; },
+    flockOn: function () { return flockOn; }
   };
 
   // initial spectrogram background
