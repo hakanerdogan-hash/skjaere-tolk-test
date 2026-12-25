@@ -158,6 +158,69 @@
   .dict .sp { display: inline-block; font-size: 12px; color: var(--muted); margin-bottom: 2px; }
   .dict .react { color: #bfeede; }
   .talkbtn.crow { border-color: #3b4d78; }
+
+  /* ---- v3 ---- */
+  :root { --bg: #0d1117; --card: #161b22; --card2: #1c2330; --line: #303a4a; }
+  body { background: var(--bg); }
+  button { min-height: 56px; }
+  .fixrow button, .clip, .dictplay, .filters button, .tests button { min-height: 52px; }
+  .v3badge { display: inline-block; margin-left: 6px; padding: 2px 9px; border-radius: 999px; background: var(--accent); color: #04221c; font-size: 13px; font-weight: 800; vertical-align: middle; }
+  .ethics { background: #2e2612; border: 1px solid #8a6d24; color: #ffe7a8; border-radius: 16px; padding: 4px 12px 8px; margin-bottom: 10px; }
+  .ethics summary { min-height: 52px; display: flex; align-items: center; font-weight: 750; cursor: pointer; font-size: 15px; }
+  .ethics ol, .ethicsfull ol { margin: 4px 0 6px; padding-left: 22px; line-height: 1.45; font-size: 14px; }
+  .ethics li, .ethicsfull li { margin-bottom: 4px; }
+  .ethicsfull { margin-top: 14px; background: #2e2612; border: 1px solid #8a6d24; color: #ffe7a8; border-radius: 14px; padding: 10px 12px; }
+  .ethicsfull h3 { margin: 0 0 6px; font-size: 15px; }
+  .v3box { margin-top: 10px; border-top: 1px solid var(--line); padding-top: 10px; }
+  .topline { font-size: 15px; margin: 0 0 4px; }
+  .topline b { color: var(--accent); }
+  .second { background: var(--card2); border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; margin-top: 8px; font-size: 14px; line-height: 1.4; }
+  .second .kicker { display: block; margin-bottom: 2px; }
+  .sit { display: inline-block; font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: #22304a; color: #cfe0ff; margin: 2px 4px 2px 0; }
+  .sit.fare { background: #4a2222; color: #ffc9c9; }
+  .sit.mat { background: #3a3416; color: #ffe7a8; }
+  .sit.rolig { background: #1d3b30; color: #bff5dc; }
+  .sit.krangel { background: #3d2a16; color: #ffd9b0; }
+  .v3field { display: block; margin-top: 8px; }
+  .v3field span { display: block; color: var(--muted); font-size: 13px; margin-bottom: 4px; }
+  .v3field input, .v3field textarea, .v3field select {
+    width: 100%; min-height: 52px; font: inherit; font-size: 16px; color: var(--text); background: #0d1117;
+    border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px;
+  }
+  .v3field textarea { min-height: 72px; resize: vertical; }
+  .learnrow { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+  .learnrow button { min-height: 56px; font-size: 16px; }
+  .learnrow button.ok { background: #1d3b30; border-color: var(--ok); color: #bff5dc; }
+  .learnrow button.done { outline: 2px solid var(--accent); }
+  .corrbox { margin-top: 8px; }
+  .savednote { color: var(--ok); font-size: 13px; margin: 6px 0 0; min-height: 18px; }
+  .learnbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 6px 0 8px; }
+  .learnbar .badge { background: #1d3b38; border: 1px solid var(--accent); color: var(--accent); border-radius: 999px; padding: 8px 12px; font-size: 14px; font-weight: 700; }
+  .learnbar button { min-height: 52px; font-size: 14px; }
+  .sitfilters { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; margin: 4px 0 8px; }
+  .sitfilters button { min-height: 52px; font-size: 14px; padding: 6px 6px; }
+  .sitfilters button[aria-pressed="true"] { background: #1d3b38; border-color: var(--accent); color: var(--accent); }
+  .sig { color: #b9c6da; font-size: 13px; }
+  .talkv3 { background: #111a26; border: 1px solid #34425c; border-radius: 18px; padding: 12px; margin: 8px 0 14px; }
+  .talkv3 h3 { margin: 10px 0 6px; font-size: 15px; color: var(--muted); }
+  .pick2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .pick2 button { min-height: 64px; font-size: 19px; }
+  .pick2 button[aria-pressed="true"], .pick4 button[aria-pressed="true"] { background: #1d3b38; border-color: var(--accent); color: var(--accent); }
+  .pick4 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .pick4 button { min-height: 68px; font-size: 20px; }
+  .playhuge { width: 100%; min-height: 96px; margin-top: 12px; font-size: 26px; font-weight: 850; border: 0; border-radius: 22px; background: var(--accent); color: #04221c; }
+  .playhuge.playing { background: #ffd56a; color: #1a1404; }
+  .birdhears { margin-top: 10px; background: var(--card2); border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; font-size: 14px; line-height: 1.4; }
+  .exportrow { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; margin: 8px 0; }
+  .exportrow button { min-height: 56px; font-size: 14px; padding: 6px; }
+  .logmeta { color: #c9d4e4; font-size: 13px; margin-top: 4px; }
+  .modal { position: fixed; inset: 0; background: rgba(0,0,0,.72); z-index: 50; display: flex; align-items: center; justify-content: center; padding: 16px; }
+  .modal[hidden] { display: none; }
+  .modalbox { background: #161b22; border: 2px solid #8a6d24; border-radius: 20px; padding: 16px; max-width: 420px; width: 100%; color: var(--text); }
+  .modalbox h2 { font-size: 19px; color: #ffe7a8; }
+  .modalbox p { line-height: 1.45; font-size: 15px; }
+  .modalbox button { width: 100%; min-height: 60px; margin-top: 8px; font-size: 17px; }
+  .modalbox button.go { background: #3a3014; border-color: #ffd56a; color: #ffe7a8; }
 </style>
 </head>
 <body>
@@ -165,12 +228,21 @@
   <header>
     <div>
       <h1>Skjæretolken</h1>
-      <p class="sub">Skjære og kråke · sanntid</p>
+      <p class="sub">Skjære og kråke · sanntid <span class="v3badge" id="versionBadge">v3</span></p>
     </div>
     <div id="statusPill" class="pill">Klar</div>
   </header>
 
   <div id="err" class="err" role="alert"></div>
+
+  <details class="ethics" id="ethicsCard" open>
+    <summary>Etikk: vis hensyn til fuglene</summary>
+    <ol>
+      <li>Ikke spill fare- eller varselrop uten grunn – det skaper unødig stress for fuglene.</li>
+      <li>Ikke bruk appen nær reir i hekketiden (vår og forsommer).</li>
+      <li>Kråker og skjærer er vernet i Norge, og er særlig fredet i hekketiden (naturmangfoldloven og viltloven).</li>
+    </ol>
+  </details>
 
   <section class="card result" aria-live="polite">
     <div class="kicker">Siste tolkning</div>
@@ -185,6 +257,7 @@
       <span>Sikkerhet: –</span>
     </div>
     <div class="confbar" aria-hidden="true"><i id="confFill"></i></div>
+    <div id="v3Result" class="v3box" hidden></div>
   </section>
 
   <section class="card">
@@ -262,6 +335,13 @@
     <p class="note" id="calStatus" data-calui>Tilpasset ditt vindu (0 tilbakemeldinger)</p>
     <button type="button" id="resetCal" class="ghost" data-calui>Nullstill kalibreringen</button>
     <div id="panelLog">
+      <div class="learnbar"><span class="badge" id="learnBadge">Læring: 0 bekreftelser / 0 rettinger</span><button type="button" id="resetLearn">Nullstill læring</button></div>
+      <div class="exportrow">
+        <button type="button" id="exportJson">Eksporter JSON</button>
+        <button type="button" id="exportCsv">Eksporter CSV</button>
+        <button type="button" id="copyLog">Kopier logg</button>
+      </div>
+      <p class="note" id="exportStatus" aria-live="polite">Loggen lagres bare på denne telefonen. Eksporter for å ta vare på den.</p>
       <div id="logList"></div>
       <div id="clipList"></div>
       <button type="button" id="clearLog" class="ghost">Tøm loggen</button>
@@ -272,6 +352,16 @@
       <div class="bars" id="typeBars"></div>
     </div>
     <div id="panelDict" class="dict" hidden>
+      <div class="label" style="margin-top:6px">Situasjon</div>
+      <div class="sitfilters" role="group" aria-label="Filtrer etter situasjon">
+        <button type="button" data-sitfilter="alle" aria-pressed="true">Alle</button>
+        <button type="button" data-sitfilter="kontakt" aria-pressed="false">Kontakt / Hei</button>
+        <button type="button" data-sitfilter="mat" aria-pressed="false">Mat her</button>
+        <button type="button" data-sitfilter="fare" aria-pressed="false">Fare / Varsel</button>
+        <button type="button" data-sitfilter="krangel" aria-pressed="false">Krangel</button>
+        <button type="button" data-sitfilter="rolig" aria-pressed="false">Rolig</button>
+      </div>
+      <div class="label">Art</div>
       <div class="filters" role="group" aria-label="Filtrer ordboken">
         <button type="button" data-dictfilter="alle" aria-pressed="true">Alle</button>
         <button type="button" data-dictfilter="skjaere" aria-pressed="false">Skjære</button>
@@ -279,10 +369,19 @@
       </div>
       <div id="dictList"></div>
       <p class="honest">Ærlig merknad: Appen tolker ekte lydmønstre (frekvens, pulstakt og varighet), ikke ordrett menneskespråk. Betydningene er typiske tolkninger, ikke sikre oversettelser.</p>
+      <div class="ethicsfull" id="ethicsFull">
+        <h3>Etikk og hensyn til fuglene</h3>
+        <ol>
+          <li>Ikke spill fare- eller varselrop uten grunn – det skaper unødig stress for fuglene.</li>
+          <li>Ikke bruk appen nær reir i hekketiden (vår og forsommer).</li>
+          <li>Kråker og skjærer er vernet i Norge, og er særlig fredet i hekketiden (naturmangfoldloven og viltloven).</li>
+        </ol>
+        <p style="margin:6px 0 0;font-size:13px">Hold god avstand, bruk lavt volum og korte lyder. Tolkningene er sannsynlige betydninger, ikke sikre oversettelser.</p>
+      </div>
     </div>
     <div id="panelSnakk" hidden>
       <h2>Snakk tilbake</h2>
-      <p class="note" style="margin-top:0">Spill av korte, fuglevennlige skjære- og kråkelyder til fuglene i treet. Kataloglydene lages i telefonen med Web Audio; de fire ekte opptakene fra Xeno-canto ligger under.</p>
+      <p class="note" style="margin-top:0">Spill av korte, fuglevennlige skjære- og kråkelyder til fuglene i treet. Kataloglydene lages i telefonen med innebygd lydmotor; de fire ekte opptakene fra Xeno-canto ligger under.</p>
       <div class="volrow">
         <label for="talkVol" class="label">Volum</label>
         <input type="range" id="talkVol" min="0" max="100" step="1" value="65" aria-label="Volum for avspilling">
@@ -294,6 +393,25 @@
         <button type="button" data-talkfilter="skjaere" aria-pressed="false">Skjære</button>
         <button type="button" data-talkfilter="krake" aria-pressed="false">Kråke</button>
       </div>
+      <div class="talkv3" id="talkV3">
+        <h3 style="margin-top:0">1. Velg art</h3>
+        <div class="pick2" role="group" aria-label="Velg art">
+          <button type="button" data-v3sp="skjaere" aria-pressed="true">Skjære</button>
+          <button type="button" data-v3sp="krake" aria-pressed="false">Kråke</button>
+        </div>
+        <h3>2. Velg melding</h3>
+        <div class="pick4" role="group" aria-label="Velg melding">
+          <button type="button" data-v3msg="hei" aria-pressed="true">Hei</button>
+          <button type="button" data-v3msg="mat" aria-pressed="false">Mat her</button>
+          <button type="button" data-v3msg="rolig" aria-pressed="false">Rolig</button>
+          <button type="button" data-v3msg="komhit" aria-pressed="false">Kom hit</button>
+        </div>
+        <button type="button" class="playhuge" id="bigPlay">▶ SPILL AV ROP</button>
+        <div class="birdhears" id="birdHears"></div>
+        <p class="note" id="talkFeedback" aria-live="polite"></p>
+        <button type="button" class="ghost" id="toggleAllCalls" aria-expanded="false">Vis alle rop i biblioteket</button>
+      </div>
+      <div id="allCalls" hidden>
       <div data-talkgroup="skjaere">
         <div class="grp">Skjære · snakk tilbake</div>
         <div id="talkSkjaere"></div>
@@ -318,10 +436,28 @@
         3. «Kråke-hilsen»: XC1008167 · Corvus cornix · Norge (Fornebu, Akershus) · Bram Piot · CC BY-NC-SA 4.0<br>
         4. «Varselrop»: XC482821 · Pica pica · Norge (Bergen) · Andrew Harrop · CC BY-NC-SA 4.0
       </div>
+      </div>
     </div>
   </section>
 </div>
 <div id="dim" role="button" tabindex="0">Dimmet vakt · trykk for å se skjermen</div>
+<div class="modal" id="ethicsModal" hidden role="dialog" aria-modal="true" aria-labelledby="ethicsModalTitle">
+  <div class="modalbox">
+    <h2 id="ethicsModalTitle">Fare- eller varselrop</h2>
+    <p id="ethicsModalText"></p>
+    <p>Ikke spill fare- eller varselrop uten grunn – det skaper unødig stress for fuglene. Ikke bruk appen nær reir i hekketiden. Kråker og skjærer er vernet i Norge.</p>
+    <button type="button" id="ethicsCancel">Avbryt – ikke spill av</button>
+    <button type="button" class="go" id="ethicsGo">Spill av likevel</button>
+  </div>
+</div>
+<div class="modal" id="resetModal" hidden role="dialog" aria-modal="true" aria-labelledby="resetTitle">
+  <div class="modalbox">
+    <h2 id="resetTitle">Nullstille læringen?</h2>
+    <p>Alle bekreftelser og rettinger blir slettet. Loggen blir ikke slettet.</p>
+    <button type="button" id="resetNo">Avbryt</button>
+    <button type="button" class="go" id="resetYes">Ja, nullstill læring</button>
+  </div>
+</div>
 <script id="talkAudioData" type="application/json">{
 "hei":"data:audio/mpeg;base64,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",
 "prat":"data:audio/mpeg;base64,SUQzBAAAAAAAIlRTU0UAAAAOAAADTGF2ZjYxLjcuMTAzAAAAAAAAAAAAAAD/+yjAAAAAAAAAAAAAAAAAAAAAAABJbmZvAAAADwAAACYAABtsAA0NExMTGhogICAnJyctLTQ0NDs7O0FBSEhITk5VVVVbW1tiYmlpaW9vb3Z2fHx8g4OJiYmQkJCWlp2dnaSkpKqqsbGxt7e3vr7ExMTLy9LS0tjY2N/f5eXl7Ozs8vL5+fn//wAAAABMYXZjNjEuMTkAAAAAAAAAAAAAAAAkBkAAAAAAAAAbbKUJneUAAAD/+yjEAAAEkBUi9DGAAcija3cegAKAGyCSYHEROu4ACDqTnBMP1n4g8EPEDvh/og/gc/DH//D///k3I045E5HJJHGo1GmiAPvLZhERL2ZWkmsFnZboaewinuWEoc5CBKHosHABwJo76i5SiMI8iQc8HxViEHBilkCQ+FKp4ueY3YzcaL3UVSvXu/3Fb7xERdI9bpVTb6d7/VfaGTvKdH4ZE6aS/3EPrIN9ZNtaHsctkkciRAH/+yjEBAAJcJdvvJGAMT6JangGJAj9FlghEgUgKImzJtQWK0BoUCSyiDOi8BAxQtQChP1hE92GcDAIqTFqDBbSAMx8WCMMnWLeglkJmGD9vdOi/Y9Fm//W8IUQIQERRFUMLwLDsEUZGSmNi22LfxQXt25tGzjdaiR1rTiAxhRocqJkmEStyBY6A6Ty5jIJlxXcbEWGk3traVDZS5b0sF2o6AJNoAkAWPbVHRBTRXLSBF8Migj/+yjEBYAJlFFVgAjAAUWda3yTDTDJELXCVBkxR+GvZznOorkegnOfrDYgAxMCHI8ewABYUC7RWAmGB4NNApC+K2MCkgQPip8OH0pSrfdY090+rfUvOVBSGImhmMkUjIH/BUoJkRGg1BDDEQVZMEk34sgjZT7cWesDR5SMcsCzcgpRUp1Le96VU7m8lrTYgSMZMmU/M3lz8jPy/EwQwO3JKei1aPx/9OkLtSR2ZUsrbRI2ARD/+yjEBgAJ+L9j4DBh4TWL6rwGGAhWWFjUDCcrMHBcO0TF1VhJqGMOcvthmKWWDMeUbHtMkKFX08s5lZl8hFQfm9IoYOExZQBE2Jzq06kaVs20izLN/+ncbCUEAAQAlCkSAJcRgFoDSwYKSW2rOeMqz/tSSMLUzvrH26RDJeTAdC7Rwspg0oAwiJy50RpMis4FXlzggtYHpSl1B5DKHOn8U3/3TBD0qghmNUVFWSNsgCoKi4X/+yjEBoAI3GV14CTAuR2NLjQEmDbY10xkJKxEpHIQJAqqZEi805Mgh2vX9XrX16WQlo2ZHbXtOM6pFGA02Paq1DJuUkDiLgbB3/9+/z/6PHLLbHHEiAOMJo1fyBNgygPsREg01iKCKFBKKk8Z6ec36z68fwB0vjA0x4eLgUJCYHVE1h0PBuLmCqemGXYjmnXYoNq1jgSqG0ckjjkaRAHWIQ0ihkAknRqNJqZRrtbzjoabZm7/+yjEDoAIpG9xoCTAcRIQL3wEjDZtTnbXtG6kpN0LJLUGAfFo1oXYzaObLWPhGsyfC6VFHOOMY2mhxdzVBTMqsqqsljaQCorGvowO2aQChRQ0lCojwdY0Dnv6XSCCNpon3LNTVxZyBjFl22nkD0ElpJ+GG2M2rt7XnNy30bCXan9dGpLjZcbjkQHlwlzzcSogoW4igJ2OxNkY4ilk6JahefwmpUu5X/ZlVc8OMUKTKijiK8v/+yjEGQAIpJFfoBhhQRoJayQEjDi1R8BNFxTnoTWoNyc9NGXfoT/2nEKAy1Qejrbok99OK6A6TBwKWQEjgFzAIhXbozwfArCY14nNBumUYgVZMrWdYGQIh1jFpWeRmC7ErZS/Y1bAwrxbD7DnfIohAAAA5VePrXkZHi81NkiiH2h7Ps7RwHSdMYpAeUD4bLCgMFDplKarZITgufELEwQoD4oAj4da/Y56KeLVl9/o//29AoT/+yjEIoEIbFNXAL0jwRKQq/AXmLkBYoB2WJeWBCjV21wj2jK8ThMkCXlROvItEre51dhzbCUhhPBymYtOypVWRNK0y9TvV0jqsqAXv/6+ljA3cshMweGcHkbSII1MB+sZOOCT6LJVh5IY722M8PrL9CaNo5yN0JtIYwcMq7VCYeCxjGdEIsjcaKAMwZEbyQlNn29MBmCF01zgBDKREAASQSoB/+nSjGJZuYljTkQ4I2N66jD/+yjELgAINLd9gZis8RCZrnyQityr4S2eJOfeOweFskFr5ZIyrNGOxMjdL4k5jJ21oso81+Q//qGoXDP0u64e3SMEtVVFIKwa04f4KSKnWBJSjcj7mNEHOHgmBHEaheVK5tJlBYcGwgaDkYgiKgEJiFAleNJONer/82i2xvo9egeyRoAlU0HJyF5CvDPbGq8CKW1+1MbZxkRurLm3Su7piNH6sjQQwIsO2lp0JLcsXOvNfxj/+yjEOoAIKEmBgAjAcP4Sr/ATCH7SXscuTh5T5737ab4IVlVEERTjbaA6Ypl6IsPdnwZftE4Yp7ZGROShFdLFMR8iVGmKthYz3PW1qJRJH9oUO+Rsh94a0EJmlS/yAeHYM49XNf6dIQpoiEAi/VAcy4w5KDsDAAjUFeaRwKBhdhVQAwwV0SBaCfTfkYQSpybZ/z98Kp5lgxqmAEApVLi4ciMnXRV1l8/tCIVVUgABJJGwPSr/+yjESYAIzMuB4JhjsQaUbzgDDDaJaIhc4dcE2NNfyRpPWqN+0UUk8VO/YUHMDhoRb5uQLLFgKKCG24vc+LmWB+w3RVZX6matKNvaPrZIUBNLtAOSxOCUJJJpP9UI8OahZHC5lg1cZW2dBOb3uW4jJi5Kv/mTzKMZNknlMu7z/j/iFiwQDZWLpcLMYb7hj+n/6x8k2yAHFG0RGREBS3PHpnVjYUjhZGcc2JaFbPyHdE0SGT7/+yjEVQAIPFlt4CTA4RiZrTQTDHiSx4cHBp800mVtYdWw8KtEwAYZalzl29jWHEmUtVT2Jf//Tb0DOORJAuOSIDnGxEgkwMW4grMjTTkjkU5esa4AAg7WchYd+N7nfGgxAJFAiZgdUcWDI5PhpZA9KjONmGOWKCUgpdMFUpd/jwbPgO7kPIgAgESPZaMEHJEhfPb/+Zgkn6FB2b3uRonWJN6Zu2W5FLWNMHYSCa53SLgy04v/+yjEYIAIzFFfoATAARqOa/QTDLAgHWsFhPlzldZL+r/btWgVpEtEFXSEEVGDRhRO2GQmklh5j7PhDFPUmFEsjUmCeREgYNmDBJxVxILHAkkVYFhrAeWxzby4YWLqQ3h68mypNPs/6K+mUgyHrUwwJSQxgok2FEFwakiUejUFuQUSgDRNx4jlkQSBs088DAVYNmUANw17xTNv0pNGjoDFpZwu1AV+/uj9DN3uoXXsRcPbbZb/+yjEaYAIYI9bIphnwRcJ63ABGABJJG0AIiwAWKWECGw+2PTuaO2Id3ycZiaUFlUPEgBeQGi6DxOm0ITIGQ8UAdzFAscODGXEUG3GE9cWY5iWqZTVGjlkkkkjaIHWAmuORIJKghKjqqoxKCTBCqrilAR7a4QQ27V8azYyZipj18pazFN24M40koKQZqjngueNhnQToQVQVe0L0CtX9F+rQGKAFKqBJ6ODI/AgW1NJVcZCMBT/+yjEdIAIzFVSoCTAgQsJ7zQAmAYpTDrg7VtB0RimgsOAswEyiy+AGD4AC8KCdxAYLPFLGvrKyLPWkqoVX+z/6Oi17gh2VlZmba2RoCoVAUWIMcaede1GYUSiYNo4Flj91MFChKfTsTm5puJBRgQcSFGnRKMFB6HjYvqaRab7l2AoOfa0luF11a2f/SPJbdrbZG0QJcu5dBFA4TKkxK8VkfQB7cVfFRpPwSyCmxnbgcEYCFz/+yjEfwAJdKF1oRhlMQmL6qQEjGAcGBEGChIMIW5LYhhtbVIAiTyVWRUUhgw+eazunDdW3qUZJhKNUqgHqkZx4pPQXV+odWgDReSmLDqxkQPIyLkDGVSB9ISkAgbJxUkE6kEIHgEXbDxtCCb6j7h0wecVENVdZGSrGjbkcn/SB2wRRRIkSOx5DJEAY5OAMHDoDCmkgNChryirB35ekQc/o6atz9kqBfGXulib/+nmTsE7gWn/+yjEh4AJDGOB4BzAcSCKbzQApAZfz//E3s/79zpc0h7W5Y5JIkQBrEYFVRi7FF7ytlcZCTJo9FqeWvcpil1iVmpbt2VtJXjUe5hsXBsOAFBsiSW0wCzuIRzz7Y8HPLbB0W2KLPa8iKAAACdQo9IcmMRNIhLH6mhqjYUbBJaGHRAKBsHGDGqE4s4G5MXDIu4JpDIiSPbpYtlxUNChBgrIzk9nvei7kqYrf8V5cvUfaW23WyP/+yjEjoAIYGFbgCRh4RaN7fAUjGdoAbKFCAKqhtEbyKdOcNl0HgJMRRRiYXCeUuTFVKf6myhcHCWEjYWY9VQjKufJkajzXurWt1mZtFXyiCrVE0O0S0oTsBmB1sZomUNPTw0qU7iy5J1ytURPjB6QADACWBRSoMkhVbDpe2KPQIQZe1t5oPhoTI3OcyZ/a9CxWL/ezaLsapUZqtxuf6gEpcdcXgwBaCQzFC0CKPIbCDVhsE//+yjEmYAI9G9xoDDBsRcHamwAmABs8GSiYwrVvUtHluuXiWxT7epNXpIUB9AvL23OMuObBdjl+9rmfoZWROVmAsTn2k1WYu9LK64LRSEWFFlFAREqoUR/nLt8en9m+X2381+ZQGhmLgIHirp42xYpsTVAQLqYmTQ5T2bqenvlOtUkGFFGQDmYhKBIKLEjMYssogvOcckEw5kQQozmbZ1lchrDMrY3/YZa/ft+S8DIWWKhcZT/+yjEogAIZGV5oCDAcRiIauQAmAAAo8CPQWCD7bn20/W1XmvrYtmpxsDQSNuNttwoCoaliBVpE8R6NQu1Fk406EUCQ0ImZID0FjaYqExOAQXSNdTULAM2hduRTiVJA5SuTn0G0kAqlS0EiWc//b1KHUICAKwBgEmogMBJDmGwqIiZcUltzNQ2VspAsAhdLDgZDJZiVpImkCxZmGGnHiYNR4oJVqAsJAR7nixx1hd301W0+3X/+yjErIAIXItrgDDA8Q2U6pgEjGiTq3pAQxCqYKuqUP4WK3mIqJw4vhR56AWhp3k8lSRaG4lIhag33EHRlsERtwg4Bh6GUHHjxA4LHZEibE4+TMIHHhIs4BrgEjd0P0c/Pf2KAggHKQXAAKpDCZwaHz/71Sll1cMzZlcHDEhxAcR6BSw7yJtSMC9LDevmXcXIoY9l4jl3w8EDCbD4u1ZhLr8NxU+ETbhqHuMuRqHPqKqvAwH/+yjEuIAI6KNTIJhjwRsJ67QGDGhpFKAdJFdSpzuoUHuRNSM2iUNZfJkoa/1IImhnqYGz1s2UvPnDdoIB0MpOLMMM0CxlYqMHHXuS04KBVy5YVxc6xHpz6nanfcnqVMrXEIAACMqqBHBpKFRhNeGIHnJIUMc7DKR5U3h5FDVF7Ntd5P1vqOLcHD54jFxEDjA+kUK3m0Og9ATHBOHVXA/Q6knfLNup95ZTEZFVnUBZrZNZJG3/+yjEwQAJDEtRABzAgSgOKvCzCSgQPQRyahMA84ksTWQnLw6dAaZLneYAitLfXMvEuUKzuC99U4RGZqaOVYswYxkxnRAYKFosGhHHGE+eJOCr92ep1f6fYhAgQASyCAQMYgtFM5AmkLMRo7GOsaczoYuJNxqsvYtqQjFDmCQiLE1gFqSbWgncy5QsUQwxFgit9sxDkwuGb9kXquTZ6b3i6hnUKwAQAMS4gGSwiDnqA0zSkML/+yjExwAKII9OoKRjwSuN6zAWDHApunSVEbWDTMuDcUXExUGCwMiZtKng4wPvQWDM6CSYroOKFyMWWIjTHvaix5mH/v/Xr100MSAr6kA9xJU0kaKZod6hZFp7xxeIHPHZVUYyiyitHDUHDIFlzEVAzRQKpY5jKhdKhUYsWl3ClWQGY5DVss2WI2d6885CNj0GhkAFGU1dKdiAhg2jBxaiOlikLsBWJWhqcNzFg64jUi4dY8j/+yjEyIAJjHFTgATAASkTrvRzDTbhPOtDOZRzEtGT8yyuRkQgrBRgLCY0cF0VkoqVcAG3AbiwCa3f66PCd2atRRAQEgAACkebxVI60XJYFhRFFYLnIoo2ug9Nnmk4Vmus6da4FTpUuJRYCNOBQWDAHCyDTyk3sUABqRUixJt4JollTJQeSuZIOEiuv+dBNTUNpGjAgEADKIC4RJaHFiE5BQgGJFShJHbNZqu5NajTDqJXWuX/+yjEzIAJPF9TgATAASGJqmwTCHg8AslHz5keTQlcWOKFCbEKFrjPcYSk9NLQsssYbd20M7V16dO1qEoeOSWWSSNoAUgoZzuTOVK4OZoTTKndyJxPyClm5DNWn388u16x8+XpJqx5UNrQ4EHTC/S2/4zO3sWM3f3fI6az/d17teoOgBCAJ6oDiMBiBZajws4miTM2qS4RrD1uEgpnEhUf1U7kaUUi5bZDg+CCTgdaColpMmz/+yjE0oAIiF9QICRhgTmVavBzDKi88pSTJWYPEmqCDI8jWKaajBhTv6dn+uoUkpEkCqwHF58Zrl7A1D8vW0cYZhcaqbBWM8nwgqY02qflkm+RDsCg5x0wgPvchyFBqGQ8fPuiyiByUtOiWoQgFd5cUc/Hf1a/Go6whFdmVnW22VoDg5HJBsSwPpqC0Ky00EYRGKxpkjqsSm/rZOiVqQiJcspLHNPXOcP6vf+lE8yzSsaZtHj/+yjE2IAKNE9RgCTBgSALamwCmACSwKIGAQ1FOhcZWc//1RIwQSRzHCyKDxMvJVT49TuIZbaWrnWqOvrl+xBVogd2Ug2ZnTeZuwbFh8ZBlL3TR8YovDdCEEWhwHisIIKtMEbBzXvQeFi0VFnufvaAi121Vs2qbG1Tbbd+oBzMFPAbwPCSyJKzDnPuimKoKEeZwPq811mjgQGq0W70qw71TzJ5pawUKRoM6H11NQlr6otttVn/+yjE2wAIpG93oAjAeSiPqvADDDBkc9Tf9PYaL3QIpQgwEAAhKYkQ45JIKNHa6B6IpeewiiSoJQeLBSDlkWwiTbT0aKp2rXm/Gz9XG/TtT41aBo9oKjDIiFy6XCMvC60ICR9CFoCIo/e33MoyBT1qOjarY6oWAFFlttNxIfwoKbJNUT5gtRiwIbCYa6ea0Hip7PY8u566e7q3Gxeo5rWrm8llQTyWyUIvZgdNM8yYXWZFbTL/+yjE4oAJcHFVgLBjgSWccDwkjLZWe+us+hakuWBPHq9duOy7WWG1KghjVFZVWSRtACU8Y/fCT33WHWC4FaoOli+76DkMxtKIDHDL6YY3D0IVwAc3JxTGxkEo0zgkq6xzd/1v0Xtv+fTubHKff/6a6b+dFSAAAJYc1gPKWR0OUQY1yDDTZkqbpgWKtjcy9eWvdbd+ZL9r3yZm6yk7cgtbMICJkQs5vI1a7+0MTvBVAwQ1wHP/+yjE54AKeG9RYLBjwR8SrXDTDK4/Gr/5/qZQ7K+b3dubqLKO7/PO7TgKpqq0OaziGGVYwDJYKNMnpGIoyE2TqDGc0eQL3tTelO/uUkpfTMjPhVnIh9wkKn2HXUmoMWIDKLN5EE7HPc8mGGKZtVtXqRSMSAAQQg/IQAYw0eFmyIH4KWKW1okaqs107RuZQ7bA1KXMbS8BywjpZxjZVMjNvXRyt7udKQsp/1A1F2KUYSGvHnD/+yjE6QAKoH9TwDDBQUikK3SAi1AblxeIXGTl1dG5kylbbkzza1oVAAAkfRyNIkii01kSZ1FI8kASR6mUceJME6q4VfOFlbLCmfTPPdxhzwocBOG2nWKQRcLmRsWeLPGxrjCdgrsLSW16Wv9aPc7s2GCAIAHU4BoQUwzJcIFmHCIkMQxMhrUlG5RONWM+YITN0qrYaSEgxYaEjKoa08MnsLvafkYn+ucWe31dHl5gx/GaZHb/+yjE5IAJQGF34DBh+VKPqewWGFFOIbdu3e0vEg7tYX00b/9195tx2jwEQUkQOYpIBgrjsVcYhgZla6+3aUSpGiCCVF7AamKxoDMieI0qgRonCInJPBwKqatcBHAo/QEmxvL2RVyOY7Xf8g1vSgYAAAALRzKwATDiEWRsHvI2wlTkMUTfaHIxNYKIehlqgLqRD9LM4Ec6D4g+7R5aTBgqbEX20+Z/nDLk//Lp3OtLmWEHGwf/+yjE5IAJJKFXIJhjwU4ZKeyEjLhF0wqGgeF5Glyqn6yJkqQVQgxATAoWY6egBMXy0gqUYWjpKD0WgsZrkpayxBXVLJiClV4KizOlVVtVmcNT/J1UyY9Wa8zKdLgqHgae1ZUBCVZlUtQWqrGAIIBVlZcApoQkuORQc0lsnAJcnEpxyKMmkSJ2/zPYln/4q3TYpsJoa442FiDDZu74Ni6oKuBcpRWpRfgsVEi/xov/dwVl/fj/+yjE5YAJPH9TYJhjwVyQaaBUjLmu//Ff/49d8pLiWSpMQU1FMy4xMDCqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqoAQBBgmrWUKGChgoIGEDgwQMEDCBwgeirHeK/1CwuKioqzrEQsLCwsFRUVCIp///+KioiFhYSA5qFhcVImakxBTUUzLjEwMKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqr/+yjE5IBIqFdTILBjgWceqfAUjHiqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqr/+yjE5IAIbM9PIBhjgUuLpZQEmFmqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqr/+yjEzwPHqDiuwARgAAAANIAAAASqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqo=",
@@ -622,6 +758,9 @@
         peakHz: f.peakHz || 0,
         lowRatio: f.lowRatio || 0,
         rate: f.rate || 0,
+        n: f.n || 0,
+        duration: f.duration || 0,
+        syl: f.syl || 0,
         flat: f.flat || 0,
         snr: typeof f.snr === "number" ? f.snr : (state.lastSnr || 0),
         db: f.db || 0
@@ -2057,8 +2196,8 @@ const remap = [-1, 6063, 1702, 1709, 1707, 1713, 1701, 1703, 1708, 1711, 5314, 2
   }
   function talkButton(c) {
     var note = c.warn
-      ? "Varsellyd i mykere Web Audio-versjon — bruk forsiktig, aldri mot hekkende fugler eller nær reir."
-      : "Myk, fuglevennlig versjon laget med Web Audio.";
+      ? "Varsellyd i mykere innebygd versjon — bruk forsiktig, aldri mot hekkende fugler eller nær reir."
+      : "Myk, fuglevennlig versjon laget med innebygd lyd.";
     return "<button type='button' class='talkbtn" + (c.sp === "krake" ? " crow" : "") + (c.warn ? " warn" : "") + "' data-syn='" + c.id + "'>" +
       "<b>▶ " + escapeHtml(c.title) + (c.warn ? " (forsiktig)" : "") + "</b><small>" + escapeHtml(c.sound) + " " + escapeHtml(note) + "</small></button>";
   }
@@ -2233,6 +2372,680 @@ const remap = [-1, 6063, 1702, 1709, 1707, 1713, 1701, 1703, 1708, 1711, 5314, 2
   window.__skjaere.catalog = CATALOG;
   window.__skjaere.playSynthCatalog = playSynthCatalog;
   window.__skjaere.refineCatalog = refineCatalog;
+
+
+  // ================= v3 (25.12.2026) =================
+  var LEARN_KEY = "skjaere_tolk_learning_v3";
+  var SITS = [
+    { id: "kontakt", label: "Kontakt / Hei" },
+    { id: "mat", label: "Mat her" },
+    { id: "fare", label: "Fare / Varsel" },
+    { id: "krangel", label: "Krangel" },
+    { id: "rolig", label: "Rolig" }
+  ];
+  function sitLabel(id) { for (var i = 0; i < SITS.length; i++) if (SITS[i].id === id) return SITS[i].label; return "Ukjent"; }
+  // Situasjon, kort navn og akustisk signatur for hver av de 10 v2-lydene.
+  var V3META = {
+    s_social:    { sit: "kontakt", short: "Sosialt pludring / kontaktkall", sig: "1,2–3,4 kHz · korte pulser på 60–100 ms · 2–4 pulser, 4–6 per sek" },
+    s_food:      { sit: "mat",     short: "Mat- / tiggerkall",             sig: "2,8–3,3 kHz, lys tone · lange stavelser ca. 350 ms · 2 pulser, ca. 2 per sek" },
+    s_alarm:     { sit: "fare",    short: "Varselskratting",               sig: "2,5–2,9 kHz · tørre pulser ca. 65 ms · ca. 9 pulser, 8–9 per sek" },
+    s_flight:    { sit: "fare",    short: "Rovfugl- / fluktvarsel",        sig: "2,5–3,1 kHz · tørre pulser ca. 65 ms · lang serie på 13+ pulser over 1,5 sek" },
+    s_territory: { sit: "krangel", short: "Territoriekall",                sig: "3,6–4,0 kHz · skarpe stavelser ca. 190 ms · 4–6 pulser i ujevne grupper" },
+    c_contact:   { sit: "kontakt", short: "Kontakt-«kraa»",                sig: "1,0–1,2 kHz, dyp · lange «kraa» ca. 375 ms · 1–2 rolige «kraa»" },
+    c_food:      { sit: "mat",     short: "Matsamling",                    sig: "1,0–1,2 kHz · stavelser ca. 215 ms · ca. 5 livlige kall, ca. 2,8 per sek" },
+    c_three:     { sit: "fare",    short: "3-kraa varsel",                 sig: "1,0–1,2 kHz · «kraa» ca. 350 ms · nøyaktig 3 rytmiske «kraa»" },
+    c_mob:       { sit: "krangel", short: "Mobbing / rovfuglvarsel",       sig: "1,0–1,2 kHz, hes · stavelser ca. 265 ms · 6–7 raske «kraa», ca. 2,4 per sek" },
+    c_soft:      { sit: "rolig",   short: "Mykt sosialt kurr / klikk",     sig: "0,9–1,1 kHz, lavt nivå · myke lyder ca. 270 ms · 2 rolige kurr" }
+  };
+  // Prototyper målt 25.12.2026 ved å spille eksempellydene gjennom appens egen analyse.
+  var PROTO = {
+    s_alarm:     { peakHz: 2695, n: 9,  duration: 992,  syl: 67,  rate: 8.64, db: -8 },
+    s_social:    { peakHz: 1957, n: 4,  duration: 600,  syl: 75,  rate: 5.63, db: -22 },
+    s_food:      { peakHz: 3053, n: 2,  duration: 900,  syl: 358, rate: 1.88, db: -6 },
+    s_territory: { peakHz: 3797, n: 6,  duration: 2117, syl: 192, rate: 2.56, db: -8 },
+    s_flight:    { peakHz: 2695, n: 20, duration: 2267, syl: 67,  rate: 8.64, db: -7 },
+    c_contact:   { peakHz: 1084, n: 2,  duration: 933,  syl: 375, rate: 1.82, db: -6 },
+    c_three:     { peakHz: 1090, n: 3,  duration: 1417, syl: 350, rate: 1.79, db: -6 },
+    c_mob:       { peakHz: 1055, n: 7,  duration: 2767, syl: 267, rate: 2.37, db: -6 },
+    c_food:      { peakHz: 1078, n: 5,  duration: 1650, syl: 217, rate: 2.79, db: -6 },
+    c_soft:      { peakHz: 984,  n: 2,  duration: 783,  syl: 267, rate: 1.94, db: -21 }
+  };
+  var PROTO_CONTACT = { peakHz: 2203, n: 3, duration: 517, syl: 100, rate: 4.62, db: -9 };
+  // Valgfrie ekte lydfiler: legg f.eks. "s_alarm" inn her når audio/s_alarm.mp3 (eller .wav) er lastet opp.
+  // Tom liste = ingen filer hentes, så det blir ingen feil når filene mangler.
+  var OPTIONAL_AUDIO = [];
+  var fileCache = {};
+
+  CATALOG.forEach(function (c) {
+    var m = V3META[c.id] || {};
+    c.sit = m.sit || "kontakt";
+    c.short = m.short || c.title;
+    c.sig = m.sig || "";
+    c.spName = c.sp === "krake" ? "Kråke" : "Skjære";
+  });
+  function isFare(id) { var c = catalogById(id); return !!(c && c.sit === "fare"); }
+  function spShort(sp) { return sp === "krake" ? "Kråke" : "Skjære"; }
+
+  // ---------- Læring ----------
+  function loadLearn() {
+    try {
+      var d = JSON.parse(localStorage.getItem(LEARN_KEY) || "null");
+      if (d && typeof d === "object") {
+        d.confirmed = Number(d.confirmed) || 0;
+        d.corrected = Number(d.corrected) || 0;
+        d.centroids = d.centroids && typeof d.centroids === "object" ? d.centroids : {};
+        d.pairs = d.pairs && typeof d.pairs === "object" ? d.pairs : {};
+        return d;
+      }
+    } catch (e) {}
+    return { confirmed: 0, corrected: 0, centroids: {}, pairs: {} };
+  }
+  function saveLearn(d) { try { localStorage.setItem(LEARN_KEY, JSON.stringify(d)); } catch (e) {} updateLearnBadge(); }
+  function updateLearnBadge() {
+    var d = loadLearn();
+    var t = "Læring: " + d.confirmed + (d.confirmed === 1 ? " bekreftelse" : " bekreftelser") + " / " + d.corrected + (d.corrected === 1 ? " retting" : " rettinger");
+    ["learnBadge", "learnBadge2"].forEach(function (id) { var el = $(id); if (el) el.textContent = t; });
+  }
+  function featVec(f) {
+    f = f || {};
+    return { peakHz: Number(f.peakHz) || 0, n: Number(f.n) || 0, duration: Number(f.duration) || 0, syl: Number(f.syl) || 0, rate: Number(f.rate) || 0, db: Number(f.db) || 0 };
+  }
+  function protoFor(id, learn) {
+    var base = PROTO[id];
+    var c = learn && learn.centroids[id];
+    if (!c || !c.count) return base;
+    var w = Math.min(0.7, c.count / (c.count + 2));
+    var out = {};
+    ["peakHz", "n", "duration", "syl", "rate", "db"].forEach(function (k) { out[k] = base[k] * (1 - w) + (Number(c[k]) || 0) * w; });
+    return out;
+  }
+  function vecDist(a, b) {
+    var dp = (a.peakHz - b.peakHz) / 700;
+    var dn = (a.n - b.n) / 3.5;
+    var dd = (a.duration - b.duration) / 700;
+    var ds = (a.syl - b.syl) / 110;
+    var dr = (a.rate - b.rate) / 2.2;
+    var dv = (a.db - b.db) / 9;
+    return Math.sqrt(dp * dp + dn * dn + dd * dd + ds * ds + dr * dr + dv * dv);
+  }
+  function clampConf(x) { return Math.max(15, Math.min(94, Math.round(x))); }
+
+  function rankCalls(result) {
+    if (!result || !result.feat || result.key === "noise" || !result.catalog) return null;
+    var learn = loadLearn();
+    var v = featVec(result.feat);
+    var rows = CATALOG.map(function (c) {
+      var d = vecDist(v, protoFor(c.id, learn));
+      if (c.id === "s_social") d = Math.min(d, vecDist(v, PROTO_CONTACT));
+      return { id: c.id, d: d };
+    });
+    rows.forEach(function (r) {
+      var boost = learn.pairs[result.catalog + ">" + r.id] || 0;
+      var pen = learn.pairs[r.id + ">" + result.catalog] || 0;
+      r.adj = r.d - Math.min(1.6, boost * 0.45) + Math.min(1.2, pen * 0.3);
+    });
+    rows.sort(function (a, b) { return a.adj - b.adj; });
+    var topId = result.catalog;
+    var learned = false;
+    if (rows[0].id !== topId) {
+      var cur = rows.filter(function (r) { return r.id === topId; })[0];
+      if (cur && rows[0].adj + 0.35 < cur.adj) { topId = rows[0].id; learned = true; }
+    }
+    var top = rows.filter(function (r) { return r.id === topId; })[0];
+    var rest = rows.filter(function (r) { return r.id !== topId; }).sort(function (a, b) { return a.d - b.d; });
+    var second = rest[0];
+    var base = clampConf(result.confidence);
+    var topConf = learned ? clampConf(Math.min(base, 78)) : base;
+    if (topConf < 16) topConf = 16;
+    var gap = Math.max(0, second.d - top.d);
+    var secondConf = Math.round(topConf * (0.3 + 0.45 * Math.exp(-gap)));
+    secondConf = Math.max(15, Math.min(topConf - 1, secondConf));
+    return { top: topId, topConf: topConf, second: second.id, secondConf: secondConf, learned: learned };
+  }
+
+  function learnConfirm(callId, feat) {
+    var d = loadLearn();
+    d.confirmed++;
+    if (PROTO[callId] && feat) {
+      var c = d.centroids[callId] || { count: 0 };
+      var v = featVec(feat);
+      var k = c.count;
+      ["peakHz", "n", "duration", "syl", "rate", "db"].forEach(function (key) { c[key] = ((Number(c[key]) || 0) * k + v[key]) / (k + 1); });
+      c.count = k + 1;
+      d.centroids[callId] = c;
+    }
+    saveLearn(d);
+  }
+  function learnCorrect(guessId, actualId, feat) {
+    var d = loadLearn();
+    d.corrected++;
+    if (guessId && actualId && guessId !== actualId) {
+      var key = guessId + ">" + actualId;
+      d.pairs[key] = (d.pairs[key] || 0) + 1;
+    }
+    if (PROTO[actualId] && feat) {
+      var c = d.centroids[actualId] || { count: 0 };
+      var v = featVec(feat);
+      var k = c.count;
+      ["peakHz", "n", "duration", "syl", "rate", "db"].forEach(function (f) { c[f] = ((Number(c[f]) || 0) * k + v[f]) / (k + 1); });
+      c.count = k + 1;
+      d.centroids[actualId] = c;
+    }
+    saveLearn(d);
+  }
+
+  // ---------- Logg (samme nøkkel som v1/v2: skjaere_tolk_v1) ----------
+  function migrateLog() {
+    var items = loadLog();
+    var changed = false;
+    items.forEach(function (it, i) {
+      if (!it || typeof it !== "object") return;
+      if (!it.id) { it.id = "g" + (it.t || 0) + "-" + i; changed = true; }
+    });
+    if (changed) saveLog(items);
+    return items;
+  }
+  function fmtDateTime(ts) {
+    var d = new Date(ts);
+    if (isNaN(d.getTime())) return "ukjent tid";
+    return d.toLocaleDateString("nb-NO", { day: "2-digit", month: "2-digit", year: "numeric" }) + " kl. " +
+      d.toLocaleTimeString("nb-NO", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+  }
+  function logGuess(it) {
+    var v3 = it.v3 || {};
+    var topId = v3.correctedTo || v3.top || it.catalog || null;
+    var c = topId ? catalogById(topId) : null;
+    return {
+      art: c ? c.spName : (it.species || ""),
+      rop: c ? c.short : (it.typeName || ""),
+      situasjon: c ? sitLabel(c.sit) : "",
+      prosent: clampConf(v3.topConf != null ? v3.topConf : (it.confidence || 0)),
+      nest: v3.second && catalogById(v3.second) ? catalogById(v3.second).spName + " – " + catalogById(v3.second).short : "",
+      nestProsent: v3.secondConf != null ? v3.secondConf : null
+    };
+  }
+  function callOptions(selected) {
+    return "<option value=''>Velg riktig rop …</option>" + CATALOG.map(function (c) {
+      return "<option value='" + c.id + "'" + (c.id === selected ? " selected" : "") + ">" + escapeHtml(c.spName + " – " + c.short + " (" + sitLabel(c.sit) + ")") + "</option>";
+    }).join("") + "<option value='stoy'" + (selected === "stoy" ? " selected" : "") + ">Ikke fugl / støy</option>";
+  }
+  function learningHtml(prefix, it) {
+    var v3 = (it && it.v3) || {};
+    var status = v3.confirmed ? "Du har bekreftet: stemmer." : (v3.correctedTo ? "Rettet til: " + (v3.correctedTo === "stoy" ? "Ikke fugl / støy" : (catalogById(v3.correctedTo) ? catalogById(v3.correctedTo).spName + " – " + catalogById(v3.correctedTo).short : "")) : "");
+    return "<div class='learnrow'>" +
+      "<button type='button' class='ok" + (v3.confirmed ? " done" : "") + "' data-v3ok='" + prefix + "'>✓ Stemmer</button>" +
+      "<button type='button' data-v3corr='" + prefix + "'>Rett gjetning</button></div>" +
+      "<div class='corrbox' data-v3corrbox='" + prefix + "' hidden>" +
+      "<label class='v3field'><span>Hva var det egentlig?</span><select data-v3sel='" + prefix + "'>" + callOptions(v3.correctedTo || "") + "</select></label>" +
+      "<button type='button' class='ghost' data-v3corrsave='" + prefix + "'>Lagre retting</button></div>" +
+      "<p class='savednote' data-v3learnnote='" + prefix + "'>" + escapeHtml(status) + "</p>";
+  }
+
+  var currentEntryId = null;
+  function findEntry(id) {
+    var items = loadLog();
+    for (var i = 0; i < items.length; i++) if (items[i] && items[i].id === id) return { items: items, idx: i, it: items[i] };
+    return null;
+  }
+  function attachV3ToNewest(result, rank) {
+    var items = loadLog();
+    if (!items.length) return null;
+    var it = items[0];
+    it.v3 = it.v3 || {};
+    it.v3.top = rank.top;
+    it.v3.topConf = rank.topConf;
+    it.v3.second = rank.second;
+    it.v3.secondConf = rank.secondConf;
+    it.catalog = rank.top;
+    if (it.place == null) it.place = "";
+    if (it.note == null) it.note = "";
+    saveLog(items);
+    return it.id;
+  }
+
+  function renderResultV3(result) {
+    var box = $("v3Result");
+    if (!box) return;
+    var rank = rankCalls(result);
+    if (!rank) {
+      currentEntryId = null;
+      box.hidden = true;
+      box.innerHTML = "";
+      return;
+    }
+    // Bruk læring: hvis læringen flytter topp-treffet, oppdater hovedkortet.
+    if (rank.learned) {
+      var c = catalogById(rank.top);
+      result.catalog = c.id;
+      result.name = c.title;
+      result.species = speciesName(c.sp);
+      result.explain = c.meaning + " " + c.doing;
+      result.tip = c.react;
+      $("callType").textContent = result.name;
+      $("speciesLine").textContent = result.species;
+      $("explain").textContent = result.explain;
+      $("tip").textContent = "Tips: " + result.tip;
+      var items = loadLog();
+      if (items.length && items[0].t && Date.now() - items[0].t < 5000) {
+        items[0].typeName = c.title; items[0].species = result.species; items[0].text = result.explain;
+        saveLog(items);
+      }
+    }
+    result.confidence = rank.topConf;
+    var top = catalogById(rank.top), sec = catalogById(rank.second);
+    currentEntryId = attachV3ToNewest(result, rank);
+    var f = result.feat;
+    $("metrics").innerHTML =
+      "<span>Pulser/sek: " + f.rate.toFixed(1) + "</span>" +
+      "<span>Frekvens: " + Math.round(f.peakHz) + " Hz</span>" +
+      "<span>Varighet: " + Math.round(f.duration) + " ms</span>" +
+      "<span>Pulser: " + f.n + "</span>" +
+      "<span>Sikkerhet: " + rank.topConf + " %</span>";
+    $("confFill").style.width = rank.topConf + "%";
+    var entry = currentEntryId ? findEntry(currentEntryId) : null;
+    var it = entry ? entry.it : { v3: {} };
+    box.hidden = false;
+    box.innerHTML =
+      "<p class='topline'>Mest sannsynlige betydning: <b id='v3TopConf'>" + rank.topConf + " %</b> sikkerhet</p>" +
+      "<div><span class='sit " + top.sit + "'>" + escapeHtml(sitLabel(top.sit)) + "</span><span class='sit'>" + escapeHtml(top.spName) + "</span></div>" +
+      (rank.learned ? "<p class='note'>Justert etter dine tidligere rettinger.</p>" : "") +
+      "<div class='second' id='v3Second'><span class='kicker'>Nest beste treff</span><b>" + escapeHtml(sec.spName + " – " + sec.short) + "</b> · " +
+        escapeHtml(sitLabel(sec.sit)) + " · <span id='v3SecondConf'>" + rank.secondConf + " %</span><br><span class='sig'>" + escapeHtml(sec.meaning) + "</span></div>" +
+      "<p class='sig' style='margin-top:8px'>Sammenlignet med lydbiblioteket: frekvens " + Math.round(f.peakHz) + " Hz, lengde " + (f.duration / 1000).toFixed(1).replace(".", ",") + " sek, mønster " + f.n + " pulser (" + f.rate.toFixed(1).replace(".", ",") + " per sek).</p>" +
+      (currentEntryId ?
+        "<label class='v3field'><span>Sted (valgfritt)</span><input type='text' id='v3Place' data-v3place='" + escapeHtml(currentEntryId) + "' placeholder='F.eks. Ulven eller Sofienbergparken' value='" + escapeHtml(it.place || "") + "'></label>" +
+        "<label class='v3field'><span>Ditt notat: hva skjedde faktisk?</span><textarea id='v3Note' data-v3note='" + escapeHtml(currentEntryId) + "' placeholder='F.eks. skjæra fløy bort da katten kom'>" + escapeHtml(it.note || "") + "</textarea></label>" +
+        "<button type='button' class='ghost' id='v3SaveEntry' data-v3save='" + escapeHtml(currentEntryId) + "'>Lagre i loggen</button>" +
+        "<p class='savednote' id='v3SaveNote'>Lagret automatisk i loggen " + escapeHtml(fmtDateTime(it.t)) + ".</p>"
+        : "<p class='note'>Dette opptaket ble ikke lagret i loggen.</p>") +
+      learningHtml("cur", it);
+    renderLog();
+  }
+
+  function enhanceLog() {
+    var items = loadLog();
+    var nodes = $("logList").querySelectorAll(".logitem");
+    if (!items.length || nodes.length !== items.length) return;
+    items.forEach(function (it, idx) {
+      var el = nodes[idx];
+      if (el.getAttribute("data-v3done") === "1") return;
+      el.setAttribute("data-v3done", "1");
+      el.setAttribute("data-v3id", it.id || "");
+      var g = logGuess(it);
+      var v3 = it.v3 || {};
+      var small = el.querySelector("small");
+      if (small) small.textContent = fmtDateTime(it.t) + " · " + (it.species || "") + " · " + clampConf(it.confidence || 0) + " %";
+      var extra = document.createElement("div");
+      extra.className = "v3extra";
+      extra.innerHTML =
+        "<div class='logmeta'>Tid: " + escapeHtml(fmtDateTime(it.t)) + "</div>" +
+        "<div class='logmeta'>Appens gjetning: " + escapeHtml(g.art + " – " + g.rop) + (g.situasjon ? " · " + escapeHtml(g.situasjon) : "") + " · " + g.prosent + " %</div>" +
+        (g.nest ? "<div class='logmeta'>Nest beste treff: " + escapeHtml(g.nest) + (g.nestProsent != null ? " · " + g.nestProsent + " %" : "") + "</div>" : "") +
+        (v3.correctedTo ? "<div class='logmeta'>Rettet av deg: " + escapeHtml(v3.correctedTo === "stoy" ? "Ikke fugl / støy" : (catalogById(v3.correctedTo) ? catalogById(v3.correctedTo).title : "")) + "</div>" : "") +
+        "<label class='v3field'><span>Sted (valgfritt)</span><input type='text' data-v3place='" + escapeHtml(it.id || "") + "' placeholder='F.eks. Ulven' value='" + escapeHtml(it.place || "") + "'></label>" +
+        "<label class='v3field'><span>Ditt notat: hva skjedde faktisk?</span><textarea data-v3note='" + escapeHtml(it.id || "") + "' placeholder='Skriv hva som faktisk skjedde'>" + escapeHtml(it.note || "") + "</textarea></label>" +
+        "<button type='button' class='ghost' data-v3save='" + escapeHtml(it.id || "") + "'>Lagre sted og notat</button>" +
+        "<p class='savednote' data-v3savenote='" + escapeHtml(it.id || "") + "'></p>" +
+        learningHtml(it.id || "", it);
+      el.appendChild(extra);
+    });
+  }
+  var logObserver = new MutationObserver(function () { enhanceLog(); });
+  logObserver.observe($("logList"), { childList: true });
+
+  function saveEntryFields(id, root) {
+    var e = findEntry(id);
+    if (!e) return;
+    var scope = root || document;
+    var p = scope.querySelector("[data-v3place='" + cssEsc(id) + "']");
+    var n = scope.querySelector("[data-v3note='" + cssEsc(id) + "']");
+    if (p) e.it.place = p.value.trim();
+    if (n) e.it.note = n.value.trim();
+    saveLog(e.items);
+  }
+  function cssEsc(s) { return String(s).replace(/["\\]/g, "\\$&"); }
+
+  // ---------- Eksport ----------
+  function exportRows() {
+    return loadLog().map(function (it) {
+      var g = logGuess(it);
+      var v3 = it.v3 || {};
+      return {
+        tid: fmtDateTime(it.t),
+        sted: it.place || "",
+        art: g.art,
+        appens_gjetning: g.rop,
+        situasjon: g.situasjon,
+        sikkerhet_prosent: g.prosent,
+        nest_beste_treff: g.nest,
+        nest_beste_prosent: g.nestProsent == null ? "" : g.nestProsent,
+        ditt_notat: it.note || "",
+        bekreftet: v3.confirmed ? "ja" : "nei",
+        rettet_til: v3.correctedTo ? (v3.correctedTo === "stoy" ? "Ikke fugl / støy" : (catalogById(v3.correctedTo) ? catalogById(v3.correctedTo).title : "")) : "",
+        forklaring: it.text || ""
+      };
+    });
+  }
+  function csvCell(v) { v = String(v == null ? "" : v); return /[;"\n\r]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }
+  function buildCsv() {
+    var rows = exportRows();
+    var head = ["tid", "sted", "art", "appens_gjetning", "situasjon", "sikkerhet_prosent", "nest_beste_treff", "nest_beste_prosent", "ditt_notat", "bekreftet", "rettet_til", "forklaring"];
+    var lines = [head.join(";")];
+    rows.forEach(function (r) { lines.push(head.map(function (h) { return csvCell(r[h]); }).join(";")); });
+    return "\ufeff" + lines.join("\r\n") + "\r\n";
+  }
+  function buildJson() {
+    return JSON.stringify({ app: "Skjæretolken", versjon: "v3", eksportert: fmtDateTime(Date.now()), antall: loadLog().length, logg: exportRows() }, null, 2);
+  }
+  function downloadText(name, text, type) {
+    var blob = new Blob([text], { type: type });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url; a.download = name;
+    document.body.appendChild(a); a.click();
+    setTimeout(function () { URL.revokeObjectURL(url); a.remove(); }, 800);
+  }
+  function stamp() { var d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
+  function exportStatus(t) { $("exportStatus").textContent = t; }
+
+  // ---------- Etikk-vakt ----------
+  var modalResolve = null;
+  function askEthics(text) {
+    return new Promise(function (resolve) {
+      $("ethicsModalText").textContent = text || "Dette er et fare- eller varselrop.";
+      $("ethicsModal").hidden = false;
+      modalResolve = resolve;
+      $("ethicsCancel").focus();
+    });
+  }
+  function closeEthics(answer) {
+    $("ethicsModal").hidden = true;
+    var r = modalResolve; modalResolve = null;
+    if (r) r(answer);
+  }
+  $("ethicsCancel").addEventListener("click", function () { closeEthics(false); });
+  $("ethicsGo").addEventListener("click", function () { closeEthics(true); });
+  var ethicsAsked = 0, ethicsCancelled = 0;
+
+  // ---------- Valgfrie ekte lydfiler ----------
+  function tryFile(url) {
+    return fetch(url).then(function (r) {
+      if (!r.ok) return null;
+      return r.arrayBuffer();
+    }).then(function (ab) {
+      if (!ab) return null;
+      return ensureContext().then(function () { return state.ctx.decodeAudioData(ab); });
+    }).catch(function () { return null; });
+  }
+  function loadOptional(id) {
+    if (OPTIONAL_AUDIO.indexOf(id) < 0) return Promise.resolve(null);
+    if (fileCache[id] !== undefined) return Promise.resolve(fileCache[id]);
+    return tryFile("audio/" + id + ".mp3").then(function (b) { return b || tryFile("audio/" + id + ".wav"); }).then(function (b) { fileCache[id] = b; return b; });
+  }
+  function playBufferOut(buf) {
+    stopSynth();
+    if (state.talkAudio) { try { state.talkAudio.pause(); } catch (e) {} }
+    var src = state.ctx.createBufferSource();
+    src.buffer = buf;
+    var g = state.ctx.createGain();
+    g.gain.value = Math.max(0, Math.min(1, Number($("talkVol").value) / 100));
+    src.connect(g); g.connect(state.ctx.destination);
+    synthNode = src; synthGain = g;
+    state.isPlayingBack = true;
+    state.playbackHoldUntil = 0;
+    state.pulses = []; state.inPulse = false; state.phraseOpen = false;
+    setPill();
+    setTalkStatus("Spiller av — mikrofon pauset", true);
+    var done = false;
+    var fin = function () { if (done) return; done = true; if (synthNode !== src) return; synthNode = null; endTalkPlayback("Ferdig. Mikrofonen lytter igjen."); };
+    src.onended = fin;
+    src.start();
+    setTimeout(fin, Math.ceil(buf.duration * 1000) + 400);
+  }
+  async function playLibraryCall(id, btn) {
+    var c = catalogById(id);
+    if (!c) return false;
+    if (c.sit === "fare") {
+      ethicsAsked++;
+      var ok = await askEthics("«" + c.spName + " – " + c.short + "» er et fare- eller varselrop. Spill det bare av hvis det er nødvendig.");
+      if (!ok) { ethicsCancelled++; setTalkStatus("Avspilling avbrutt. Fuglene får være i fred.", false); return false; }
+    }
+    await ensureContext();
+    var fileBuf = await loadOptional(id);
+    state.lastPlaybackSource = fileBuf ? "fil" : "innebygd";
+    state.lastPlaybackId = id;
+    if (fileBuf) playBufferOut(fileBuf);
+    else await playSynthCatalog(id, btn);
+    return true;
+  }
+
+  // Fang klikk på fare-rop i ordbok, snakk og ekte varselopptak før v2-håndteringen.
+  document.addEventListener("click", function (e) {
+    var t = e.target && e.target.closest ? e.target.closest("[data-dictplay], [data-syn], [data-talk]") : null;
+    if (!t || t.getAttribute("data-v3ok") === "1") return;
+    var id = t.getAttribute("data-dictplay") || t.getAttribute("data-syn");
+    var talk = t.getAttribute("data-talk");
+    var fare = (id && isFare(id)) || talk === "varsel";
+    var optional = id && OPTIONAL_AUDIO.indexOf(id) >= 0;
+    if (!fare && !optional) return;
+    e.stopImmediatePropagation();
+    e.preventDefault();
+    (async function () {
+      if (fare) {
+        ethicsAsked++;
+        var c = id ? catalogById(id) : null;
+        var ok = await askEthics((c ? "«" + c.spName + " – " + c.short + "»" : "«Varselrop»") + " er et fare- eller varselrop. Spill det bare av hvis det er nødvendig.");
+        if (!ok) { ethicsCancelled++; setTalkStatus("Avspilling avbrutt. Fuglene får være i fred.", false); return; }
+      }
+      if (id) {
+        var fb = await loadOptional(id);
+        state.lastPlaybackSource = fb ? "fil" : "innebygd";
+        state.lastPlaybackId = id;
+        if (fb) { await ensureContext(); playBufferOut(fb); return; }
+        playSynthCatalog(id, t);
+      } else if (talk) {
+        playTalk(talk, t);
+      }
+    })();
+  }, true);
+
+  // ---------- Ordbok med situasjonsfilter ----------
+  var dictSit = "alle", dictSp = "alle";
+  function renderDictV3() {
+    var box = $("dictList");
+    var order = SITS.map(function (s) { return s.id; });
+    var list = CATALOG.filter(function (c) { return (dictSp === "alle" || c.sp === dictSp) && (dictSit === "alle" || c.sit === dictSit); });
+    list.sort(function (a, b) { return order.indexOf(a.sit) - order.indexOf(b.sit); });
+    if (!list.length) { box.innerHTML = "<p class='note'>Ingen rop i dette utvalget.</p>"; return; }
+    var html = "", lastSit = null, n = 0;
+    list.forEach(function (c) {
+      if (c.sit !== lastSit) { html += "<div class='grp' data-sithead='" + c.sit + "'>" + escapeHtml(sitLabel(c.sit)) + "</div>"; lastSit = c.sit; }
+      n++;
+      html += "<article data-dictitem='" + c.id + "' data-sp='" + c.sp + "' data-sit='" + c.sit + "'><h3>" + n + ". " + escapeHtml(c.title) + "</h3>" +
+        "<span class='sp'>" + escapeHtml(speciesName(c.sp)) + "</span> <span class='sit " + c.sit + "'>" + escapeHtml(sitLabel(c.sit)) + "</span>" +
+        catalogText(c) +
+        "<p class='sig'><b>Akustisk signatur:</b> " + escapeHtml(c.sig) + "</p>" +
+        "<button type='button' class='dictplay' data-dictplay='" + c.id + "'>▶ Hør eksempel</button></article>";
+    });
+    box.innerHTML = html;
+  }
+  document.querySelectorAll("[data-dictfilter]").forEach(function (btn) {
+    btn.addEventListener("click", function () { dictSp = btn.getAttribute("data-dictfilter"); renderDictV3(); });
+  });
+  document.querySelectorAll("[data-sitfilter]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      dictSit = btn.getAttribute("data-sitfilter");
+      document.querySelectorAll("[data-sitfilter]").forEach(function (b) { b.setAttribute("aria-pressed", b === btn ? "true" : "false"); });
+      renderDictV3();
+    });
+  });
+
+  // ---------- Snakk tilbake v3 ----------
+  var TALKMAP = {
+    skjaere: { hei: "s_social", mat: "s_food", rolig: "s_social", komhit: "s_food" },
+    krake: { hei: "c_contact", mat: "c_food", rolig: "c_soft", komhit: "c_food" }
+  };
+  var MSGNAME = { hei: "Hei", mat: "Mat her", rolig: "Rolig", komhit: "Kom hit" };
+  var MSGSENT = {
+    hei: "«Hei, jeg er her» – et rolig kontaktrop.",
+    mat: "«Her er det mat» – et kall som brukes ved mat.",
+    rolig: "«Alt er rolig» – et mykt, fredelig sosialt kall.",
+    komhit: "«Kom hit» – et kall som samler fuglene, ofte brukt ved mat."
+  };
+  var talkSp = "skjaere", talkMsg = "hei";
+  function updateTalkV3() {
+    document.querySelectorAll("[data-v3sp]").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-v3sp") === talkSp ? "true" : "false"); });
+    document.querySelectorAll("[data-v3msg]").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-v3msg") === talkMsg ? "true" : "false"); });
+    var id = TALKMAP[talkSp][talkMsg];
+    var c = catalogById(id);
+    $("birdHears").innerHTML = "<b>" + escapeHtml(spShort(talkSp) + " · " + MSGNAME[talkMsg]) + "</b><br>Fuglen hører: " + escapeHtml(c.spName + " – " + c.short) + ". " + escapeHtml(MSGSENT[talkMsg]) +
+      (talkSp === "skjaere" && talkMsg === "rolig" ? " Rolig skjære-småprat spilles som det rolige kontaktkallet." : "");
+  }
+  document.querySelectorAll("[data-v3sp]").forEach(function (b) { b.addEventListener("click", function () { talkSp = b.getAttribute("data-v3sp"); updateTalkV3(); }); });
+  document.querySelectorAll("[data-v3msg]").forEach(function (b) { b.addEventListener("click", function () { talkMsg = b.getAttribute("data-v3msg"); updateTalkV3(); }); });
+  $("bigPlay").addEventListener("click", async function () {
+    var btn = $("bigPlay");
+    var id = TALKMAP[talkSp][talkMsg];
+    btn.classList.add("playing");
+    $("talkFeedback").textContent = "Spiller av " + spShort(talkSp) + " · " + MSGNAME[talkMsg] + " …";
+    var played = await playLibraryCall(id, null);
+    var c = catalogById(id);
+    if (played) {
+      $("talkFeedback").textContent = "Spilte av: " + c.spName + " – " + c.short + " (" + (state.lastPlaybackSource === "fil" ? "ekte lydfil" : "innebygd lyd") + ").";
+      var ms = Math.ceil(synth(c.demo).duration * 1000) + 300;
+      setTimeout(function () { btn.classList.remove("playing"); }, ms);
+    } else {
+      btn.classList.remove("playing");
+      $("talkFeedback").textContent = "Avspilling avbrutt.";
+    }
+  });
+  $("toggleAllCalls").addEventListener("click", function () {
+    var box = $("allCalls");
+    var show = box.hidden;
+    box.hidden = !show;
+    $("toggleAllCalls").setAttribute("aria-expanded", show ? "true" : "false");
+    $("toggleAllCalls").textContent = show ? "Skjul alle rop i biblioteket" : "Vis alle rop i biblioteket";
+  });
+
+  // ---------- Felles klikk for lagring og læring ----------
+  document.addEventListener("click", function (e) {
+    var t = e.target && e.target.closest ? e.target.closest("button") : null;
+    if (!t) return;
+    if (t.hasAttribute("data-v3save")) {
+      var id = t.getAttribute("data-v3save");
+      var root = t.closest(".v3extra") || t.closest("#v3Result") || document;
+      saveEntryFields(id, root);
+      var note = root.querySelector("[data-v3savenote]") || $("v3SaveNote");
+      if (note) note.textContent = "Lagret i loggen.";
+      if (root.id === "v3Result" || root === $("v3Result")) { renderLog(); }
+      return;
+    }
+    if (t.hasAttribute("data-v3ok")) {
+      var p = t.getAttribute("data-v3ok");
+      var eid = p === "cur" ? currentEntryId : p;
+      var en = eid ? findEntry(eid) : null;
+      var callId = en ? ((en.it.v3 && en.it.v3.top) || en.it.catalog) : (state.lastClass && state.lastClass.catalog);
+      if (en && en.it.v3 && en.it.v3.confirmed) { var nn = document.querySelector("[data-v3learnnote='" + cssEsc(p) + "']"); if (nn) nn.textContent = "Allerede bekreftet."; return; }
+      learnConfirm(callId, en ? en.it.feat : (state.lastClass && state.lastClass.feat));
+      if (en) { en.it.v3 = en.it.v3 || {}; en.it.v3.confirmed = true; saveLog(en.items); }
+      renderLog();
+      var note1 = document.querySelector("[data-v3learnnote='" + cssEsc(p) + "']");
+      if (note1) note1.textContent = "Du har bekreftet: stemmer.";
+      if (p !== "cur") { var nc = $("v3Result") && !$("v3Result").hidden ? document.querySelector("[data-v3learnnote='cur']") : null; if (nc && currentEntryId === eid) nc.textContent = "Du har bekreftet: stemmer."; }
+      return;
+    }
+    if (t.hasAttribute("data-v3corr")) {
+      var pc = t.getAttribute("data-v3corr");
+      var bx = document.querySelector("[data-v3corrbox='" + cssEsc(pc) + "']");
+      if (bx) bx.hidden = !bx.hidden;
+      return;
+    }
+    if (t.hasAttribute("data-v3corrsave")) {
+      var ps = t.getAttribute("data-v3corrsave");
+      var sel = document.querySelector("[data-v3sel='" + cssEsc(ps) + "']");
+      var actual = sel ? sel.value : "";
+      var noteS = document.querySelector("[data-v3learnnote='" + cssEsc(ps) + "']");
+      if (!actual) { if (noteS) noteS.textContent = "Velg først hva det egentlig var."; return; }
+      var eid2 = ps === "cur" ? currentEntryId : ps;
+      var en2 = eid2 ? findEntry(eid2) : null;
+      var guess = en2 ? ((en2.it.v3 && en2.it.v3.top) || en2.it.catalog) : (state.lastClass && state.lastClass.catalog);
+      learnCorrect(guess, actual, en2 ? en2.it.feat : (state.lastClass && state.lastClass.feat));
+      if (en2) {
+        en2.it.v3 = en2.it.v3 || {};
+        en2.it.v3.correctedTo = actual;
+        en2.it.v3.confirmed = false;
+        en2.it.feedback = actual === "stoy" ? "stoy" : "rettet";
+        saveLog(en2.items);
+      }
+      renderLog();
+      var label = actual === "stoy" ? "Ikke fugl / støy" : (catalogById(actual).spName + " – " + catalogById(actual).short);
+      document.querySelectorAll("[data-v3learnnote='" + cssEsc(ps) + "'], [data-v3learnnote='cur']").forEach(function (el) {
+        if (el.getAttribute("data-v3learnnote") === ps || (currentEntryId && currentEntryId === eid2)) el.textContent = "Rettet til: " + label + ". Læringen er oppdatert.";
+      });
+      return;
+    }
+  });
+  document.addEventListener("change", function (e) {
+    var t = e.target;
+    if (t && (t.hasAttribute("data-v3place") || t.hasAttribute("data-v3note"))) {
+      var root = t.closest(".v3extra") || t.closest("#v3Result") || document;
+      saveEntryFields(t.getAttribute("data-v3place") || t.getAttribute("data-v3note"), root);
+    }
+  });
+
+  $("exportJson").addEventListener("click", function () { downloadText("skjaeretolken-logg-" + stamp() + ".json", buildJson(), "application/json"); exportStatus("Loggen er eksportert som JSON (" + loadLog().length + " oppføringer)."); });
+  $("exportCsv").addEventListener("click", function () { downloadText("skjaeretolken-logg-" + stamp() + ".csv", buildCsv(), "text/csv;charset=utf-8"); exportStatus("Loggen er eksportert som CSV (" + loadLog().length + " oppføringer)."); });
+  $("copyLog").addEventListener("click", function () {
+    var text = buildCsv();
+    var ok = function () { exportStatus("Loggen er kopiert (" + loadLog().length + " oppføringer)."); };
+    var fallback = function () {
+      var ta = document.createElement("textarea");
+      ta.value = text; document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); ok(); } catch (err) { exportStatus("Kunne ikke kopiere. Bruk JSON eller CSV."); }
+      ta.remove();
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(ok, fallback);
+    else fallback();
+  });
+  function resetLearnAsk() {
+    $("resetModal").hidden = false;
+  }
+  $("resetLearn").addEventListener("click", resetLearnAsk);
+  $("resetNo").addEventListener("click", function () { $("resetModal").hidden = true; });
+  $("resetYes").addEventListener("click", function () {
+    try { localStorage.removeItem(LEARN_KEY); } catch (e) {}
+    $("resetModal").hidden = true;
+    updateLearnBadge();
+    renderLog();
+  });
+
+  // Koble v3 på resultatet etter v2 har vist det.
+  var prevFinish = finishPhrase;
+  finishPhrase = function () {
+    var before = state.lastClass;
+    prevFinish();
+    if (state.lastClass && state.lastClass !== before) renderResultV3(state.lastClass);
+  };
+
+  migrateLog();
+  renderLog();
+  renderDictV3();
+  updateTalkV3();
+  updateLearnBadge();
+
+  window.__skjaere.v3 = {
+    catalog: CATALOG,
+    sits: SITS,
+    rankCalls: rankCalls,
+    loadLearn: loadLearn,
+    exportJson: buildJson,
+    exportCsv: buildCsv,
+    talkMap: TALKMAP,
+    optionalAudio: OPTIONAL_AUDIO,
+    currentEntry: function () { return currentEntryId; },
+    ethics: function () { return { asked: ethicsAsked, cancelled: ethicsCancelled }; },
+    playback: function () { return { id: state.lastPlaybackId || null, source: state.lastPlaybackSource || "innebygd" }; }
+  };
 
   // initial spectrogram background
   sctx.fillStyle = "#05070b";
