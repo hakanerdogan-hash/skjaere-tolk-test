@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <link rel="icon" href="data:,">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="robots" content="noindex, nofollow">
+<meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#07090d">
 <meta name="color-scheme" content="dark">
 <title>Skjæretolken</title>
@@ -278,6 +278,62 @@
   .v4note { color: var(--muted); font-size: 13px; margin: 6px 0 0; }
   .v4logbird { color: #cfe0ff; font-size: 13px; margin-top: 4px; }
   .v4small { font-size: 13px; color: #b9c6da; }
+
+  /* ===== v5 ===== */
+  html, body { overflow-x: hidden; max-width: 100%; }
+  body { padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px)); }
+  .wrap { padding-left: max(10px, env(safe-area-inset-left, 0px)); padding-right: max(10px, env(safe-area-inset-right, 0px)); padding-top: env(safe-area-inset-top, 0px); }
+  .v5hide { display: none !important; }
+  #tabBar, #v4Nav { display: none !important; }
+  .v5nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px;
+    padding: 6px max(6px, env(safe-area-inset-right, 0px)) calc(6px + env(safe-area-inset-bottom, 0px)) max(6px, env(safe-area-inset-left, 0px));
+    background: #0d1117; border-top: 1px solid #2a3344; }
+  .v5nav button { min-height: 56px; min-width: 44px; font-size: 14px; padding: 4px 2px; border-radius: 12px; background: #161b22; color: #dbe4f0; border: 1px solid #2a3344; }
+  .v5nav button[aria-selected="true"] { background: #1d3b38; border-color: #3ee0c5; color: #3ee0c5; font-weight: 800; }
+  .v5box { background: #12161f; border: 1px solid #2a3344; border-radius: 16px; padding: 12px; margin-top: 10px; }
+  .v5box h2, .v5box h3 { margin-top: 0; }
+  .v5note { color: #b9c6da; font-size: 13px; margin: 6px 0; }
+  .v5modes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 8px; }
+  .v5modes button, .v5grid2 button, .v5menu button { min-height: 52px; font-size: 15px; padding: 6px 4px; }
+  .v5modes button[aria-pressed="true"] { background: #1d3b38; border-color: #3ee0c5; color: #3ee0c5; }
+  .v5grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .v5menu { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .v5demos { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .v5demos button { min-height: 52px; font-size: 14px; padding: 6px; text-align: left; }
+  .v5tag { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 700; background: #243044; color: #dbe4f0; margin: 2px 4px 2px 0; }
+  .v5tag.warn { background: #4a3410; color: #ffd27a; }
+  .v5tag.block { background: #4a1a1a; color: #ffb3b3; }
+  .v5tag.ok { background: #143d2c; color: #8ff0bf; }
+  .v5uncertain { color: #ffd27a; font-weight: 800; }
+  .v5corr { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 6px; }
+  .v5corr button { min-height: 48px; font-size: 13px; padding: 4px 6px; }
+  .v5details { margin-top: 8px; }
+  .v5details summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 700; }
+  .v5kv { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 8px; font-size: 14px; }
+  #v5Rec { position: sticky; top: 0; z-index: 30; background: #5a1414; color: #fff; padding: 8px 12px; border-radius: 12px; font-weight: 800; margin-bottom: 8px; display: flex; align-items: center; gap: 8px; }
+  #v5Rec i { width: 12px; height: 12px; border-radius: 50%; background: #ff4d4d; display: inline-block; animation: v5blink 1s infinite; }
+  @keyframes v5blink { 50% { opacity: .3; } }
+  #v5Cal { background: #3a2f10; color: #ffe2a0; padding: 10px 12px; border-radius: 12px; font-weight: 800; margin: 8px 0; }
+  .v5obs { border: 2px dashed #7aa2ff; }
+  .v5obsitem { border-top: 1px solid #2a3344; padding: 8px 0; }
+  .v5field { display: block; margin-top: 8px; }
+  .v5field span { display: block; font-size: 13px; color: #b9c6da; margin-bottom: 4px; }
+  .v5field input, .v5field select, .v5field textarea { width: 100%; min-height: 48px; font: inherit; font-size: 16px; color: #f3f6fb; background: #0d1117; border: 1px solid #34425c; border-radius: 12px; padding: 8px 10px; }
+  .v5field textarea { min-height: 64px; }
+  .v5filters { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .v5full { width: 100%; min-height: 52px; margin-top: 8px; }
+  .v5row { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
+  .v5row button { flex: 1 1 120px; min-height: 48px; }
+  .v5credit { font-size: 13px; color: #b9c6da; margin-top: 6px; border-left: 3px solid #7aa2ff; padding-left: 8px; }
+  .v5approx { font-size: 13px; color: #ffd27a; margin-top: 6px; }
+  body.v5silent .v5nonminimal { display: none !important; }
+  #v5SilentInfo { background: #14202e; }
+  .v5back { min-height: 48px; margin-bottom: 8px; }
+  @media (max-width: 370px) {
+    .v5nav button { font-size: 13px; }
+    .v5modes button { font-size: 13px; }
+  }
+  [hidden] { display: none !important; }
 </style>
 </head>
 <body>
@@ -285,7 +341,7 @@
   <header>
     <div>
       <h1>Skjæretolken</h1>
-      <p class="sub">Skjære og kråke · sanntid <span class="v3badge" id="versionBadge">v4</span></p>
+      <p class="sub">Skjære og kråke · sanntid <span class="v3badge" id="versionBadge">v5</span></p>
     </div>
     <div id="statusPill" class="pill">Klar</div>
   </header>
@@ -4161,6 +4217,1078 @@ const remap = [-1, 6063, 1702, 1709, 1707, 1713, 1701, 1703, 1708, 1711, 5314, 2
   renderLog();
   updateCalStatus();
   setPill();
+
+  // ================= v5 (26.12.2026) =================
+  (function () {
+  var VERSION_KEY = "skjaere_version";
+  var SETTINGS_KEY = "skjaere_tolk_settings_v5";
+  var WEIGHTS_KEY = "skjaere_tolk_weights_v5";
+  var OBS_KEY = "skjaere_tolk_obs_v5";
+  var PLAYS_KEY = "skjaere_tolk_plays_v5";
+  var LOG_KEY = "skjaere_tolk_v1";
+  var V5_KEYS_OLD = ["skjaere_tolk_v1", "skjaere_tolk_v1_cal", "skjaere_tolk_learning_v3", "skjaere_tolk_birds_v4", "skjaere_tolk_gifts_v4", "skjaere_tolk_v4"];
+  var COOLDOWN_MS = 30000, HOUR_MS = 3600000, MAX_PER_HOUR = 10, VOL_CAP = 0.7;
+  var MONTHS = ["januar", "februar", "mars", "april", "mai", "juni", "juli", "august", "september", "oktober", "november", "desember"];
+
+  function esc(s) { return escapeHtml(s == null ? "" : s); }
+  function warnStore(msg) { var e = $("err"); if (e) { e.textContent = msg; e.style.display = "block"; } }
+  function lsGet(key) { try { return localStorage.getItem(key); } catch (e) { warnStore("Kunne ikke lese lagrede data på denne enheten."); return null; } }
+  function lsSet(key, val) {
+    try { localStorage.setItem(key, val); return true; }
+    catch (e) { warnStore("Kunne ikke lagre. Lagringen på enheten er full eller blokkert. Eksporter loggen for å ta vare på den."); return false; }
+  }
+  function lsJson(key, fallback) {
+    var raw = lsGet(key);
+    if (raw == null || raw === "") return fallback;
+    try { var d = JSON.parse(raw); return d == null ? fallback : d; }
+    catch (e) { warnStore("Lagrede data (" + key + ") var skadet og kunne ikke leses. Appen bruker standardverdier; de gamle dataene er ikke slettet."); return fallback; }
+  }
+
+  // ---------- Katalog v5: 10 lyder, 5 situasjoner x 2 arter ----------
+  var V5CAT = {
+    s_alarm:     { sid: "skjaere_alarm",     hz: [2500, 2900], dur: [0.8, 1.3], visshet: "middels", sikkerhet: "blokkert i hekketid" },
+    s_social:    { sid: "skjaere_kontakt",   hz: [1200, 3400], dur: [0.4, 0.9], visshet: "middels", sikkerhet: "trygg" },
+    s_food:      { sid: "skjaere_mat",       hz: [2800, 3300], dur: [0.7, 1.2], visshet: "lav",     sikkerhet: "forsiktig" },
+    s_territory: { sid: "skjaere_territorie", hz: [3600, 4000], dur: [1.6, 2.6], visshet: "lav",    sikkerhet: "blokkert i hekketid" },
+    s_flight:    { sid: "skjaere_flukt",     hz: [2500, 3100], dur: [1.5, 3.0], visshet: "middels", sikkerhet: "blokkert i hekketid" },
+    c_contact:   { sid: "kraake_kontakt",    hz: [1000, 1200], dur: [0.7, 1.2], visshet: "middels", sikkerhet: "trygg" },
+    c_three:     { sid: "kraake_varsel",     hz: [1000, 1200], dur: [1.2, 1.7], visshet: "middels", sikkerhet: "blokkert i hekketid" },
+    c_mob:       { sid: "kraake_mobbing",    hz: [1000, 1200], dur: [2.2, 3.2], visshet: "lav",     sikkerhet: "blokkert i hekketid" },
+    c_food:      { sid: "kraake_mat",        hz: [1000, 1200], dur: [1.3, 2.0], visshet: "lav",     sikkerhet: "forsiktig" },
+    c_soft:      { sid: "kraake_rolig",      hz: [900, 1100],  dur: [0.6, 1.0], visshet: "lav",     sikkerhet: "trygg" }
+  };
+  var DEMO10 = [
+    ["s_alarm", "alarm"], ["s_social", "chatter"], ["s_food", "begging"], ["s_territory", "territory"], ["s_flight", "flight"],
+    ["c_contact", "crow"], ["c_three", "crow3"], ["c_mob", "crowmob"], ["c_food", "crowfood"], ["c_soft", "crowsoft"]
+  ];
+  function risky(id) { var m = V5CAT[id]; return !!(m && m.sikkerhet === "blokkert i hekketid"); }
+  function catName(id) { var c = catalogById(id); return c ? c.spName + " – " + c.short : (id || "ukjent"); }
+  function hzTxt(a) { return (a[0] / 1000).toFixed(1).replace(".", ",") + "–" + (a[1] / 1000).toFixed(1).replace(".", ",") + " kHz"; }
+  function durTxt(a) { return String(a[0]).replace(".", ",") + "–" + String(a[1]).replace(".", ",") + " sek"; }
+
+  // ---------- Innstillinger ----------
+  function loadSettings() {
+    var d = lsJson(SETTINGS_KEY, {});
+    if (!d || typeof d !== "object" || Array.isArray(d)) d = {};
+    var s = parseInt(d.hekketidStartMonth, 10), e = parseInt(d.hekketidEndMonth, 10);
+    d.hekketidStartMonth = s >= 1 && s <= 12 ? s : 3;
+    d.hekketidEndMonth = e >= 1 && e <= 12 ? e : 7;
+    d.dialektKart = d.dialektKart === true;
+    return d;
+  }
+  function saveSettings(d) { return lsSet(SETTINGS_KEY, JSON.stringify(d)); }
+  function monthInRange(m, s, e) { return s <= e ? (m >= s && m <= e) : (m >= s || m <= e); }
+  function isHekkeV5() {
+    var st = loadSettings();
+    if (monthInRange(new Date().getMonth() + 1, st.hekketidStartMonth, st.hekketidEndMonth)) return true;
+    try { if (loadV4().seasonPreview === "hekketid") return true; } catch (e) {}
+    return false;
+  }
+
+  // ---------- Korreksjonsvekter ----------
+  function loadWeights() {
+    var d = lsJson(WEIGHTS_KEY, {});
+    var out = {};
+    if (d && typeof d === "object" && !Array.isArray(d)) CATALOG.forEach(function (c) {
+      var v = Number(d[c.id]); if (isFinite(v) && v !== 0) out[c.id] = Math.max(-15, Math.min(15, v));
+    });
+    return out;
+  }
+  function saveWeights(w) { return lsSet(WEIGHTS_KEY, JSON.stringify(w)); }
+  function bumpWeight(w, id, delta) { if (!V5CAT[id]) return; w[id] = Math.max(-15, Math.min(15, (Number(w[id]) || 0) + delta)); if (w[id] === 0) delete w[id]; }
+
+  // ---------- Migrering ----------
+  function speciesCode(it) {
+    var c = it.catalog ? catalogById(it.catalog) : null;
+    if (c) return c.sp;
+    return /Kråke|krake/i.test(String(it.species || "")) ? "krake" : (/Skjære|skjaere/i.test(String(it.species || "")) ? "skjaere" : "ukjent");
+  }
+  function normalizeLogEntry(it, i) {
+    if (!it || typeof it !== "object") return false;
+    var ch = false;
+    var v3 = it.v3 || {};
+    var f = it.feat || {};
+    if (!it.id) { it.id = "g" + (it.t || 0) + "-" + i; ch = true; }
+    if (it.ts == null) { it.ts = it.t || null; ch = true; }
+    if (it.callId == null) { it.callId = v3.top || it.catalog || null; ch = true; }
+    if (it.confidence == null) { it.confidence = 0; ch = true; }
+    if (it.secondCallId === undefined) { it.secondCallId = v3.second || null; ch = true; }
+    if (it.secondConfidence === undefined) { it.secondConfidence = v3.secondConf != null ? v3.secondConf : null; ch = true; }
+    if (it.correctedCallId === undefined) { it.correctedCallId = v3.correctedTo || null; ch = true; }
+    if (it.source !== "lytt" && it.source !== "demo" && it.source !== "stille") { it.source = "lytt"; ch = true; }
+    if (!it.features || typeof it.features !== "object") {
+      it.features = { freqHz: Math.round(Number(f.peakHz) || 0), durationSec: Math.round((Number(f.duration) || 0) / 10) / 100, pulses: Number(f.n) || 0 };
+      ch = true;
+    }
+    if (it.speciesCode == null) { it.speciesCode = speciesCode(it); ch = true; }
+    return ch;
+  }
+  function migrateData() {
+    var report = { from: null, to: 5, logNormalized: 0, keysKept: [] };
+    var ver = lsGet(VERSION_KEY);
+    report.from = ver == null ? null : ver;
+    V5_KEYS_OLD.forEach(function (k) { if (lsGet(k) != null) report.keysKept.push(k); });
+    // Logg: legg til v5-felter, behold alle gamle felter.
+    var rawLog = lsGet(LOG_KEY);
+    if (rawLog != null) {
+      try {
+        var items = JSON.parse(rawLog);
+        if (Array.isArray(items)) {
+          var changed = false;
+          items.forEach(function (it, i) { if (normalizeLogEntry(it, i)) { changed = true; report.logNormalized++; } });
+          if (changed) lsSet(LOG_KEY, JSON.stringify(items));
+        }
+      } catch (e) { warnStore("Loggen kunne ikke leses (skadet data). Den er ikke slettet."); }
+    }
+    // Innstillinger: hent dialekt-samtykke fra v4 hvis v5-innstilling mangler.
+    if (lsGet(SETTINGS_KEY) == null) {
+      var st = { hekketidStartMonth: 3, hekketidEndMonth: 7, dialektKart: false };
+      var v4 = lsJson("skjaere_tolk_v4", null);
+      if (v4 && v4.consent === true) st.dialektKart = true;
+      saveSettings(st);
+    } else {
+      saveSettings(loadSettings());
+    }
+    if (lsGet(WEIGHTS_KEY) == null) {
+      // Oversett v3-rettinger til enkle vekter per rop (maks ±15).
+      var learn = lsJson("skjaere_tolk_learning_v3", null);
+      var w = {};
+      if (learn && learn.pairs && typeof learn.pairs === "object") {
+        Object.keys(learn.pairs).forEach(function (k) {
+          var parts = k.split(">"), n = Number(learn.pairs[k]) || 0;
+          if (parts.length === 2 && n > 0) { bumpWeight(w, parts[1], 5 * n); bumpWeight(w, parts[0], -3 * n); }
+        });
+      }
+      saveWeights(w);
+    }
+    lsSet(VERSION_KEY, "5");
+    return report;
+  }
+  var migrationReport = migrateData();
+
+  // ---------- IndexedDB for importert lyd ----------
+  var DB_NAME = "skjaere_tolk_audio_v5", audioCache = [];
+  function openDb() {
+    return new Promise(function (resolve, reject) {
+      if (!window.indexedDB) { reject(new Error("IndexedDB støttes ikke i denne nettleseren.")); return; }
+      var req;
+      try { req = indexedDB.open(DB_NAME, 1); } catch (e) { reject(e); return; }
+      req.onupgradeneeded = function () { var db = req.result; if (!db.objectStoreNames.contains("clips")) db.createObjectStore("clips", { keyPath: "id" }); };
+      req.onsuccess = function () { resolve(req.result); };
+      req.onerror = function () { reject(req.error || new Error("Kunne ikke åpne lydlageret.")); };
+    });
+  }
+  function idbAll() {
+    return openDb().then(function (db) {
+      return new Promise(function (resolve, reject) {
+        var tx = db.transaction("clips", "readonly");
+        var rq = tx.objectStore("clips").getAll();
+        rq.onsuccess = function () { resolve(rq.result || []); };
+        rq.onerror = function () { reject(rq.error); };
+      });
+    });
+  }
+  function idbPut(rec) {
+    return openDb().then(function (db) {
+      return new Promise(function (resolve, reject) {
+        var tx = db.transaction("clips", "readwrite");
+        tx.objectStore("clips").put(rec);
+        tx.oncomplete = function () { resolve(true); };
+        tx.onerror = function () { reject(tx.error); };
+        tx.onabort = function () { reject(tx.error || new Error("abort")); };
+      });
+    });
+  }
+  function idbDelete(id) {
+    return openDb().then(function (db) {
+      return new Promise(function (resolve, reject) {
+        var tx = db.transaction("clips", "readwrite");
+        tx.objectStore("clips").delete(id);
+        tx.oncomplete = function () { resolve(true); };
+        tx.onerror = function () { reject(tx.error); };
+      });
+    });
+  }
+  function storageMsg(e) {
+    var n = e && e.name ? e.name : "";
+    if (n === "QuotaExceededError") return "Ikke nok lagringsplass på enheten for dette lydopptaket. Slett noen importerte lyder og prøv igjen.";
+    return "Kunne ikke lagre lyden i lydlageret (IndexedDB). " + (e && e.message ? e.message : "");
+  }
+  function refreshAudio() {
+    return idbAll().then(function (list) { audioCache = list; renderImportList(); renderDictCredits(); })
+      .catch(function (e) { var s = $("v5ImportStatus"); if (s) s.textContent = "Lydlageret kunne ikke leses. " + (e && e.message ? e.message : ""); });
+  }
+  function clipFor(callId) { for (var i = 0; i < audioCache.length; i++) if (audioCache[i].callId === callId) return audioCache[i]; return null; }
+
+  // ---------- Avspilling: sperrer, nedkjøling, bekreftelse ----------
+  function loadPlays() { var a = lsJson(PLAYS_KEY, []); return Array.isArray(a) ? a.filter(function (t) { return typeof t === "number"; }) : []; }
+  function playGate() {
+    var now = Date.now();
+    var plays = loadPlays().filter(function (t) { return now - t < HOUR_MS; });
+    var last = plays.length ? Math.max.apply(null, plays) : 0;
+    var cool = last ? Math.max(0, COOLDOWN_MS - (now - last)) : 0;
+    if (plays.length >= MAX_PER_HOUR) {
+      var oldest = Math.min.apply(null, plays);
+      return { ok: false, waitMs: Math.max(cool, oldest + HOUR_MS - now), reason: "time" , count: plays.length };
+    }
+    if (cool > 0) return { ok: false, waitMs: cool, reason: "cooldown", count: plays.length };
+    return { ok: true, waitMs: 0, count: plays.length };
+  }
+  function recordPlay() { var now = Date.now(); var plays = loadPlays().filter(function (t) { return now - t < HOUR_MS; }); plays.push(now); lsSet(PLAYS_KEY, JSON.stringify(plays)); updateCooldownUi(); }
+  function updateCooldownUi() {
+    var g = playGate();
+    var txt = g.ok ? "Klar til å spille av. Avspillinger siste time: " + g.count + " av " + MAX_PER_HOUR + "."
+      : (g.reason === "time" ? "Maks " + MAX_PER_HOUR + " avspillinger per time er nådd. Vent " + Math.ceil(g.waitMs / 1000) + " sek."
+        : "Pause mellom avspillinger: vent " + Math.ceil(g.waitMs / 1000) + " sek. Avspillinger siste time: " + g.count + " av " + MAX_PER_HOUR + ".");
+    ["v5Cooldown", "v5CooldownTalk", "v5CooldownDict"].forEach(function (id) { var el = $(id); if (el) el.textContent = txt; });
+    var hb = isHekkeV5();
+    document.querySelectorAll("[data-v5hekkeinfo]").forEach(function (el) { el.hidden = !hb; });
+  }
+  setInterval(updateCooldownUi, 1000);
+
+  var v5Resolve = null;
+  function askV5(title, text, goLabel) {
+    return new Promise(function (resolve) {
+      $("v5ModalTitle").textContent = title;
+      $("v5ModalText").textContent = text;
+      $("v5ModalGo").textContent = goLabel || "Spill av likevel";
+      $("v5Modal").hidden = false;
+      v5Resolve = resolve;
+      $("v5ModalCancel").focus();
+    });
+  }
+  function closeV5(ans) { $("v5Modal").hidden = true; var r = v5Resolve; v5Resolve = null; if (r) r(ans); }
+
+  function setStatus(msg) { var t = $("talkStatus"); if (t) t.textContent = msg; ["v5PlayNote", "v5DictNote"].forEach(function (id) { if ($(id)) $(id).textContent = msg; }); }
+
+  function capVolume() {
+    var v = $("talkVol");
+    if (!v) return 0.5;
+    v.max = "70";
+    if (Number(v.value) > 70) { v.value = "70"; }
+    var tx = $("talkVolText"); if (tx) tx.textContent = v.value + " %";
+    return Math.min(VOL_CAP, Math.max(0, Number(v.value) / 100));
+  }
+
+  var v5AudioEl = null;
+  async function playImported(clip) {
+    await ensureContext();
+    if (v5AudioEl) { try { v5AudioEl.pause(); } catch (e) {} }
+    stopSynthSafe();
+    var url = URL.createObjectURL(clip.blob);
+    var a = new Audio(url);
+    a.volume = capVolume();
+    v5AudioEl = a;
+    state.isPlayingBack = true;
+    state.playbackHoldUntil = 0;
+    state.pulses = []; state.inPulse = false; state.phraseOpen = false;
+    var done = false;
+    var fin = function () {
+      if (done) return; done = true;
+      state.isPlayingBack = false;
+      state.playbackHoldUntil = performance.now() + 800;
+      URL.revokeObjectURL(url);
+      setStatus("Ferdig. Mikrofonen lytter igjen.");
+    };
+    a.onended = fin; a.onerror = fin;
+    try { await a.play(); } catch (e) { fin(); setStatus("Kunne ikke spille av det importerte opptaket."); return; }
+    setTimeout(fin, 30000);
+  }
+  function stopSynthSafe() { try { if (state.talkAudio) state.talkAudio.pause(); } catch (e) {} }
+
+  var bypass = false;
+  function targetOf(el) {
+    if (!el || !el.closest) return null;
+    var t = el.closest("[data-dictplay], [data-syn], [data-talk], #bigPlay, [data-v5clip]");
+    if (!t) return null;
+    if (t.id === "bigPlay") return { el: t, id: TALKMAP[talkSp][talkMsg], kind: "catalog" };
+    var dp = t.getAttribute("data-dictplay") || t.getAttribute("data-syn");
+    if (dp) return { el: t, id: dp, kind: "catalog" };
+    var tk = t.getAttribute("data-talk");
+    if (tk) return { el: t, id: tk === "varsel" ? "s_alarm" : null, kind: "real", talk: tk };
+    var vc = t.getAttribute("data-v5clip");
+    if (vc) return { el: t, clipId: vc, kind: "clip" };
+    return null;
+  }
+  async function guardPlayback(tg, ev) {
+    var id = tg.id;
+    if (tg.kind === "clip") { var cc = audioCache.filter(function (x) { return x.id === tg.clipId; })[0]; id = cc ? cc.callId : null; tg.clip = cc; }
+    var isRisky = tg.kind === "real" ? tg.talk === "varsel" : risky(id);
+    if (isRisky && isHekkeV5()) {
+      setStatus("Blokkert: alarm- og skjellerop kan ikke spilles av i hekketiden. Fuglene skal få fred ved reiret.");
+      return;
+    }
+    var g = playGate();
+    if (!g.ok) {
+      setStatus(g.reason === "time" ? "Vent litt: maks " + MAX_PER_HOUR + " avspillinger per time. Prøv igjen om " + Math.ceil(g.waitMs / 1000) + " sek."
+        : "Vent " + Math.ceil(g.waitMs / 1000) + " sek før neste avspilling (minst 30 sek mellom hver).");
+      updateCooldownUi();
+      return;
+    }
+    if (isRisky) {
+      var ok = await askV5("Alarm- eller skjellerop", "«" + (tg.kind === "real" ? "Varselrop" : catName(id)) + "» er et alarm- eller skjellerop. Slike rop kan skremme eller stresse fuglene, og kan trekke til seg flere fugler. Ikke provoser, lokk eller stress fuglene. Vil du spille det av likevel, på lavt volum og på god avstand?", "Spill av likevel");
+      if (!ok) { setStatus("Avspilling avbrutt. Fuglene får være i fred."); return; }
+      var g2 = playGate();
+      if (!g2.ok || (isHekkeV5())) { setStatus("Avspilling stoppet: sperre eller pause gjelder nå."); return; }
+    }
+    recordPlay();
+    lastV5Source = null;
+    if (tg.kind === "clip") { if (tg.clip) { lastV5Source = "import"; await playImported(tg.clip); showSourceNote(id, true); } return; }
+    var imp = tg.kind === "catalog" && id ? clipFor(id) : null;
+    if (imp) { lastV5Source = "import"; await playImported(imp); showSourceNote(id, true); return; }
+    bypass = true;
+    try { tg.el.setAttribute("data-v5pass", "1"); tg.el.click(); } finally { bypass = false; tg.el.removeAttribute("data-v5pass"); }
+    // Brukeren har allerede bekreftet i v5-dialogen: lukk v3-vakten uten ny dialog.
+    if (isRisky && !$("ethicsModal").hidden) $("ethicsGo").click();
+    lastV5Source = tg.kind === "real" ? "ekte" : "syntetisk";
+    showSourceNote(id, false, tg.kind === "real");
+  }
+  var lastV5Source = null;
+  function showSourceNote(id, imported, real) {
+    var txt = imported ? "Kilde: importert opptak (" + ((clipFor(id) || {}).recordist || "ukjent opptaker") + ")."
+      : real ? "Kilde: ekte opptak fra Xeno-canto (se lydkilder)."
+      : "Kilde: syntetisk lyd laget i telefonen – en tilnærming, ikke et ekte fugleopptak.";
+    ["v5SourceNote", "v5DictSource", "talkFeedback"].forEach(function (k) { var el = $(k); if (el && k !== "talkFeedback") el.textContent = txt; });
+    var tf = $("talkFeedback"); if (tf && !imported && !real && tf.textContent) tf.textContent = tf.textContent.replace(/\(innebygd lyd\)/, "(syntetisk tilnærming, ikke ekte opptak)");
+  }
+  window.addEventListener("click", function (e) {
+    if (bypass) return;
+    var tg = targetOf(e.target);
+    if (!tg) return;
+    e.stopImmediatePropagation();
+    e.preventDefault();
+    capVolume();
+    guardPlayback(tg, e).catch(function (err) { setStatus("Avspilling feilet. " + (err && err.message ? err.message : "")); });
+  }, true);
+  document.addEventListener("input", function (e) { if (e.target && e.target.id === "talkVol") capVolume(); }, true);
+
+  // ---------- Resultat v5 ----------
+  var lastV5 = null;
+  var demoPending = 0, silentMode = false, calibrating = false;
+  function cap90(x) { x = Math.round(Number(x) || 0); return Math.max(1, Math.min(90, x)); }
+  function computeV5(result) {
+    if (!result) return null;
+    if (result.key === "noise" || !result.catalog) return { unknown: true, feat: result.feat || null };
+    var rank = window.__skjaere.v3.rankCalls(result);
+    if (!rank) return { unknown: true, feat: result.feat || null };
+    var w = loadWeights();
+    var rows = [
+      { id: rank.top, base: rank.topConf },
+      { id: rank.second, base: rank.secondConf }
+    ];
+    // Vurder også øvrige rop ved hjelp av rangering: bruk v3-rangering for topp 2, og legg til vekt.
+    rows.forEach(function (r) { r.w = Number(w[r.id]) || 0; r.score = r.base + r.w; });
+    // Hvis en annen lyd har fått stor positiv vekt, kan den bli nest beste.
+    var all = CATALOG.map(function (c) {
+      var known = rows.filter(function (r) { return r.id === c.id; })[0];
+      if (known) return known;
+      return { id: c.id, base: Math.max(1, rank.secondConf - 8), w: Number(w[c.id]) || 0, score: Math.max(1, rank.secondConf - 8) + (Number(w[c.id]) || 0) };
+    });
+    all.sort(function (a, b) { return b.score - a.score; });
+    var top = all[0], sec = all[1];
+    var topC = cap90(top.score), secC = Math.min(cap90(sec.score), topC);
+    var f = result.feat || {};
+    var weak = (typeof f.snr === "number" && f.snr > 0 && f.snr < 8) || (typeof f.db === "number" && f.db < -45);
+    var close = Math.abs(top.score - sec.score) < 10;
+    return { unknown: false, top: top.id, topConf: topC, topBase: top.base, topW: top.w, second: sec.id, secondConf: secC, secondW: sec.w,
+      uncertain: weak || close, weak: weak, close: close, feat: f, learned: rank.learned };
+  }
+  function reasonFor(v, id) {
+    var c = catalogById(id), m = V5CAT[id], f = v.feat || {};
+    if (!c || !m) return "";
+    var hz = Math.round(f.peakHz || 0);
+    var inHz = hz >= m.hz[0] - 400 && hz <= m.hz[1] + 400;
+    return "Målt " + hz + " Hz og " + (f.n || 0) + " pulser; " + (inHz ? "passer" : "passer delvis") + " med " + hzTxt(m.hz) + " for " + c.short.toLowerCase() + ".";
+  }
+  function featView(f) {
+    f = f || {};
+    return { freqHz: Math.round(Number(f.peakHz) || 0), durationSec: Math.round((Number(f.duration) || 0) / 10) / 100, pulses: Number(f.n) || 0 };
+  }
+  function corrButtons(v) {
+    return "<div class='label' style='margin-top:8px'>Rett med ett trykk (justerer senere gjetninger, maks ±15 poeng)</div><div class='v5corr'>" +
+      CATALOG.map(function (c) { return "<button type='button' data-v5corr='" + c.id + "'>" + esc(c.spName + ": " + c.short) + "</button>"; }).join("") +
+      "<button type='button' data-v5corr='ukjent'>Ukjent lyd / ikke fugl</button></div>" +
+      "<button type='button' class='ghost v5full' id='v5ResetWeights'>Nullstill rettinger (vekter)</button><p class='savednote' id='v5CorrNote'></p>";
+  }
+  function renderV5Result(result, source) {
+    var box = $("v5Result");
+    if (!box) return;
+    var v = computeV5(result);
+    lastV5 = v && !v.unknown ? v : null;
+    if (!v) { box.hidden = true; return; }
+    box.hidden = false;
+    var fv = featView(v.feat);
+    var srcLabel = source === "demo" ? "<span class='v5tag warn'>Demo – simulert lyd</span>" : (source === "stille" ? "<span class='v5tag'>Stille lytting</span>" : "<span class='v5tag'>Lytt</span>");
+    var details = "<details class='v5details' id='v5Details'><summary>Detaljer</summary><div class='v5kv' id='v5DetailsBody'>" +
+      "<span>freqHz</span><b>" + fv.freqHz + " Hz</b><span>durationSec</span><b>" + String(fv.durationSec).replace(".", ",") + " s</b><span>pulses</span><b>" + fv.pulses + "</b>" +
+      "<span>pulser/sek</span><b>" + (v.feat && v.feat.rate ? nb1(v.feat.rate) : "–") + "</b></div>" +
+      "<p class='v5note'>Dette er målingene appen sammenlignet med lydkatalogen.</p></details>";
+    if (v.unknown) {
+      box.innerHTML = srcLabel + "<h3 id='v5Top'>Ukjent lyd</h3><p class='v5note'>Lyden passer ikke godt nok med noen av de 10 ropene til skjære og kråke. Ingen gjetning tvinges fram.</p>" + details;
+      capDisplayed();
+      return;
+    }
+    var top = catalogById(v.top), sec = catalogById(v.second);
+    box.innerHTML = srcLabel +
+      (v.uncertain ? "<p class='v5uncertain' id='v5Uncertain'>Usikker" + (v.weak ? " – svakt signal" : "") + (v.close ? " – de to beste treffene er nesten like" : "") + "</p>" : "") +
+      "<h3 id='v5Top'>Beste treff: " + esc(top.spName + " – " + top.short) + " · <span id='v5TopConf'>" + v.topConf + " %</span></h3>" +
+      "<p class='v5note'>" + esc(reasonFor(v, v.top)) + "</p>" +
+      "<p id='v5Second'>Nest beste treff: <b>" + esc(sec.spName + " – " + sec.short) + "</b> · <span id='v5SecondConf'>" + v.secondConf + " %</span><br><span class='v5note'>" + esc(reasonFor(v, v.second)) + "</span></p>" +
+      (v.topW || v.secondW ? "<p class='v5note'>Justert etter dine rettinger: " + esc(catName(v.top)) + " " + (v.topW > 0 ? "+" : "") + v.topW + ", " + esc(catName(v.second)) + " " + (v.secondW > 0 ? "+" : "") + v.secondW + " poeng.</p>" : "") +
+      "<p class='v5note'>Sikkerheten vises aldri over 90 %. Tolkningen er et sannsynlig forslag, ikke en sikker oversettelse.</p>" +
+      details + corrButtons(v);
+    capDisplayed();
+  }
+  function capDisplayed() {
+    // Ingen synlig sikkerhet over 90 % (v1–v4 kunne vise opptil 94 %).
+    var root = document.querySelector(".wrap");
+    if (!root) return;
+    var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null);
+    var n;
+    while ((n = walker.nextNode())) {
+      if (/\b(9[1-9]|100)(\s|\u00a0)*%/.test(n.nodeValue) && /%/.test(n.nodeValue)) {
+        n.nodeValue = n.nodeValue.replace(/\b(9[1-9]|100)(\s|\u00a0)*%/g, "90 %");
+      }
+    }
+    var fill = $("confFill");
+    if (fill && parseFloat(fill.style.width) > 90) fill.style.width = "90%";
+  }
+
+  function tagNewestLog(source) {
+    var items = loadLog();
+    if (!items.length) return;
+    var it = items[0];
+    if (!it || !it.t || Date.now() - it.t > 15000) return;
+    normalizeLogEntry(it, 0);
+    it.source = source;
+    if (lastV5) {
+      it.callId = lastV5.top; it.secondCallId = lastV5.second;
+      it.v5conf = lastV5.topConf; it.v5secondConf = lastV5.secondConf;
+    }
+    it.features = featView(it.feat);
+    it.speciesCode = speciesCode(it);
+    saveLog(items);
+  }
+
+  // Koble på etter v4.
+  var prevFinishV5 = finishPhrase;
+  finishPhrase = function () {
+    var before = state.lastClass;
+    var beforeLen = loadLog().length;
+    prevFinishV5();
+    if (calibrating) {
+      // Under kalibrering logges ingenting.
+      var items = loadLog();
+      if (items.length > beforeLen) { saveLog(items.slice(items.length - beforeLen)); renderLog(); }
+      return;
+    }
+    if (state.lastClass && state.lastClass !== before) {
+      var src = demoPending && Date.now() - demoPending < 20000 ? "demo" : (state.watch ? "stille" : "lytt");
+      demoPending = 0;
+      renderV5Result(state.lastClass, src);
+      tagNewestLog(src);
+      if (silentMode) addSilentLine(src);
+      renderLog();
+    }
+  };
+
+  // ---------- Stille lytting ----------
+  function addSilentLine() {
+    var ul = $("v5SilentList");
+    if (!ul || !lastV5) return;
+    var li = document.createElement("li");
+    li.textContent = new Date().toLocaleTimeString("nb-NO", { hour: "2-digit", minute: "2-digit", second: "2-digit" }) + " · " + catName(lastV5.top) + " · " + lastV5.topConf + " %" + (lastV5.uncertain ? " · Usikker" : "");
+    ul.insertBefore(li, ul.firstChild);
+    while (ul.children.length > 30) ul.removeChild(ul.lastChild);
+  }
+
+  // ---------- Navigasjon (bunnmeny med 5 valg) ----------
+  var view = "lytt", merSub = null;
+  var tabCard = $("tabBar") ? $("tabBar").closest("section") : null;
+  var demoCard = document.querySelector("[data-test]") ? document.querySelector("[data-test]").closest("section") : null;
+  var specCard = $("spec") ? $("spec").closest("section") : null;
+  var resultCard = document.querySelector("section.result");
+  function setHidden(el, h) { if (el) el.classList.toggle("v5hide", !!h); }
+  function applyView() {
+    var lytt = view === "lytt";
+    setHidden($("v4SeasonCard"), !(view === "mer" && merSub === "sesong"));
+    setHidden($("ethicsCard"), !(view === "mer" && merSub === "sesong"));
+    setHidden(resultCard, !lytt);
+    setHidden(specCard, !lytt);
+    setHidden($("listenBtn"), !lytt);
+    setHidden($("watchBtn"), !lytt);
+    setHidden($("watchPanel"), !lytt);
+    setHidden($("v5ListenTools"), !lytt);
+    setHidden($("v4FlockCard"), !(view === "mer" && merSub === "flokk"));
+    setHidden(demoCard, !lytt);
+    var merPanelView = view === "mer" && merSub && merSub !== "meny";
+    var showTabCard = view === "snakk" || view === "ordbok" || view === "logg" || (merPanelView && ["fugler", "dialekt", "gaver", "dagbok"].indexOf(merSub) >= 0);
+    setHidden(tabCard, !showTabCard);
+    setHidden($("v4ConsentCard"), !(view === "mer" && merSub === "dialekt"));
+    if (view === "snakk") { v4Select(null); selectTab("talk"); }
+    else if (view === "ordbok") { v4Select(null); selectTab("dict"); renderDictCredits(); }
+    else if (view === "logg") { v4Select(null); selectTab("log"); renderLog(); }
+    else if (view === "mer" && merSub === "dagbok") { v4Select(null); selectTab("diary"); }
+    else if (view === "mer" && ["fugler", "dialekt", "gaver"].indexOf(merSub) >= 0) { v4Select({ fugler: "birds", dialekt: "dialect", gaver: "gifts" }[merSub]); }
+    ["v5MerMenu", "v5ObsPanel", "v5ImportPanel", "v5SettingsPanel"].forEach(function (id) { setHidden($(id), true); });
+    if (view === "mer") {
+      if (!merSub || merSub === "meny") setHidden($("v5MerMenu"), false);
+      if (merSub === "obs") { setHidden($("v5ObsPanel"), false); renderObs(); }
+      if (merSub === "import") { setHidden($("v5ImportPanel"), false); renderImportList(); }
+      if (merSub === "innstillinger") { setHidden($("v5SettingsPanel"), false); renderSettings(); }
+      if (merSub === "sesong") renderSeason();
+    }
+    setHidden($("v5Back"), !(view === "mer" && merSub && merSub !== "meny"));
+    document.querySelectorAll(".v5nav button").forEach(function (b) { b.setAttribute("aria-selected", b.getAttribute("data-v5nav") === view ? "true" : "false"); });
+    applyDialectGate();
+    window.scrollTo(0, 0);
+  }
+  function stopMicIfOn() {
+    var st = window.__skjaere.getState();
+    if (st.listening || st.watch) {
+      if (st.watch) $("watchBtn").click(); else $("listenBtn").click();
+    }
+  }
+  function goView(v, sub) {
+    if (v !== "lytt") stopMicIfOn();
+    view = v; merSub = v === "mer" ? (sub || "meny") : null;
+    applyView();
+  }
+
+  function applyDialectGate() {
+    var on = loadSettings().dialektKart;
+    var p = $("v4PanelDialect");
+    if (!p) return;
+    Array.prototype.forEach.call(p.children, function (ch) { if (ch.id !== "v5DialektGate") ch.classList.toggle("v5hide", !on); });
+    var g = $("v5DialektGate"); if (g) g.hidden = on;
+  }
+
+  // ---------- Logg v5: filter, slett, eksport ----------
+  var logFilter = { sp: "alle", sit: "alle", date: "" };
+  function entrySit(it) { var c = catalogById(it.correctedCallId || it.callId || it.catalog); return c ? c.sit : ""; }
+  function entryDate(it) { var d = new Date(it.ts || it.t); if (isNaN(d.getTime())) return ""; return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
+  function logMatches(it) {
+    if (logFilter.sp !== "alle" && speciesCode(it) !== logFilter.sp) return false;
+    if (logFilter.sit !== "alle" && entrySit(it) !== logFilter.sit) return false;
+    if (logFilter.date && entryDate(it) !== logFilter.date) return false;
+    return true;
+  }
+  function enhanceLogV5() {
+    var items = loadLog();
+    var nodes = $("logList").querySelectorAll(".logitem");
+    var shown = 0;
+    if (nodes.length === items.length) {
+      items.forEach(function (it, idx) {
+        var el = nodes[idx];
+        var ok = logMatches(it);
+        el.classList.toggle("v5hide", !ok);
+        if (ok) shown++;
+        if (!el.querySelector("[data-v5dellog]")) {
+          var b = document.createElement("button");
+          b.type = "button"; b.className = "ghost"; b.setAttribute("data-v5dellog", it.id || String(idx));
+          b.textContent = "Slett denne oppføringen";
+          el.appendChild(b);
+        }
+        var meta = el.querySelector(".v5logmeta");
+        if (!meta) { meta = document.createElement("div"); meta.className = "logmeta v5logmeta"; el.appendChild(meta); }
+        var srcTxt = { lytt: "Lytt", demo: "Demo (simulert)", stille: "Stille lytting" }[it.source] || "Lytt";
+        meta.textContent = "Kilde: " + srcTxt + (it.correctedCallId ? " · Rettet til: " + (it.correctedCallId === "ukjent" || it.correctedCallId === "stoy" ? "Ukjent lyd / ikke fugl" : catName(it.correctedCallId)) : "");
+      });
+    }
+    var s = $("v5LogFilterStatus");
+    if (s) s.textContent = items.length ? "Viser " + shown + " av " + items.length + " oppføringer." : "";
+  }
+  var prevRenderLogV5 = renderLog;
+  renderLog = function () { prevRenderLogV5(); enhanceLogV5(); capDisplayed(); birdWording(); };
+
+  function csvSafe(v) {
+    v = String(v == null ? "" : v);
+    if (/^[\s]*[=+\-@]/.test(v) || /^[\t\r]/.test(v)) v = "'" + v;
+    return /[;"\n\r]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v;
+  }
+  function v5Rows() {
+    return loadLog().map(function (it, i) {
+      normalizeLogEntry(it, i);
+      var c = catalogById(it.callId), s = catalogById(it.secondCallId);
+      return {
+        id: it.id, ts: it.ts, tid: fmtDateTime(it.ts || it.t),
+        species: it.speciesCode || speciesCode(it),
+        callId: it.callId || "", rop: c ? c.spName + " – " + c.short : (it.typeName || ""),
+        confidence: Math.min(90, Math.round(it.v5conf != null ? it.v5conf : (it.confidence || 0))),
+        secondCallId: it.secondCallId || "", nest_beste: s ? s.spName + " – " + s.short : "",
+        secondConfidence: it.v5secondConf != null ? it.v5secondConf : (it.secondConfidence == null ? "" : Math.min(90, it.secondConfidence)),
+        correctedCallId: it.correctedCallId || (it.v3 && it.v3.correctedTo) || "",
+        source: it.source || "lytt",
+        freqHz: it.features ? it.features.freqHz : 0, durationSec: it.features ? it.features.durationSec : 0, pulses: it.features ? it.features.pulses : 0,
+        sted: it.place || "", notat: it.note || ""
+      };
+    });
+  }
+  var V5HEAD = ["id", "ts", "tid", "species", "callId", "rop", "confidence", "secondCallId", "nest_beste", "secondConfidence", "correctedCallId", "source", "freqHz", "durationSec", "pulses", "sted", "notat"];
+  function v5Csv() { return "\ufeff" + [V5HEAD.join(";")].concat(v5Rows().map(function (r) { return V5HEAD.map(function (h) { return csvSafe(r[h]); }).join(";"); })).join("\r\n") + "\r\n"; }
+  function v5Json() {
+    var rows = v5Rows().map(function (r) {
+      return { id: r.id, ts: r.ts, species: r.species, callId: r.callId || null, confidence: r.confidence, secondCallId: r.secondCallId || null,
+        secondConfidence: r.secondConfidence === "" ? null : r.secondConfidence, correctedCallId: r.correctedCallId || null, source: r.source,
+        features: { freqHz: r.freqHz, durationSec: r.durationSec, pulses: r.pulses }, tid: r.tid, sted: r.sted, notat: r.notat };
+    });
+    return JSON.stringify({ app: "Skjæretolken", versjon: "v5", eksportert: fmtDateTime(Date.now()), antall: rows.length, logg: rows }, null, 2);
+  }
+  function replaceButton(id, fn) {
+    var b = $(id); if (!b) return null;
+    var nb = b.cloneNode(true); b.parentNode.replaceChild(nb, b); nb.addEventListener("click", fn); return nb;
+  }
+  replaceButton("exportCsv", function () { downloadText("skjaeretolken-logg-" + stamp() + ".csv", v5Csv(), "text/csv;charset=utf-8"); exportStatus("Loggen er eksportert som CSV (" + loadLog().length + " oppføringer), med vern mot formel-injeksjon."); });
+  replaceButton("exportJson", function () { downloadText("skjaeretolken-logg-" + stamp() + ".json", v5Json(), "application/json"); exportStatus("Loggen er eksportert som JSON (" + loadLog().length + " oppføringer)."); });
+  replaceButton("copyLog", function () {
+    var text = v5Csv();
+    var ok = function () { exportStatus("Loggen er kopiert (" + loadLog().length + " oppføringer)."); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(ok, function () { exportStatus("Kunne ikke kopiere. Bruk JSON eller CSV."); });
+    else exportStatus("Kunne ikke kopiere. Bruk JSON eller CSV.");
+  });
+
+  // ---------- Ordbok: kreditering og v5-info ----------
+  function renderDictCredits() {
+    document.querySelectorAll("#dictList article[data-dictitem]").forEach(function (a) {
+      var id = a.getAttribute("data-dictitem");
+      var m = V5CAT[id], c = catalogById(id);
+      if (!m || !c) return;
+      var old = a.querySelector(".v5dictinfo"); if (old) old.remove();
+      var d = document.createElement("div"); d.className = "v5dictinfo";
+      var clips = audioCache.filter(function (x) { return x.callId === id; });
+      var cls = m.sikkerhet === "trygg" ? "ok" : (m.sikkerhet === "forsiktig" ? "warn" : "block");
+      d.innerHTML = "<p class='v5note'><b>ID:</b> " + esc(m.sid) + " · <b>Frekvens:</b> " + esc(hzTxt(m.hz)) + " (" + m.hz[0] + "–" + m.hz[1] + " Hz) · <b>Varighet:</b> " + esc(durTxt(m.dur)) + "</p>" +
+        "<span class='v5tag'>Visshet: " + esc(m.visshet) + "</span><span class='v5tag " + cls + "'>Avspilling: " + esc(m.sikkerhet) + "</span>" +
+        (clips.length ? clips.map(function (x) {
+          return "<div class='v5credit'>Importert opptak: " + esc(x.fileName || "lydfil") + " · Opptaker: " + esc(x.recordist || "ikke oppgitt") + " · Lisens: " + esc(x.licence || "ikke oppgitt") +
+            (x.sourceUrl ? " · Kilde: " + (/^https?:\/\//i.test(x.sourceUrl) ? "<a href='" + esc(x.sourceUrl) + "' target='_blank' rel='noopener noreferrer'>" + esc(x.sourceUrl) + "</a>" : esc(x.sourceUrl)) : "") +
+            " <button type='button' data-v5clip='" + esc(x.id) + "'>▶ Spill importert opptak</button></div>";
+        }).join("") : "<p class='v5approx'>Ingen importert opptak. Avspilling bruker syntetisk lyd – en tilnærming, ikke et ekte opptak.</p>");
+      a.appendChild(d);
+    });
+  }
+
+  // ---------- Observasjoner ----------
+  function loadObs() { var d = lsJson(OBS_KEY, { items: [] }); if (!d || typeof d !== "object" || !Array.isArray(d.items)) d = { items: [] }; return d; }
+  function renderObs() {
+    var ul = $("v5ObsList"); if (!ul) return;
+    var items = loadObs().items.slice().sort(function (a, b) { return (b.ts || 0) - (a.ts || 0); });
+    ul.innerHTML = items.length ? items.map(function (o) {
+      var link = o.link && /^https?:\/\//i.test(o.link) ? "<a href='" + esc(o.link) + "' target='_blank' rel='noopener noreferrer'>" + esc(o.link) + "</a>" : esc(o.link || "");
+      return "<li class='v5obsitem' data-v5obs='" + esc(o.id) + "'><span class='v5tag warn'>Mine observasjoner, ikke verifisert</span><br><b>" + esc(o.species === "krake" ? "Kråke" : "Skjære") + "</b> · " + esc(o.sound ? catName(o.sound) : "lyd ikke valgt") +
+        "<div class='v5note'>" + esc(fmtDateTime(o.ts)) + (link ? " · " + link : "") + "</div>" +
+        (o.context ? "<div>Sammenheng: " + esc(o.context) + "</div>" : "") +
+        (o.next ? "<div>Hva skjedde etterpå: " + esc(o.next) + "</div>" : "") +
+        "<div class='v5note'>Egen sikkerhet: " + esc(o.confidence || "middels") + "</div>" +
+        "<button type='button' class='ghost' data-v5obsdel='" + esc(o.id) + "'>Slett observasjon</button></li>";
+    }).join("") : "<li class='v5note'>Ingen observasjoner ennå.</li>";
+  }
+
+  // ---------- Import ----------
+  function callSelectOptions() { return CATALOG.map(function (c) { return "<option value='" + c.id + "'>" + esc(c.spName + " – " + c.short) + "</option>"; }).join(""); }
+  function renderImportList() {
+    var box = $("v5ImportList"); if (!box) return;
+    box.innerHTML = audioCache.length ? audioCache.map(function (x) {
+      return "<div class='v5obsitem' data-v5imp='" + esc(x.id) + "'><b>" + esc(catName(x.callId)) + "</b> · " + esc(x.fileName || "") +
+        "<div class='v5note'>Opptaker: " + esc(x.recordist || "ikke oppgitt") + " · Lisens: " + esc(x.licence || "ikke oppgitt") + (x.sourceUrl ? " · " + esc(x.sourceUrl) : "") + " · " + Math.round((x.size || 0) / 1024) + " kB</div>" +
+        "<div class='v5row'><button type='button' data-v5clip='" + esc(x.id) + "'>▶ Spill av</button><button type='button' class='ghost' data-v5impdel='" + esc(x.id) + "'>Slett</button></div></div>";
+    }).join("") : "<p class='v5note'>Ingen importerte lyder ennå.</p>";
+  }
+
+  // ---------- Innstillinger ----------
+  function renderSettings() {
+    var st = loadSettings();
+    $("v5HekkeStart").value = String(st.hekketidStartMonth);
+    $("v5HekkeEnd").value = String(st.hekketidEndMonth);
+    $("v5DialektToggle").setAttribute("aria-pressed", st.dialektKart ? "true" : "false");
+    $("v5DialektToggle").textContent = st.dialektKart ? "På" : "Av";
+    var w = loadWeights();
+    var keys = Object.keys(w);
+    $("v5WeightsInfo").textContent = keys.length ? "Aktive rettinger: " + keys.map(function (k) { return catName(k) + " " + (w[k] > 0 ? "+" : "") + w[k]; }).join(", ") : "Ingen rettinger lagret.";
+    $("v5VersionInfo").textContent = "Datalager-versjon: " + (lsGet(VERSION_KEY) || "ukjent") + (migrationReport.from && migrationReport.from !== "5" ? " (migrert fra " + migrationReport.from + ")" : "");
+  }
+
+  // ---------- Enkeltfugler: «mulig treff» og sammenslåing ----------
+  function birdWording() {
+    document.querySelectorAll("#v4BirdLine, #v4BirdResult, #logList").forEach(function (root) {
+      var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null), n;
+      while ((n = walker.nextNode())) if (n.nodeValue.indexOf("Sannsynlig fugl:") >= 0) n.nodeValue = n.nodeValue.replace("Sannsynlig fugl:", "Mulig treff:");
+    });
+    var line = $("v4BirdLine");
+    if (line && line.textContent.indexOf("Mulig treff") >= 0 && !$("v4BirdResult").querySelector(".v5birdnote")) {
+      var p = document.createElement("p"); p.className = "v5note v5birdnote"; p.textContent = "Bare et mulig treff – appen kan ikke bekrefte hvilken enkeltfugl det er.";
+      line.parentNode.appendChild(p);
+    }
+    renderMerge();
+  }
+  function renderMerge() {
+    var box = $("v5MergeBox"); if (!box) return;
+    var birds = loadBirds().birds;
+    if (birds.length < 2) { box.hidden = true; return; }
+    box.hidden = false;
+    var opts = birds.map(function (b) { return "<option value='" + esc(b.id) + "'>" + esc(b.name) + "</option>"; }).join("");
+    var a = $("v5MergeFrom"), b = $("v5MergeTo");
+    var av = a.value, bv = b.value;
+    a.innerHTML = opts; b.innerHTML = opts;
+    if (av) a.value = av; if (bv) b.value = bv;
+    if (a.value === b.value && b.options.length > 1) b.selectedIndex = a.selectedIndex === 0 ? 1 : 0;
+  }
+
+  // ---------- Gave-mønstre bare ved >= 5 ----------
+  function gateGiftPatterns() {
+    var n = loadGifts().items.length;
+    var box = $("v4GiftPatterns");
+    if (box && n < 5) box.innerHTML = "<div>Mønstre vises når gave-loggen har minst 5 hendelser (nå: " + n + ").</div>";
+  }
+
+  // ---------- Bygg UI ----------
+  function buildUi() {
+    var wrap = document.querySelector(".wrap");
+    var rec = document.createElement("div"); rec.id = "v5Rec"; rec.hidden = true; rec.setAttribute("role", "status");
+    rec.innerHTML = "<i aria-hidden='true'></i><span id='v5RecText'>Mikrofonen er på</span>";
+    wrap.insertBefore(rec, wrap.firstChild);
+
+    var tools = document.createElement("section"); tools.className = "card v5box"; tools.id = "v5ListenTools";
+    tools.innerHTML = "<h2 style='margin-top:0'>Lyttemodus</h2>" +
+      "<div class='v5modes' role='group' aria-label='Lyttemodus'>" +
+      "<button type='button' data-v5mode='lytt' aria-pressed='true'>Lytt</button>" +
+      "<button type='button' data-v5mode='demo' aria-pressed='false'>Demo</button>" +
+      "<button type='button' data-v5mode='stille' aria-pressed='false'>Stille lytting</button></div>" +
+      "<div id='v5Cal' hidden>Kalibrerer...</div>" +
+      "<p class='v5note' id='v5ModeNote'>Lytt: mikrofonen analyseres direkte. Ved start måles bakgrunnsstøyen i 2 sekunder (Kalibrerer...).</p>" +
+      "<p class='v5note'>Støyfilteret prøver å avvise tale, TV, trafikk og vind ut fra frekvensbånd, varighet, harmonisk innhold og gjentakelse. Feil kan skje, særlig når TV-en spiller fuglelyder.</p>" +
+      "<div id='v5DemoBox' hidden><p class='v5note'><b>Demo – simulert lyd.</b> Hver knapp lager en syntetisk lyd fra katalogens frekvens og varighet og sender den gjennom samme analyse som mikrofonen.</p><div class='v5demos' id='v5DemoButtons'>" +
+      DEMO10.map(function (d) { var c = catalogById(d[0]); return "<button type='button' data-v5demo='" + d[1] + "' data-v5democall='" + d[0] + "'>" + esc(c.spName + ": " + c.short) + "</button>"; }).join("") +
+      "</div><div class='v5row'><button type='button' data-v5demonoise='noise'>Simulert trafikk</button><button type='button' data-v5demonoise='tv'>Simulert TV / tale</button></div></div>" +
+      "<div id='v5SilentInfo' class='v5box' hidden><b>Stille lytting</b><p class='v5note'>Skjermen viser bare det viktigste og logger sannsynlige fuglerop. Telefonen kan stoppe mikrofonen når skjermen låses eller appen legges i bakgrunnen – la skjermen stå på og appen være åpen.</p><ul id='v5SilentList'></ul></div>";
+    $("listenBtn").parentNode.insertBefore(tools, $("listenBtn"));
+
+    var vr = document.createElement("div"); vr.className = "v5box"; vr.id = "v5Result"; vr.hidden = true; vr.setAttribute("aria-live", "polite");
+    resultCard.appendChild(vr);
+
+    // Loggfilter
+    var lf = document.createElement("div"); lf.className = "v5box"; lf.id = "v5LogFilters";
+    lf.innerHTML = "<div class='v5filters'>" +
+      "<label class='v5field'><span>Art</span><select id='v5LogSp'><option value='alle'>Alle</option><option value='skjaere'>Skjære</option><option value='krake'>Kråke</option></select></label>" +
+      "<label class='v5field'><span>Situasjon</span><select id='v5LogSit'><option value='alle'>Alle</option>" + SITS.map(function (s) { return "<option value='" + s.id + "'>" + esc(s.label) + "</option>"; }).join("") + "</select></label>" +
+      "<label class='v5field'><span>Dato</span><input type='date' id='v5LogDate'></label></div>" +
+      "<p class='v5note' id='v5LogFilterStatus'></p>";
+    $("logList").parentNode.insertBefore(lf, $("logList"));
+
+    // Snakk-info
+    var ps = $("panelSnakk");
+    var si = document.createElement("div"); si.className = "v5box"; si.id = "v5TalkInfo";
+    si.innerHTML = "<p class='v5note' id='v5CooldownTalk'></p><p class='v5approx' id='v5SourceNote'>Syntetiske lyder er tilnærminger, ikke ekte fugleopptak. Importerte opptak brukes når de finnes.</p>" +
+      "<p class='v5note'>Volumet er begrenset til 70 %. Ikke bruk ekstern høyttaler på full styrke nær fugler.</p>" +
+      "<p class='v5note'>Dyrevelferd: ikke provoser, lokk eller stress fuglene. Minst 30 sekunder mellom avspillinger, maks 10 per time.</p>" +
+      "<p class='v5note' data-v5hekkeinfo hidden><b>Hekketid:</b> alarm- og skjellerop er blokkert.</p><p class='savednote' id='v5PlayNote'></p>";
+    ps.insertBefore(si, ps.firstChild);
+    var pd = $("panelDict");
+    var di = document.createElement("div"); di.className = "v5box";
+    di.innerHTML = "<p class='v5note'>Katalogen har 10 lyder: 5 situasjoner for skjære og 5 for kråke.</p><p class='v5note' id='v5CooldownDict'></p><p class='v5approx' id='v5DictSource'></p><p class='savednote' id='v5DictNote'></p>";
+    pd.insertBefore(di, pd.firstChild);
+
+    // Dialekt-port
+    var dp = $("v4PanelDialect");
+    var gate = document.createElement("div"); gate.id = "v5DialektGate"; gate.className = "v5box";
+    gate.innerHTML = "<h2 style='margin-top:0'>Dialekt-kart</h2><p class='v5note'>Dialekt-kartet er valgfritt og av som standard. Det bruker bare grove stedsnavn eller posisjon avrundet til ca. 1 km, og ingen eksterne kart.</p><button type='button' class='v5full' id='v5DialektOn'>Slå på dialekt-kart</button>";
+    dp.insertBefore(gate, dp.firstChild);
+
+    // Fugler: sammenslåing
+    var mb = document.createElement("div"); mb.className = "v5box"; mb.id = "v5MergeBox"; mb.hidden = true;
+    mb.innerHTML = "<h3 style='margin-top:0'>Slå sammen fugler</h3><label class='v5field'><span>Slå denne</span><select id='v5MergeFrom'></select></label><label class='v5field'><span>inn i denne</span><select id='v5MergeTo'></select></label><button type='button' class='v5full' id='v5MergeBtn'>Slå sammen</button><p class='savednote' id='v5MergeStatus'></p>";
+    $("v4PanelBirds").appendChild(mb);
+    var bn = document.createElement("p"); bn.className = "v5note"; bn.textContent = "Treff på enkeltfugler vises som «mulig treff» med prosent, aldri som bekreftet identitet.";
+    $("v4PanelBirds").appendChild(bn);
+    var fn = document.createElement("p"); fn.className = "v5note"; fn.textContent = "Flokk-modus anslår aktivitetsnivå og om flere fugler kan være med. Antall stemmer er et usikkert anslag.";
+    $("v4FlockCard").appendChild(fn);
+
+    // Mer-meny og paneler
+    var back = document.createElement("button"); back.type = "button"; back.id = "v5Back"; back.className = "v5back"; back.textContent = "← Tilbake til Mer"; 
+    wrap.appendChild(back);
+    var menu = document.createElement("section"); menu.className = "card v5box"; menu.id = "v5MerMenu";
+    menu.innerHTML = "<h2 style='margin-top:0'>Mer</h2><div class='v5menu'>" +
+      [["fugler", "Enkeltfugler"], ["dialekt", "Dialekt-kart"], ["flokk", "Flokk-modus"], ["gaver", "Gave-logg"], ["sesong", "Sesong-modus"], ["obs", "Observasjoner"], ["import", "Lydimport"], ["innstillinger", "Innstillinger"], ["dagbok", "Dagbok"]].map(function (m) {
+        return "<button type='button' data-v5mer='" + m[0] + "'>" + m[1] + "</button>"; }).join("") + "</div>";
+    wrap.appendChild(menu);
+
+    var obs = document.createElement("section"); obs.className = "card v5box v5obs"; obs.id = "v5ObsPanel";
+    obs.innerHTML = "<h2 style='margin-top:0'>Observasjoner</h2><p><span class='v5tag warn'>Mine observasjoner, ikke verifisert</span></p>" +
+      "<p class='v5note'>Notater fra felt eller video. Dette er dine egne observasjoner og holdes adskilt fra lydkatalogen.</p>" +
+      "<label class='v5field'><span>Lenke (valgfritt)</span><input type='url' id='v5ObsLink' placeholder='https://...'></label>" +
+      "<label class='v5field'><span>Tidspunkt (valgfritt, ellers nå)</span><input type='datetime-local' id='v5ObsTime'></label>" +
+      "<label class='v5field'><span>Art</span><select id='v5ObsSp'><option value='skjaere'>Skjære</option><option value='krake'>Kråke</option></select></label>" +
+      "<label class='v5field'><span>Lyd</span><select id='v5ObsSound'><option value=''>Ikke valgt</option>" + callSelectOptions() + "</select></label>" +
+      "<label class='v5field'><span>Sammenheng</span><textarea id='v5ObsContext' placeholder='F.eks. katt under treet'></textarea></label>" +
+      "<label class='v5field'><span>Hva skjedde etterpå</span><textarea id='v5ObsNext' placeholder='F.eks. skjæra fløy bort'></textarea></label>" +
+      "<label class='v5field'><span>Egen sikkerhet</span><select id='v5ObsConf'><option value='lav'>Lav</option><option value='middels' selected>Middels</option><option value='hoy'>Høy</option></select></label>" +
+      "<button type='button' class='v5full' id='v5ObsAdd'>Lagre observasjon</button><p class='savednote' id='v5ObsStatus'></p>" +
+      "<ul class='v4tl' id='v5ObsList'></ul>";
+    wrap.appendChild(obs);
+
+    var imp = document.createElement("section"); imp.className = "card v5box"; imp.id = "v5ImportPanel";
+    imp.innerHTML = "<h2 style='margin-top:0'>Lydimport</h2><p class='v5note'>Importer egne opptak eller lovlige opptak (f.eks. fra Xeno-canto) og knytt dem til ett av de 10 ropene. Følg lisensen. Lydene lagres bare på denne enheten (IndexedDB). Appen legger aldri inn opptak, lenker eller kreditering selv.</p>" +
+      "<label class='v5field'><span>Lydfil</span><input type='file' id='v5ImportFile' accept='audio/*'></label>" +
+      "<label class='v5field'><span>Rop</span><select id='v5ImportCall'>" + callSelectOptions() + "</select></label>" +
+      "<label class='v5field'><span>Opptaker</span><input type='text' id='v5ImportRec'></label>" +
+      "<label class='v5field'><span>Lisens</span><input type='text' id='v5ImportLic' placeholder='F.eks. CC BY-NC-SA 4.0'></label>" +
+      "<label class='v5field'><span>Kildelenke</span><input type='url' id='v5ImportUrl' placeholder='https://xeno-canto.org/...'></label>" +
+      "<button type='button' class='v5full' id='v5ImportBtn'>Importer lyd</button><p class='savednote' id='v5ImportStatus'></p><div id='v5ImportList'></div>";
+    wrap.appendChild(imp);
+
+    var se = document.createElement("section"); se.className = "card v5box"; se.id = "v5SettingsPanel";
+    var mopts = MONTHS.map(function (m, i) { return "<option value='" + (i + 1) + "'>" + m + "</option>"; }).join("");
+    se.innerHTML = "<h2 style='margin-top:0'>Innstillinger</h2>" +
+      "<label class='v5field'><span>Hekketid fra og med</span><select id='v5HekkeStart'>" + mopts + "</select></label>" +
+      "<label class='v5field'><span>Hekketid til og med</span><select id='v5HekkeEnd'>" + mopts + "</select></label>" +
+      "<p class='v5note'>Standard er mars–juli. I hekketiden er alarm- og skjellerop blokkert overalt, også i Ordbok.</p>" +
+      "<div class='v5row'><span>Dialekt-kart (valgfritt)</span><button type='button' id='v5DialektToggle' aria-pressed='false'>Av</button></div>" +
+      "<p class='v5note' id='v5WeightsInfo'></p><button type='button' class='ghost v5full' id='v5ResetWeights2'>Nullstill rettinger (vekter)</button>" +
+      "<p class='v5note' id='v5VersionInfo'></p><p class='savednote' id='v5SettingsStatus'></p>";
+    wrap.appendChild(se);
+
+    var nav = document.createElement("nav"); nav.className = "v5nav"; nav.id = "v5Nav"; nav.setAttribute("aria-label", "Hovedmeny");
+    nav.innerHTML = [["lytt", "Lytt"], ["snakk", "Snakk"], ["ordbok", "Ordbok"], ["logg", "Logg"], ["mer", "Mer"]].map(function (n) {
+      return "<button type='button' data-v5nav='" + n[0] + "' aria-selected='false'>" + n[1] + "</button>"; }).join("");
+    document.body.appendChild(nav);
+
+    var modal = document.createElement("div"); modal.className = "modal"; modal.id = "v5Modal"; modal.hidden = true; modal.setAttribute("role", "dialog"); modal.setAttribute("aria-modal", "true");
+    modal.innerHTML = "<div class='modalbox'><h2 id='v5ModalTitle'></h2><p id='v5ModalText'></p><button type='button' id='v5ModalCancel'>Avbryt – ikke spill av</button><button type='button' class='go' id='v5ModalGo'>Spill av likevel</button></div>";
+    document.body.appendChild(modal);
+  }
+  buildUi();
+
+  // ---------- Hendelser ----------
+  $("v5ModalCancel").addEventListener("click", function () { closeV5(false); });
+  $("v5ModalGo").addEventListener("click", function () { closeV5(true); });
+  document.querySelectorAll("[data-v5nav]").forEach(function (b) { b.addEventListener("click", function () { goView(b.getAttribute("data-v5nav")); }); });
+  $("v5Back").addEventListener("click", function () { goView("mer", "meny"); });
+  document.querySelectorAll("[data-v5mer]").forEach(function (b) { b.addEventListener("click", function () { merSub = b.getAttribute("data-v5mer"); view = "mer"; applyView(); gateGiftPatterns(); birdWording(); }); });
+
+  function setMode(m) {
+    document.querySelectorAll("[data-v5mode]").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-v5mode") === m ? "true" : "false"); });
+    $("v5DemoBox").hidden = m !== "demo";
+    $("v5SilentInfo").hidden = m !== "stille";
+    document.body.classList.toggle("v5silent", m === "stille");
+    silentMode = m === "stille";
+    var st = window.__skjaere.getState();
+    if (m === "stille") {
+      $("v5ModeNote").textContent = "Stille lytting: starter stille vakt. Logger sannsynlige fuglerop.";
+      if (!st.watch) $("watchBtn").click();
+    } else if (m === "demo") {
+      $("v5ModeNote").textContent = "Demo: test uten mikrofon med simulerte lyder.";
+      if (st.listening || st.watch) stopMicIfOn();
+    } else {
+      $("v5ModeNote").textContent = "Lytt: mikrofonen analyseres direkte. Ved start måles bakgrunnsstøyen i 2 sekunder (Kalibrerer...).";
+      if (st.watch) $("watchBtn").click();
+    }
+  }
+  document.querySelectorAll("[data-v5mode]").forEach(function (b) { b.addEventListener("click", function () { setMode(b.getAttribute("data-v5mode")); }); });
+
+  document.querySelectorAll("[data-v5demo]").forEach(function (b) {
+    b.addEventListener("click", function () { demoPending = Date.now(); window.__skjaere.playTest(b.getAttribute("data-v5demo"), false); });
+  });
+  document.querySelectorAll("[data-v5demonoise]").forEach(function (b) {
+    b.addEventListener("click", function () { demoPending = Date.now(); window.__skjaere.playTest(b.getAttribute("data-v5demonoise"), false); });
+  });
+  document.querySelectorAll("[data-test]").forEach(function (b) { b.addEventListener("click", function () { demoPending = Date.now(); }, true); });
+
+  // Kalibrering 2 sek ved mikrofonstart
+  var calTimer = null;
+  function startCalibration() {
+    calibrating = true;
+    $("v5Cal").hidden = false;
+    $("v5Cal").textContent = "Kalibrerer...";
+    clearTimeout(calTimer);
+    calTimer = setTimeout(function () { calibrating = false; $("v5Cal").hidden = true; }, 2000);
+  }
+  ["listenBtn", "watchBtn"].forEach(function (id) {
+    $(id).addEventListener("click", function () { setTimeout(function () { var st = window.__skjaere.getState(); if (st.listening || st.watch) startCalibration(); updateRec(); }, 300); });
+  });
+  function updateRec() {
+    var st = window.__skjaere.getState();
+    var on = !!(st.listening || st.watch);
+    $("v5Rec").hidden = !on;
+    $("v5RecText").textContent = st.watch ? "Mikrofonen er på – stille lytting" : "Mikrofonen er på – opptak pågår";
+  }
+  setInterval(updateRec, 700);
+
+  // Retting med ett trykk
+  document.addEventListener("click", function (e) {
+    var t = e.target && e.target.closest ? e.target.closest("button") : null;
+    if (!t) return;
+    if (t.hasAttribute("data-v5corr")) {
+      var actual = t.getAttribute("data-v5corr");
+      if (!lastV5) return;
+      var w = loadWeights();
+      var guess = lastV5.top;
+      if (actual === guess) bumpWeight(w, guess, 3);
+      else { bumpWeight(w, actual, 5); bumpWeight(w, guess, -3); }
+      saveWeights(w);
+      var items = loadLog();
+      if (items.length && items[0].t && Date.now() - items[0].t < 600000) {
+        items[0].correctedCallId = actual; items[0].v3 = items[0].v3 || {}; items[0].v3.correctedTo = actual; saveLog(items);
+      }
+      var note = "Lagret: " + (actual === "ukjent" ? "Ukjent lyd / ikke fugl" : catName(actual)) + ". Senere gjetninger justeres (maks ±15 poeng).";
+      renderLog();
+      var n = $("v5CorrNote"); if (n) n.textContent = note;
+      return;
+    }
+    if (t.id === "v5ResetWeights" || t.id === "v5ResetWeights2") {
+      saveWeights({});
+      var n2 = $("v5CorrNote") || $("v5SettingsStatus"); if (n2) n2.textContent = "Rettingene er nullstilt.";
+      if ($("v5SettingsStatus")) $("v5SettingsStatus").textContent = "Rettingene er nullstilt.";
+      renderSettings();
+      return;
+    }
+    if (t.hasAttribute("data-v5dellog")) {
+      var id = t.getAttribute("data-v5dellog");
+      var items2 = loadLog();
+      var next = items2.filter(function (it, i) { return String(it.id || i) !== id; });
+      saveLog(next); renderLog();
+      return;
+    }
+    if (t.hasAttribute("data-v5obsdel")) {
+      var d = loadObs(); d.items = d.items.filter(function (o) { return o.id !== t.getAttribute("data-v5obsdel"); }); lsSet(OBS_KEY, JSON.stringify(d)); renderObs();
+      return;
+    }
+    if (t.hasAttribute("data-v5impdel")) {
+      idbDelete(t.getAttribute("data-v5impdel")).then(refreshAudio).catch(function (err) { $("v5ImportStatus").textContent = storageMsg(err); });
+      return;
+    }
+  });
+
+  $("v5LogSp").addEventListener("change", function () { logFilter.sp = this.value; enhanceLogV5(); });
+  $("v5LogSit").addEventListener("change", function () { logFilter.sit = this.value; enhanceLogV5(); });
+  $("v5LogDate").addEventListener("change", function () { logFilter.date = this.value; enhanceLogV5(); });
+
+  $("v5ObsAdd").addEventListener("click", function () {
+    var tv = $("v5ObsTime").value;
+    var ts = tv ? new Date(tv).getTime() : Date.now();
+    if (!isFinite(ts)) ts = Date.now();
+    var d = loadObs();
+    d.items.push({ id: v4id("o"), ts: ts, link: $("v5ObsLink").value.trim(), species: $("v5ObsSp").value, sound: $("v5ObsSound").value,
+      context: $("v5ObsContext").value.trim(), next: $("v5ObsNext").value.trim(), confidence: $("v5ObsConf").value });
+    if (!lsSet(OBS_KEY, JSON.stringify(d))) { $("v5ObsStatus").textContent = "Kunne ikke lagre observasjonen."; return; }
+    ["v5ObsLink", "v5ObsContext", "v5ObsNext", "v5ObsTime"].forEach(function (id) { $(id).value = ""; });
+    $("v5ObsStatus").textContent = "Observasjonen er lagret (ikke verifisert).";
+    renderObs();
+  });
+
+  $("v5ImportBtn").addEventListener("click", function () {
+    var f = $("v5ImportFile").files && $("v5ImportFile").files[0];
+    var st = $("v5ImportStatus");
+    if (!f) { st.textContent = "Velg en lydfil først."; return; }
+    if (f.size > 25 * 1024 * 1024) { st.textContent = "Filen er for stor (maks 25 MB)."; return; }
+    var callId = $("v5ImportCall").value;
+    var c = catalogById(callId);
+    var rec = { id: v4id("a"), species: c ? c.sp : "", callId: callId, recordist: $("v5ImportRec").value.trim(), licence: $("v5ImportLic").value.trim(),
+      sourceUrl: $("v5ImportUrl").value.trim(), fileName: f.name, size: f.size, type: f.type, importedAt: Date.now(), blob: f.slice(0, f.size, f.type) };
+    st.textContent = "Lagrer …";
+    idbPut(rec).then(function () { st.textContent = "Lyden er lagret og knyttet til " + catName(callId) + "."; $("v5ImportFile").value = ""; return refreshAudio(); })
+      .catch(function (e) { st.textContent = storageMsg(e); });
+  });
+
+  function saveHekke() {
+    var st = loadSettings();
+    st.hekketidStartMonth = parseInt($("v5HekkeStart").value, 10) || 3;
+    st.hekketidEndMonth = parseInt($("v5HekkeEnd").value, 10) || 7;
+    saveSettings(st);
+    $("v5SettingsStatus").textContent = "Hekketid: " + MONTHS[st.hekketidStartMonth - 1] + "–" + MONTHS[st.hekketidEndMonth - 1] + ".";
+    updateHekkeTexts(); updateCooldownUi();
+  }
+  $("v5HekkeStart").addEventListener("change", saveHekke);
+  $("v5HekkeEnd").addEventListener("change", saveHekke);
+  function setDialekt(on) { var st = loadSettings(); st.dialektKart = !!on; saveSettings(st); applyDialectGate(); renderSettings(); }
+  $("v5DialektToggle").addEventListener("click", function () { setDialekt(!loadSettings().dialektKart); });
+  $("v5DialektOn").addEventListener("click", function () { setDialekt(true); });
+
+  $("v5MergeBtn").addEventListener("click", function () {
+    var from = $("v5MergeFrom").value, to = $("v5MergeTo").value;
+    if (!from || !to || from === to) { $("v5MergeStatus").textContent = "Velg to forskjellige fugler."; return; }
+    var d = loadBirds();
+    var a = d.birds.filter(function (b) { return b.id === from; })[0], b = d.birds.filter(function (x) { return x.id === to; })[0];
+    if (!a || !b) return;
+    if (a.profile && a.profile.count) {
+      var pb = b.profile && b.profile.count ? b.profile : null;
+      if (!pb) b.profile = JSON.parse(JSON.stringify(a.profile));
+      else {
+        var ka = a.profile.count, kb = pb.count;
+        V4PROF.forEach(function (k) { pb[k] = ((Number(pb[k]) || 0) * kb + (Number(a.profile[k]) || 0) * ka) / (ka + kb); });
+        pb.count = ka + kb;
+      }
+    }
+    b.samples = (b.samples || []).concat(a.samples || []).slice(-50);
+    d.birds = d.birds.filter(function (x) { return x.id !== from; });
+    saveBirds(d);
+    renderBirdsPanel(); renderMerge();
+    $("v5MergeStatus").textContent = "Slo sammen «" + a.name + "» inn i «" + b.name + "».";
+  });
+
+  function updateHekkeTexts() {
+    var st = loadSettings();
+    var range = MONTHS[st.hekketidStartMonth - 1] + "–" + MONTHS[st.hekketidEndMonth - 1];
+    var b = $("v4HekkeBanner");
+    if (b) {
+      b.innerHTML = "<b>Hekketid: ikke spill av rop ved reir!</b> Hekketid er satt til " + esc(range) + ". Alarm- og skjellerop er blokkert i appen, også i Ordbok. Hold god avstand. Fuglene er fredet i hekketiden.";
+      b.hidden = !isHekkeV5();
+    }
+  }
+  document.querySelectorAll("[data-v4season]").forEach(function (b) { b.addEventListener("click", function () { setTimeout(function () { updateHekkeTexts(); updateCooldownUi(); }, 0); }); });
+
+  // Dialekt: grov posisjon ~1 km
+  $("v4GeoBtn").addEventListener("click", function () {
+    setTimeout(function () {
+      try {
+        var d = loadV4();
+        if (d.geo && typeof d.geo.lat === "number") {
+          d.geo = { lat: Math.round(d.geo.lat * 100) / 100, lon: Math.round(d.geo.lon * 100) / 100 };
+          if (/^Posisjon /.test(d.place || "")) {
+            var old = d.place;
+            d.place = "Posisjon ca. " + nb1(d.geo.lat, 2) + ", " + nb1(d.geo.lon, 2);
+            d.places = d.places.map(function (p) { return p === old ? d.place : p; });
+          }
+          saveV4(d);
+        }
+      } catch (e) {}
+    }, 1500);
+  });
+
+  // Når logg/ordbok tegnes på nytt
+  new MutationObserver(function () { renderDictCredits(); }).observe($("dictList"), { childList: true });
+  var giftObs = new MutationObserver(function () { giftObs.disconnect(); gateGiftPatterns(); giftObs.observe($("v4GiftPatterns"), { childList: true }); });
+  giftObs.observe($("v4GiftPatterns"), { childList: true });
+
+  // ---------- Oppstart ----------
+  $("versionBadge").textContent = "v5";
+  capVolume();
+  renderLog();
+  renderDictCredits();
+  refreshAudio();
+  updateHekkeTexts();
+  updateCooldownUi();
+  birdWording();
+  gateGiftPatterns();
+  goView("lytt");
+
+  window.__skjaere.v5 = {
+    migrateData: migrateData,
+    migration: migrationReport,
+    settings: loadSettings,
+    weights: loadWeights,
+    compute: computeV5,
+    last: function () { return lastV5; },
+    hekketid: isHekkeV5,
+    gate: playGate,
+    audio: function () { return audioCache.map(function (x) { return { id: x.id, callId: x.callId, species: x.species, recordist: x.recordist, licence: x.licence, sourceUrl: x.sourceUrl, size: x.blob ? x.blob.size : 0 }; }); },
+    csv: v5Csv,
+    json: v5Json,
+    catalog: V5CAT,
+    go: goView,
+    calibrating: function () { return calibrating; }
+  };
+  })();
+
 })();
 </script>
 </body>
